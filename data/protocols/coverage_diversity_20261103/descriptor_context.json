@@ -1,0 +1,31 @@
+{
+  "raw_dimensions": 76,
+  "active_dimensions": 59,
+  "active_family_dimensions": {
+    "window_geometry": 15,
+    "graph": 9,
+    "local_gap": 15,
+    "directional_context": 13,
+    "pair_distribution": 7
+  },
+  "constant_dimensions_excluded": [
+    "clipped_fraction",
+    "equivalent_size_max",
+    "equivalent_size_mean",
+    "equivalent_size_median",
+    "equivalent_size_min",
+    "equivalent_size_p10",
+    "equivalent_size_p90",
+    "equivalent_size_sd",
+    "node_context_min",
+    "node_context_p10",
+    "rectangle_aspect_max",
+    "rectangle_aspect_mean",
+    "rectangle_aspect_median",
+    "rectangle_aspect_min",
+    "rectangle_aspect_p10",
+    "rectangle_aspect_p90",
+    "rectangle_aspect_sd"
+  ],
+  "scope": "FIT-only; distance units are scaled descriptor units, not nm"
+}

@@ -1,0 +1,9 @@
+{
+  "independent_bootstrap_metric_checks": 216000,
+  "source_hashes_unchanged": 6397,
+  "protected_artifacts_unchanged": 10,
+  "training_updates": 0,
+  "default_scope": "LAST",
+  "method": "Independent fixed-order multiplicity-weighted thresholds/AP versus expanded-index bootstrap",
+  "independent_locked_interval_field_checks": 96
+}

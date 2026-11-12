@@ -1,0 +1,33 @@
+{
+  "status": "draft; not a registered DataCite record",
+  "title": "Source data for geometry-aware nominal Via print-failure prediction",
+  "resourceType": "Dataset",
+  "localVersion": "analysis-20261102",
+  "creators": [],
+  "publisher": null,
+  "publicationYear": null,
+  "identifier": null,
+  "rights": null,
+  "description": "Recomputed development metrics, all fixed neural seeds, archived calibration intervals and locked-threshold operating points supporting three quantitative manuscript figures.",
+  "subjects": [
+    "lithography",
+    "Via",
+    "graph neural networks",
+    "false-positive rate",
+    "nominal print failure"
+  ],
+  "formats": [
+    "text/csv",
+    "application/json",
+    "image/svg+xml",
+    "application/pdf"
+  ],
+  "missing_required_fields": [
+    "creators",
+    "publisher/repository",
+    "publicationYear",
+    "persistent identifier",
+    "licence"
+  ],
+  "public_deposition_performed": false
+}

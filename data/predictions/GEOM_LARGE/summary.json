@@ -1,0 +1,10 @@
+{
+  "key": "GEOM_LARGE",
+  "family": "GEOM_LR",
+  "arm": "LARGE",
+  "optimizer_updates": 0,
+  "training_ids_sha256": "56345646fa6b9a3bee3309cd4c24280f08e07080b7bbd4f73cd7c4fe9898a118",
+  "fit_only_standardization": true,
+  "checkpoint_sha256": "c78c21b7d64dfc969c1f790eeb548136551f70fba3ff21e425b418cb8cb5594d",
+  "iterations": 137
+}

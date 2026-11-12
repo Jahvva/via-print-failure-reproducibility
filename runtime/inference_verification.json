@@ -1,0 +1,1617 @@
+{
+  "scope": "Archived graph/cohort inference only; no fitting, calibration or new statistical analysis.",
+  "gpu_replay": {
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "torch": "2.0.1+cu118",
+    "pyg": "2.4.0",
+    "numpy": "1.24.4",
+    "device": "cuda:0",
+    "cuda_available": true,
+    "models": 50,
+    "comparisons": 150,
+    "predictions": 105400,
+    "all_within_1e_4": true,
+    "all_exact": true,
+    "total_threshold_flag_mismatches": 0,
+    "checks": [
+      {
+        "model_id": "GEOM_LARGE",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "GEOM_LARGE",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "GEOM_LARGE",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "GEOM_SMALL",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "GEOM_SMALL",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "GEOM_SMALL",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "LARGE_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "LARGE_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "LARGE_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "LARGE_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "LARGE_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "LARGE_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "LARGE_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "LARGE_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "LARGE_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "SMALL_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "SMALL_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "SMALL_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "SMALL_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "SMALL_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "SMALL_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "SMALL_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "SMALL_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "SMALL_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_COMPACT_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_COMPACT_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_COMPACT_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_COMPACT_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_COMPACT_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_COMPACT_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_COMPACT_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_COMPACT_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_COMPACT_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_DIVERSE_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_DIVERSE_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_DIVERSE_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_DIVERSE_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_DIVERSE_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_DIVERSE_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_DIVERSE_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_DIVERSE_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_DIVERSE_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_LARGE_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_LARGE_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_LARGE_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_LARGE_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_LARGE_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_LARGE_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_LARGE_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_LARGE_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_LARGE_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_SMALL_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_SMALL_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_SMALL_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_SMALL_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_SMALL_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_SMALL_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_SMALL_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_SMALL_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "E_SMALL_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r1_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r1_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r1_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r1_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r1_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r1_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r1_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r1_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r1_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r2_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r2_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r2_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r2_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r2_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r2_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r2_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r2_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r2_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r3_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r3_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r3_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r3_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r3_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r3_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r3_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r3_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C1_r3_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r1_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r1_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r1_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r1_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r1_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r1_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r1_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r1_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r1_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r2_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r2_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r2_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r2_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r2_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r2_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r2_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r2_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r2_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r3_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r3_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r3_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r3_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r3_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r3_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r3_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r3_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "C2_r3_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_LARGE_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_LARGE_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_LARGE_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_LARGE_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_LARGE_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_LARGE_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_LARGE_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_LARGE_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_LARGE_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_SMALL_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_SMALL_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_SMALL_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_SMALL_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_SMALL_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_SMALL_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_SMALL_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_SMALL_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T14_SMALL_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_LARGE_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_LARGE_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_LARGE_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_LARGE_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_LARGE_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_LARGE_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_LARGE_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_LARGE_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_LARGE_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_SMALL_s20261003",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_SMALL_s20261003",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_SMALL_s20261003",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_SMALL_s20261004",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_SMALL_s20261004",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_SMALL_s20261004",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_SMALL_s20261005",
+        "cohort": "calibration",
+        "n": 823,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_SMALL_s20261005",
+        "cohort": "AES_spatial_review",
+        "n": 922,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      },
+      {
+        "model_id": "T16_SMALL_s20261005",
+        "cohort": "GCD_development_review",
+        "n": 363,
+        "device": "cuda:0",
+        "exact_margin_match": true,
+        "max_absolute_error": 0.0,
+        "within_1e_4": true,
+        "threshold_flag_mismatches": 0
+      }
+    ]
+  },
+  "cpu_cli": {
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "torch": "2.0.1+cu118",
+    "pyg": "2.4.0",
+    "numpy": "1.24.4",
+    "scipy": "1.10.1",
+    "sklearn": "1.7.2",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "device": "cpu",
+    "models": 7,
+    "all_within_1e_4": true,
+    "total_threshold_flag_mismatches": 0,
+    "fresh_environment_install_tested": false,
+    "conflicting_cublas_rejected": true,
+    "existing_output_rejected": true
+  },
+  "cpu_cli_checks": [
+    {
+      "model_id": "SMALL_s20261003",
+      "exit_code": 0,
+      "n": 363,
+      "max_absolute_error": 7.450580596923828e-06,
+      "within_1e_4": true,
+      "threshold_flag_mismatches": 0,
+      "created_missing_parent": true
+    },
+    {
+      "model_id": "GEOM_LARGE",
+      "exit_code": 0,
+      "n": 363,
+      "max_absolute_error": 0.0,
+      "within_1e_4": true,
+      "threshold_flag_mismatches": 0,
+      "created_missing_parent": true
+    },
+    {
+      "model_id": "C1_COMPACT_s20261003",
+      "exit_code": 0,
+      "n": 363,
+      "max_absolute_error": 4.649162292480469e-06,
+      "within_1e_4": true,
+      "threshold_flag_mismatches": 0,
+      "created_missing_parent": true
+    },
+    {
+      "model_id": "E_LARGE_s20261003",
+      "exit_code": 0,
+      "n": 363,
+      "max_absolute_error": 7.197260856628418e-06,
+      "within_1e_4": true,
+      "threshold_flag_mismatches": 0,
+      "created_missing_parent": true
+    },
+    {
+      "model_id": "C2_r3_s20261003",
+      "exit_code": 0,
+      "n": 363,
+      "max_absolute_error": 8.64267349243164e-06,
+      "within_1e_4": true,
+      "threshold_flag_mismatches": 0,
+      "created_missing_parent": true
+    },
+    {
+      "model_id": "T14_SMALL_s20261003",
+      "exit_code": 0,
+      "n": 363,
+      "max_absolute_error": 3.993511199951172e-06,
+      "within_1e_4": true,
+      "threshold_flag_mismatches": 0,
+      "created_missing_parent": true
+    },
+    {
+      "model_id": "T16_LARGE_s20261003",
+      "exit_code": 0,
+      "n": 363,
+      "max_absolute_error": 3.2782554626464844e-06,
+      "within_1e_4": true,
+      "threshold_flag_mismatches": 0,
+      "created_missing_parent": true
+    }
+  ],
+  "asset_integrity": {
+    "files": 270,
+    "bytes": 78535335,
+    "all_sources_and_copies_still_match": true,
+    "failures": []
+  },
+  "limitations": [
+    "Fresh-environment installation has not been tested.",
+    "Exact CUDA agreement is specific to the measured environment, not a platform-independent promise.",
+    "CPU CLI tests cover seven representative models on GCD; all 50 models were replayed on all three cohorts using CUDA.",
+    "New native-layout graph construction, raw-image simulation and training are outside the tested interface."
+  ],
+  "warnings": [
+    "PyTorch 2.0.1 TypedStorage deprecation warning; no inference failure."
+  ]
+}

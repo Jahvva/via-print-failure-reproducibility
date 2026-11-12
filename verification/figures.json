@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "stem": "performance_seed_summary",
+      "published_pixels": [
+        1653,
+        1830
+      ],
+      "regenerated_pixels": [
+        1653,
+        1830
+      ],
+      "pixel_identical": true
+    },
+    {
+      "stem": "main_uncertainty",
+      "published_pixels": [
+        1653,
+        1062
+      ],
+      "regenerated_pixels": [
+        1653,
+        1062
+      ],
+      "pixel_identical": true
+    },
+    {
+      "stem": "coverage_exposure_controls",
+      "published_pixels": [
+        1653,
+        1370
+      ],
+      "regenerated_pixels": [
+        1653,
+        1370
+      ],
+      "pixel_identical": true
+    },
+    {
+      "stem": "threshold_transfer",
+      "published_pixels": [
+        1653,
+        1275
+      ],
+      "regenerated_pixels": [
+        1653,
+        1275
+      ],
+      "pixel_identical": true
+    },
+    {
+      "stem": "geometry_mode_coverage",
+      "published_pixels": [
+        1653,
+        1854
+      ],
+      "regenerated_pixels": [
+        1653,
+        1854
+      ],
+      "pixel_identical": true
+    },
+    {
+      "stem": "selection_repeat_performance",
+      "published_pixels": [
+        1653,
+        1216
+      ],
+      "regenerated_pixels": [
+        1653,
+        1216
+      ],
+      "pixel_identical": true
+    }
+  ],
+  "note": "PDF/SVG/PNG/600dpi TIFF produced by copied unchanged plot_figures.py; export QA built into that script passed. Pixels checked against original current Paper/figures PNGs."
+}

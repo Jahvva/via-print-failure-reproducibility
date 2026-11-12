@@ -1,0 +1,21 @@
+{
+  "distance": "Euclidean in inherited FIT-only standardized geometry summaries; no label argument",
+  "primary_targets": "all FIT and FIT minus selected IDs, all selected classes combined",
+  "radii": {
+    "q50": 0.5115121456851152,
+    "q90": 0.7468328511416217
+  },
+  "radius_definition": "50th/90th quantile of nearest-neighbor distances among distinct FIT descriptor vectors rounded to10decimalplaces",
+  "not_a_physical_coverage_guarantee": true,
+  "FIT_optical_modes": [
+    "passing_clear:d<14",
+    "passing_boundary:14<=d<=15",
+    "topology_failure",
+    "near_boundary_failure:15<d<=18",
+    "other_boundary_failure:d>18"
+  ],
+  "target_only_motifs": "rectangle count 1/2-4/5-8/9+ crossed with nearest edge gap <=142nm/>142nm; no validation-label definition",
+  "diagnostic_mode_use": "FIT labels/stored optical metrics only AFTER all subsets sealed; never subset selection or scaler/radius fitting",
+  "unlabeled_review_geometry": "optional CAL/AES/GCD target descriptors transformed using frozen FIT scaler; coverage routine receives no labels",
+  "forbidden": "Using calibration/review labels, hard masks, optical results or model scores to select subsets or define the geometry metric/radius"
+}

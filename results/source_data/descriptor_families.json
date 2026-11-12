@@ -1,0 +1,26 @@
+{
+  "window_geometry": {
+    "raw": 16,
+    "active": 15
+  },
+  "size": {
+    "raw": 14,
+    "active": 0
+  },
+  "graph": {
+    "raw": 9,
+    "active": 9
+  },
+  "local_gap": {
+    "raw": 15,
+    "active": 15
+  },
+  "directional_context": {
+    "raw": 15,
+    "active": 13
+  },
+  "pair_distribution": {
+    "raw": 7,
+    "active": 7
+  }
+}

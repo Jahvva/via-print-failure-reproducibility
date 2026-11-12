@@ -1,0 +1,50 @@
+[
+  {
+    "arm": "C1_COMPACT",
+    "label": 0,
+    "selected": 117,
+    "pool": 389,
+    "pairwise_mean": 1.5367001192871574,
+    "pairwise_median": 1.527903848850725,
+    "pool_to_subset_mean": 1.5113285949355668,
+    "pool_to_subset_p95": 4.265685245827169,
+    "pool_to_subset_max": 6.199023378836151,
+    "medoid_id": "ViaSet/aes_via1__773_706"
+  },
+  {
+    "arm": "C2_DIVERSE",
+    "label": 0,
+    "selected": 117,
+    "pool": 389,
+    "pairwise_mean": 3.398095479630511,
+    "pairwise_median": 2.9272904435303313,
+    "pool_to_subset_mean": 0.5740244645659545,
+    "pool_to_subset_p95": 1.0183856877620796,
+    "pool_to_subset_max": 1.0805896425393537,
+    "medoid_id": "ViaSet/aes_via1__773_706"
+  },
+  {
+    "arm": "C1_COMPACT",
+    "label": 1,
+    "selected": 705,
+    "pool": 2152,
+    "pairwise_mean": 1.5600823321036306,
+    "pairwise_median": 1.5462793777792245,
+    "pool_to_subset_mean": 1.4186893677703303,
+    "pool_to_subset_p95": 3.5248861929336974,
+    "pool_to_subset_max": 5.168749976345686,
+    "medoid_id": "ViaSet/aes_via1__872_754"
+  },
+  {
+    "arm": "C2_DIVERSE",
+    "label": 1,
+    "selected": 705,
+    "pool": 2152,
+    "pairwise_mean": 3.438291337308525,
+    "pairwise_median": 3.145681134856056,
+    "pool_to_subset_mean": 0.42430640205799275,
+    "pool_to_subset_p95": 0.7936711841399942,
+    "pool_to_subset_max": 0.8289849909116853,
+    "medoid_id": "ViaSet/aes_via1__872_754"
+  }
+]

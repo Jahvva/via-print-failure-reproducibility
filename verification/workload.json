@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "Archived counts, fixed thresholds, and descriptive fractions only.",
+  "checks": [
+    {
+      "file": "screening_workload_per_model.csv",
+      "byte_identical": true,
+      "content_identical": true,
+      "archived_sha256": "2c17368bbab53de52cbd4b90abd9e97d111bf7aa9328fe9d2605827d7107ddbc",
+      "regenerated_sha256": "2c17368bbab53de52cbd4b90abd9e97d111bf7aa9328fe9d2605827d7107ddbc"
+    },
+    {
+      "file": "screening_workload_summary.csv",
+      "byte_identical": true,
+      "content_identical": true,
+      "archived_sha256": "1c289e8ff3b685f8734e3c7153c273dbe18baee9018f8be187f849a1ba2ac2f4",
+      "regenerated_sha256": "1c289e8ff3b685f8734e3c7153c273dbe18baee9018f8be187f849a1ba2ac2f4"
+    },
+    {
+      "file": "screening_workload_verification.json",
+      "byte_identical": true,
+      "content_identical": true,
+      "archived_sha256": "15dc99c1c507c7c3a8ef5f9a856d91cc56206ede237f6c22ae036d946c5944b9",
+      "regenerated_sha256": "15dc99c1c507c7c3a8ef5f9a856d91cc56206ede237f6c22ae036d946c5944b9"
+    }
+  ]
+}

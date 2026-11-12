@@ -1,0 +1,98 @@
+{
+  "schema": "AES-expanded-supplied-ILT-nominal-development-v1",
+  "data_plan_fingerprint": "c7f07d83d57bce325bce9d1a3abb598a87b1eca3cd7be6cab057618c19d96b2b",
+  "endpoint": "nominal",
+  "original_task_unchanged": true,
+  "data_ready": true,
+  "training_support_gate": true,
+  "counts": {
+    "fit": {
+      "1": 2152,
+      "0": 389
+    },
+    "small_fit": {
+      "1": 705,
+      "0": 117
+    },
+    "calibration": {
+      "1": 695,
+      "0": 128
+    },
+    "AES_spatial_review": {
+      "1": 798,
+      "0": 124
+    },
+    "GCD_development_review": {
+      "0": 59,
+      "1": 304
+    }
+  },
+  "inner_counts": [
+    {
+      "fold": 0,
+      "large_fit": {
+        "1": 1406,
+        "0": 243
+      },
+      "small_fit": {
+        "1": 472,
+        "0": 76
+      },
+      "validation": {
+        "1": 746,
+        "0": 146
+      }
+    },
+    {
+      "fold": 1,
+      "large_fit": {
+        "1": 1434,
+        "0": 255
+      },
+      "small_fit": {
+        "1": 459,
+        "0": 89
+      },
+      "validation": {
+        "1": 718,
+        "0": 134
+      }
+    },
+    {
+      "fold": 2,
+      "large_fit": {
+        "1": 1464,
+        "0": 280
+      },
+      "small_fit": {
+        "0": 92,
+        "1": 456
+      },
+      "validation": {
+        "1": 688,
+        "0": 109
+      }
+    }
+  ],
+  "quarantined_ids": [
+    "ViaSet/aes_via1__327_798"
+  ],
+  "samples": 7747,
+  "samples_sha256": "715804825156e683538cf7577630f9f3ce910d271e0d13cdf620b628482e72dd",
+  "active_cohorts_sha256": "54b7a41e146e74469149f234c126fa291f28e22f2e9574e8d6bfb8cba125fed2",
+  "graph_contract": {
+    "mode": "G3",
+    "edge": "W0",
+    "projection_radius_nm": 142.0,
+    "window_nm": 2048.0,
+    "node_features": 12,
+    "edge_features": 3,
+    "cache_sha256": "e6e98c22b5203c1da24346bc6b41d161da86590d61fa18a74d5c9635cdf7595a",
+    "edge_indices": "localpergraph"
+  },
+  "old_graph_and_nominal_label_replays": 1387,
+  "new_design_model_scores": 0,
+  "classification_scope": "AESspatialdevelopment,GCDalreadyexposeddevelopment;not newindependentfinaltest",
+  "extra_corner_labels": "Onlynominal;do notinventminimum/maximum/anycorner fornew6361",
+  "fingerprint": "e190c1bdddb1fd91cbc259814265bca2170780fcb2a6ccb26a2969fd26f17ed7"
+}

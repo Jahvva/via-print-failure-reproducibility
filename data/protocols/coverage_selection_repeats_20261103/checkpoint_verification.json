@@ -1,0 +1,140 @@
+{
+  "terminal_checkpoints_verified": 18,
+  "final_equals_latest": true,
+  "LR300_450": true,
+  "terminal_step600": true,
+  "all18retained": true,
+  "trusted_full_state_reader_required": 18,
+  "reader_details": [
+    {
+      "run": "C1_r1_s20261003",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C1_r1_s20261004",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C1_r1_s20261005",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C1_r2_s20261003",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C1_r2_s20261004",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C1_r2_s20261005",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C1_r3_s20261003",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C1_r3_s20261004",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C1_r3_s20261005",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C2_r1_s20261003",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C2_r1_s20261004",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C2_r1_s20261005",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C2_r2_s20261003",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C2_r2_s20261004",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C2_r2_s20261005",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C2_r3_s20261003",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C2_r3_s20261004",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    },
+    {
+      "run": "C2_r3_s20261005",
+      "weights_only_error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class collections.Counter"
+    }
+  ],
+  "input_hashes": {
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r1_s20261003/final.pt": "90f611ab5b4b3e0d01a22c2ff9a82593d31d94da02bcc804cb604dbb30a274bb",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r1_s20261003/latest.pt": "8b32150d055cc6fa559ae4b6a05e4c11a4019df05212374b87a9fbd0e98301ef",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r1_s20261003/summary.json": "134bcfebc9e84d425b48a0a35fd2dd3528fb5165094c0922fd678f6617d7666d",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r1_s20261004/final.pt": "bdc4114e76f15949054d620191ffd445d53334e9638816a62e2710a1fcd3bcb2",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r1_s20261004/latest.pt": "3beed27386d1de146150fa957fe9b25075760f573ed606ba1ddc4af741625704",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r1_s20261004/summary.json": "3b3a002fba9315c16534a0052dc0853a75dc563c21868e29ec5801e4f8ca56c0",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r1_s20261005/final.pt": "ba3d9a3a3a04004fc8acd3e46b24a073eb31a0162ea2f17174f365052c9dc042",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r1_s20261005/latest.pt": "47b785cb565a57b9ca04035b18d84988c0099635cf9f82ef1eab85e1d7d77c5f",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r1_s20261005/summary.json": "b3e52104c7ac2313fec19c155e65b58c4d56a1bc8eda385c52a740df127fed96",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r2_s20261003/final.pt": "7b5bb489af093020ef23f5bd4a111ff3929ef0deb36e8cb8d653cb0322c2662c",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r2_s20261003/latest.pt": "b2d626eaa0161b58fc3ec4008033be2e7f462a37c7637ccb3702cc5bf6aec73f",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r2_s20261003/summary.json": "b63ed60744072526ea69414cc2adab551251cbbe6d4420b407dd1b9cc755cb43",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r2_s20261004/final.pt": "8590cbb143e5560ad8584a2fe53a761e7fe00f2625e865fe6077b2efc64f0ff2",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r2_s20261004/latest.pt": "63427d5bc1b0b3111458ecfa9eb9effaabe3a2a5f6e1a899e8d5595bdc074d15",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r2_s20261004/summary.json": "c0c7dbe980e2878e1943b9be23bbf2cf774cce147456c81450d64b9be9280efe",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r2_s20261005/final.pt": "83d4ef9bf72af708ab74e24d37a9b2dd76165df734fd897945c1cc050e32b194",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r2_s20261005/latest.pt": "d0fac461c2264ee6a498983a702fa3499424e3e9cfbc9327f99b20c33091b6c7",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r2_s20261005/summary.json": "4e66bbc5c7d352fcf341d139396fc85802518b60c31f10aec52bf2320e2c7807",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r3_s20261003/final.pt": "7b82a9b3aa2e81447d98c8d534ee13a7483dd0272d048ec228056da11cb7327c",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r3_s20261003/latest.pt": "12e546d7a1330d48ca314041ac5da6dc343ef4f2ea21c53dcfcbf167cf352b36",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r3_s20261003/summary.json": "52a182371057f91978a0191a80907e491a2e438d8c31855c1f80895ab5ce6069",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r3_s20261004/final.pt": "7d1daab3aa8aa6581917ab64d3dffb7be14733b7e122fff34ce90a15902eae3e",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r3_s20261004/latest.pt": "6a8334dd8b13577c2d638694041ee576815cf42060281c76f950f3ef30bf7879",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r3_s20261004/summary.json": "011df92f7313037918f9801146be78c5b874f4a4303b58aefbbe600cea68a448",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r3_s20261005/final.pt": "21242987ddccf070ebb3298cca6c67684085573b0bbf0c28d4bd1c52a6c5c77b",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r3_s20261005/latest.pt": "16d695b7015ca8bf3fe03c3d8eab599561edbecf7ba07c95093a15c8dbf8a15d",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C1_r3_s20261005/summary.json": "f1adb3488cfaa8f570fe25e722bd39069bd743b992ddcae3d53367a30baab86f",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r1_s20261003/final.pt": "62fc0afba84a98f41fc3c768ac29fad4b7a05d8f583e229ae53340358c181995",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r1_s20261003/latest.pt": "3bb6050dff13b7fa0cc264bb2aa25b661653708afc0797037af2cab8187a65f8",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r1_s20261003/summary.json": "d248051f4bccb757bcde9e51b4c06407c809d7aee5b365d851d341c34a4a5673",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r1_s20261004/final.pt": "9b2055ef7d4c0cb1abe2bf4b8b25fb3d9bfbc4b278d0ce343cf9ebe3bdee48bd",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r1_s20261004/latest.pt": "a56e359e1e1c2d131624f949a6350f0d15f43396ee8f75cdf70b281a681abd55",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r1_s20261004/summary.json": "ad8a0e5e0addb169783eccb8e5460462ecdf6440464f7da62d53604665d50d85",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r1_s20261005/final.pt": "c5c27a112531696e1e3261529dacd65e919df77351b6de0716daeb480c2fee7a",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r1_s20261005/latest.pt": "687ea42a92f4e1a3fbb868a9b12026c2b1907a3b4becec1558d29cca228091fd",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r1_s20261005/summary.json": "45c7cb83edcef065a072e7b3e463b8916bb32b59f5fb299d79ecb5635da1b635",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r2_s20261003/final.pt": "852cd5138df91b593c2744dfa913bba59b27fbc78c61ce347fbeb4e16b8161b6",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r2_s20261003/latest.pt": "4a3f086679be5a9f81ac95e8cc4bc805483de5f292eae7205bea0abe2c114e6d",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r2_s20261003/summary.json": "7bdaae11d1c9402453e863574ba306d8a5570b5a8507bcb9e060aa3374b5c44b",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r2_s20261004/final.pt": "d5a45225166364955cd060b56c42cbccb09ce51f6f496e68db23495c557f17fa",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r2_s20261004/latest.pt": "cf47e6055fcfd8233e491f8432f9d1e200c5fa4dad30a230d91eeae2a7e0b9d5",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r2_s20261004/summary.json": "f561085357b152a8393179bcfcc4d0621fa517dbaaa4691b52d92736f1e5ff08",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r2_s20261005/final.pt": "856038d38db1485cddafd0e3ce1abb26b60710874ef7fd7ec61531e73bb072a4",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r2_s20261005/latest.pt": "620a67d24c95b092a7e0ed9edd03803319b438cf5bc20d54b1211a66a88d2040",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r2_s20261005/summary.json": "084411e47e9f0611c46bb262d8930869ac8d88daed1804749c94d7f2ebec6634",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r3_s20261003/final.pt": "416403d88b586e5492a7e7f0df51e2f9c1348c68baddd65b8f6bf646b683dd79",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r3_s20261003/latest.pt": "93f775c3f8fa03efb23edb65df913ee933368f3fe0efb389b1ee2e231510eba4",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r3_s20261003/summary.json": "c62717740c149750ae3c3621edbd076351ad8ac94a6f39ff890e5ccc9ab11a3e",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r3_s20261004/final.pt": "5cbee00426adb959ef27c91328f82841e1a10e509317dbfd816520f0ee1306f6",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r3_s20261004/latest.pt": "372702c96af1d423e179176701492e33df4badb7d66cbe3d34d180ca089f5237",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r3_s20261004/summary.json": "296f0f189bf8e8979ef3111bd85026d56eb51ed6ce518747a46c66c810437821",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r3_s20261005/final.pt": "6a94b820bae086175b6272a539672900fa03a1e097a99a613608aed770f87e80",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r3_s20261005/latest.pt": "054a3344d67d02e3b0629f053a8853636335dd0456fa00fe56425bc4a21b6375",
+    "via_experiment/coverage_selection_repeats_20261103/runs/C2_r3_s20261005/summary.json": "490c022291ed73ad0bc3b4328faa2a7bf688a36f7b99d1bcc269f5e5b0ffe2bc"
+  },
+  "audit_source_sha256": "111b81fabb188b835357986d1de0ccb39d3bd879ee6941d57d048fe8edddb45d",
+  "implementation_note": "The frozen verifier uses weights_only=True for full latest states. This independent CPU audit permits full loading of self-generated local scheduler metadata when Counter is rejected. No protocol, checkpoint bytes, training state or selected output changed; recovery was never invoked."
+}

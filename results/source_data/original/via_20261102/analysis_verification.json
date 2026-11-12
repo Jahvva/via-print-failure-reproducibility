@@ -1,0 +1,19 @@
+{
+  "prediction_files_checked": 24,
+  "serialized_prediction_records": 16864,
+  "distinct_evaluation_windows": 2108,
+  "duplicate_ids_within_files": 0,
+  "nonfinite_scores": 0,
+  "labels_consistent_across_models": true,
+  "cohort_id_sets_match_manifest": true,
+  "fit_calibration_review_id_sets_disjoint": true,
+  "small_fit_is_subset_of_large_fit": true,
+  "metric_field_checks": 516,
+  "archived_method_means_reproduced": true,
+  "all_neural_seeds_retained": true,
+  "strict_gate_pass": false,
+  "new_training_updates": 0,
+  "protected_artifacts_verified": 10,
+  "independent_final_validation_ready": false,
+  "default_scope": "LAST"
+}

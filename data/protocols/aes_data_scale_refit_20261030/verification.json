@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "plan_fingerprint": "3e73e19760891f7c262920ebd8bf286062282d7ee4bc9f590adc662236b61f1b",
+  "independent_metric_checks": 68,
+  "serialized_final_prediction_replays": 16864,
+  "common_step_independently_verified": 600,
+  "cluster_bootstrap_and_strict_gate_verified": true,
+  "optimizer_updates": 7200,
+  "protected_artifacts_unchanged": 10,
+  "default_scope": "LAST",
+  "new_design_model_scores": 0,
+  "total_physical_updates_upper_bound": 7200,
+  "inherited_inner_updates": 3600,
+  "new_final_updates": 3600,
+  "total_physical_updates_upper_bound_across_versions": 7299,
+  "explicit_continuation_budget": 7299,
+  "inherited_artifact_hashes_verified": 102
+}

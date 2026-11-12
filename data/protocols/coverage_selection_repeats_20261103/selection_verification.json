@@ -1,0 +1,16 @@
+{
+  "status": "selection_verified",
+  "plan_fingerprint": "9f54378a231407b9cb9a8a8fc09284cf7a5830f0f9553c82960385de3969cfa4",
+  "six_unique_subsets": true,
+  "no_holdout_members": true,
+  "quota_labels_FIT_only": true,
+  "independent_rowwise_trace_steps_checked": 2460,
+  "feature_sanitization": {
+    "FIT_ids_exactly_match_original": true,
+    "feature_matrix_matches_after_removing_graph_y_and_row_label_optical_fields": true,
+    "selection_label_scope": "FIT quota labels only; guarded lookup rejects non-FIT IDs",
+    "validation_labels_used_for_selection_or_coverage_metric": false,
+    "original_metric": "class-conditioned FIT nearest-subset distance, not a percentage or failure-mechanism coverage",
+    "new_primary_metric": "label-blind mean/p95 distance and fixed-radius fraction; selected self-matches excluded in a separate score"
+  }
+}

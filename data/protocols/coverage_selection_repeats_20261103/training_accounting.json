@@ -1,0 +1,7 @@
+{
+  "new_fits": 18,
+  "independent_subsets": 6,
+  "effective_updates": 10800,
+  "physical_upper_bound": 10800,
+  "default_scope": "LAST"
+}

@@ -1,0 +1,20 @@
+{
+  "plan_fingerprint": "a7aac5c564dde7e4b11732b37c5c30f7284cabc342d57ff8aaf0e5b626d16eb3",
+  "unique_windows": 4649,
+  "baseline_nominal_hashes_and_topology_exact": true,
+  "baseline_labels_exact": true,
+  "simulator_replays": 134,
+  "seconds": 409.647019969,
+  "software": {
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "opencv": "4.8.1",
+    "numpy": "1.24.4"
+  },
+  "files_sha256": {
+    "ab_per_window.jsonl": "f2e818b2661f07d63813a47d657075f4a5d20570b05d46664183acab1e79c09a",
+    "ab_counts.csv": "791e421d9c7c0521cadc8f27a8c2abd4c8bcc5a75fe4068d58451fb271e9a3e7"
+  },
+  "manufacturing_calibration": false,
+  "training_runs": 0,
+  "default_scope": "LAST"
+}

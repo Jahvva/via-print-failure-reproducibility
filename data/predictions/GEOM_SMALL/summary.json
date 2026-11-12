@@ -1,0 +1,10 @@
+{
+  "key": "GEOM_SMALL",
+  "family": "GEOM_LR",
+  "arm": "SMALL",
+  "optimizer_updates": 0,
+  "training_ids_sha256": "8af79a3bec330cc763213f42064a470712fe13fd2bba3ff76d462ccba3e2beb0",
+  "fit_only_standardization": true,
+  "checkpoint_sha256": "cc024834ee3cc47ac5db44e44f84d617c0443eebf3c6937150ba8b595b7419f9",
+  "iterations": 101
+}

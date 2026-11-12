@@ -1,0 +1,28 @@
+% Extracted unchanged from the current Paper.tex figure environment.
+\begin{figure}[!htbp]
+		\centering
+		\resizebox{\linewidth}{!}{\begin{tikzpicture}[
+			block/.style={draw,rounded corners=2pt,align=center,font=\small,
+				minimum height=0.95cm,text width=2.35cm,inner sep=4pt},
+			flow/.style={-{Latex[length=2mm]},thick},
+			supervision/.style={-{Latex[length=2mm]},dashed,thick}]
+			\node[block] (target) at (0,0) {Target\\rectangles};
+			\node[block] (graph) at (3.2,0) {Geometry graph\\G3 / W0};
+			\node[block] (gnn) at (6.4,0) {Four-layer\\relation-aware GNN};
+			\node[block] (pool) at (9.6,0) {Global pooling\\and N4 readout};
+			\node[block] (score) at (12.8,0) {Nominal failure\\score};
+			\draw[flow] (target)--(graph);\draw[flow] (graph)--(gnn);
+			\draw[flow] (gnn)--(pool);\draw[flow] (pool)--(score);
+			\node[block] (mask) at (0,-1.8) {Supplied fixed\\ILT mask};
+			\node[block,font=\footnotesize] (sim) at (3.2,-1.8) {Nominal SOCS\\simulation\\(24 focus kernels)};
+			\node[block] (rule) at (6.4,-1.8) {Topology and\\boundary rule};
+			\node[block] (label) at (9.6,-1.8) {Fixed nominal\\label};
+			\node[block] (loss) at (12.8,-1.8) {Cross-entropy\\training loss};
+			\draw[flow] (mask)--(sim);\draw[flow] (sim)--(rule);
+			\draw[flow] (rule)--(label);\draw[supervision] (label)--(loss);
+			\draw[supervision] (score)--(loss);
+			\draw[supervision] (target.south) -- (0,-0.95) -- (6.4,-0.95) -- (rule.north);
+		\end{tikzpicture}}
+		\caption{Target-only prediction and offline supervision. The upper path is used for prediction. The lower path defines labels from supplied masks; optimized masks and printed images are not predictor inputs. Dashed connections identify supervision-related dependencies, not additional prediction features.}
+		\label{fig:workflow}
+	\end{figure}

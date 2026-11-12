@@ -1,0 +1,7 @@
+* -text
+*.pt binary
+*.npz binary
+*.pdf binary
+*.jsonl -diff
+MANIFEST.json -diff
+results/source_data/**/*.jsonl -diff

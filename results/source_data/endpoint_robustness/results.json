@@ -1,0 +1,745 @@
+{
+  "plan_fingerprint": "55b730c6141e8ee0a1f7627ad398b96c6c377fde39909c71e38c96f339a8773c",
+  "completed_new_fits": 12,
+  "optimizer_updates": 7200,
+  "fits": [
+    {
+      "key": "T14_SMALL_s20261003",
+      "tolerance_nm": 14,
+      "arm": "SMALL",
+      "seed": 20261003,
+      "updates": 600,
+      "initial_state_sha256": "5c86da4507cc0cf2674f02177956c91509b813190e1e0c4d75c4101bd8b4b8f9",
+      "final_state_sha256": "1be3541fc30ab61e5b904d70dccec91df87fbd00fea930c62db484d13f423729",
+      "checkpoint_sha256": "fb20f84d1dc8c7807c5fca890d59821ce50f3a1c125fbb32a856ab69899f38fc",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T14_SMALL_s20261003.pt",
+      "fit_ids_sha256": "8af79a3bec330cc763213f42064a470712fe13fd2bba3ff76d462ccba3e2beb0",
+      "draws_sha256": "cc9aef9146550019234ad9df42d2a77865a32790483b8bb77a6f872f39dc5eb6",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 38.868265447999995,
+      "loss_last": 0.012113431468605995
+    },
+    {
+      "key": "T14_SMALL_s20261004",
+      "tolerance_nm": 14,
+      "arm": "SMALL",
+      "seed": 20261004,
+      "updates": 600,
+      "initial_state_sha256": "623f6d1f37fee344efa79b8e22a33e77203b2df138e58f554b87cd35cedd4170",
+      "final_state_sha256": "3faed7d844029dde94231235ea56da3e11bfda75d6b09ae2fab0925212820888",
+      "checkpoint_sha256": "df40af382251d63b8e1e6470fa37a8f12cb8fbc7d271363af767cb0a808f362c",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T14_SMALL_s20261004.pt",
+      "fit_ids_sha256": "8af79a3bec330cc763213f42064a470712fe13fd2bba3ff76d462ccba3e2beb0",
+      "draws_sha256": "9c07fda5ff943f4160b196637ed7e214cd03f2ad1bb8b4d8737f9d0efa113e94",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 35.923048099999995,
+      "loss_last": 0.0432911291718483
+    },
+    {
+      "key": "T14_SMALL_s20261005",
+      "tolerance_nm": 14,
+      "arm": "SMALL",
+      "seed": 20261005,
+      "updates": 600,
+      "initial_state_sha256": "2a18f6df2ba139dc63af5b5e4503e711ff0556125b00fc5112cb456c00adfbe0",
+      "final_state_sha256": "1e6ac7095d68e68075019f2c32e0d210e5e6b579f94121953147f1da2460debf",
+      "checkpoint_sha256": "c2ce149477b9586edf7404bf10d22882f86e906affe2d63bffe54388ae4ceaf4",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T14_SMALL_s20261005.pt",
+      "fit_ids_sha256": "8af79a3bec330cc763213f42064a470712fe13fd2bba3ff76d462ccba3e2beb0",
+      "draws_sha256": "6e4193274a4d0fffdf062769b62a49a9c110b7beb97b5e30651530a0f10b44de",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 35.110051807000005,
+      "loss_last": 0.01173828262835741
+    },
+    {
+      "key": "T14_LARGE_s20261003",
+      "tolerance_nm": 14,
+      "arm": "LARGE",
+      "seed": 20261003,
+      "updates": 600,
+      "initial_state_sha256": "5c86da4507cc0cf2674f02177956c91509b813190e1e0c4d75c4101bd8b4b8f9",
+      "final_state_sha256": "b4a7925d3d1233465d4928ec698a9eda9a486654d82f67b54e2b545eeb4306c6",
+      "checkpoint_sha256": "a4ef78ca3967d0ae14dead51a175f69caed65ad42be8ee4c6985e7ea17319d60",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T14_LARGE_s20261003.pt",
+      "fit_ids_sha256": "56345646fa6b9a3bee3309cd4c24280f08e07080b7bbd4f73cd7c4fe9898a118",
+      "draws_sha256": "b0da746359ef7120ecbebc45df59355ae4a90b83aeda231b4f7504f87fad4562",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 37.389029767999986,
+      "loss_last": 0.10105979442596436
+    },
+    {
+      "key": "T14_LARGE_s20261004",
+      "tolerance_nm": 14,
+      "arm": "LARGE",
+      "seed": 20261004,
+      "updates": 600,
+      "initial_state_sha256": "623f6d1f37fee344efa79b8e22a33e77203b2df138e58f554b87cd35cedd4170",
+      "final_state_sha256": "d01098d70bb140210990dcfea47cadf7ff222c713de8e0103e2c5ef5dc1048a5",
+      "checkpoint_sha256": "bf02803b3d713c514d3d7639e96fcb029235207153c14972dcc23033e5019e02",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T14_LARGE_s20261004.pt",
+      "fit_ids_sha256": "56345646fa6b9a3bee3309cd4c24280f08e07080b7bbd4f73cd7c4fe9898a118",
+      "draws_sha256": "1b420cd63a35d8b343cb483d2deb11ef8da4c0b0c83da17291bb1996c05bbc29",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 35.20687881399999,
+      "loss_last": 0.048161376267671585
+    },
+    {
+      "key": "T14_LARGE_s20261005",
+      "tolerance_nm": 14,
+      "arm": "LARGE",
+      "seed": 20261005,
+      "updates": 600,
+      "initial_state_sha256": "2a18f6df2ba139dc63af5b5e4503e711ff0556125b00fc5112cb456c00adfbe0",
+      "final_state_sha256": "a258e428fa0faf354ebb018a474a35d03e95af63784d0e0f66928d2514861640",
+      "checkpoint_sha256": "6740651a476519a6a90519cef3d41edeb18b337b159e056c49b39fd84106fdd5",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T14_LARGE_s20261005.pt",
+      "fit_ids_sha256": "56345646fa6b9a3bee3309cd4c24280f08e07080b7bbd4f73cd7c4fe9898a118",
+      "draws_sha256": "6bb569ec71fd62fdaacdc1e05c651c6715f804740c0ad5a201772e1a0a066034",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 37.556793174999996,
+      "loss_last": 0.1252334862947464
+    },
+    {
+      "key": "T16_SMALL_s20261003",
+      "tolerance_nm": 16,
+      "arm": "SMALL",
+      "seed": 20261003,
+      "updates": 600,
+      "initial_state_sha256": "5c86da4507cc0cf2674f02177956c91509b813190e1e0c4d75c4101bd8b4b8f9",
+      "final_state_sha256": "df2fdd524743211fa19efa283ee0b2257e006fe57835e49f6349d7b2921845b3",
+      "checkpoint_sha256": "91632233d67d83db6276dcad63b29245f2b12115346659b382fb720a04762a9f",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T16_SMALL_s20261003.pt",
+      "fit_ids_sha256": "8af79a3bec330cc763213f42064a470712fe13fd2bba3ff76d462ccba3e2beb0",
+      "draws_sha256": "6becd631a84983c8a0f195868e7fb37dc9f31f0e14c824ef9d0c2ae27c7b7690",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 36.487816700000025,
+      "loss_last": 0.07492262870073318
+    },
+    {
+      "key": "T16_SMALL_s20261004",
+      "tolerance_nm": 16,
+      "arm": "SMALL",
+      "seed": 20261004,
+      "updates": 600,
+      "initial_state_sha256": "623f6d1f37fee344efa79b8e22a33e77203b2df138e58f554b87cd35cedd4170",
+      "final_state_sha256": "b6a302c0035d9eedfb91bb2fa51b5391e33f8d532e777996a1fce8dea2d6df10",
+      "checkpoint_sha256": "0e048ec8986738f0d625c4b807c09db7cd32060790a42fd5127ec6e43a64ed27",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T16_SMALL_s20261004.pt",
+      "fit_ids_sha256": "8af79a3bec330cc763213f42064a470712fe13fd2bba3ff76d462ccba3e2beb0",
+      "draws_sha256": "1f6c10a1cdeb29efae97a49283031fe0bb1c77bd5dc175e5e6fb49618e065973",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 38.39802358899999,
+      "loss_last": 0.07902052998542786
+    },
+    {
+      "key": "T16_SMALL_s20261005",
+      "tolerance_nm": 16,
+      "arm": "SMALL",
+      "seed": 20261005,
+      "updates": 600,
+      "initial_state_sha256": "2a18f6df2ba139dc63af5b5e4503e711ff0556125b00fc5112cb456c00adfbe0",
+      "final_state_sha256": "88912312b6c63f60c19767a970beeb88dac254b059bd864224d1d4bab9f748dd",
+      "checkpoint_sha256": "62d91739b74327480cbaeec6ef87783cbb97e0aa0b8d7e5e8fd76cdc70d26b15",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T16_SMALL_s20261005.pt",
+      "fit_ids_sha256": "8af79a3bec330cc763213f42064a470712fe13fd2bba3ff76d462ccba3e2beb0",
+      "draws_sha256": "6f75c436f041a798c2982ed6cadc45bb8f2d616a6d2aeadbb717d5fd18b6e364",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 37.52595465000002,
+      "loss_last": 0.058320991694927216
+    },
+    {
+      "key": "T16_LARGE_s20261003",
+      "tolerance_nm": 16,
+      "arm": "LARGE",
+      "seed": 20261003,
+      "updates": 600,
+      "initial_state_sha256": "5c86da4507cc0cf2674f02177956c91509b813190e1e0c4d75c4101bd8b4b8f9",
+      "final_state_sha256": "977039ea7cb33178c83b7e3b78d480c4e309a51dd04ec87edf42b6172f8ff697",
+      "checkpoint_sha256": "914b3950db1bd5a0e4e974bca7ef3a2f1645c8b469ec8df9f62f2484559bd10f",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T16_LARGE_s20261003.pt",
+      "fit_ids_sha256": "56345646fa6b9a3bee3309cd4c24280f08e07080b7bbd4f73cd7c4fe9898a118",
+      "draws_sha256": "60a4825f37a6bf88d71bf1ac3e1ae9aaabc57273f17e5189a46f76165451206f",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 39.265820555999994,
+      "loss_last": 0.3862506151199341
+    },
+    {
+      "key": "T16_LARGE_s20261004",
+      "tolerance_nm": 16,
+      "arm": "LARGE",
+      "seed": 20261004,
+      "updates": 600,
+      "initial_state_sha256": "623f6d1f37fee344efa79b8e22a33e77203b2df138e58f554b87cd35cedd4170",
+      "final_state_sha256": "d07b927eb9a5581fd8cb3eea990b15e79a588ab6345b4782db37933f5940d25f",
+      "checkpoint_sha256": "aa1d0e77d898b6def3e3ed00ab7c8b4d75ba0e2dc22275fe741c8c3bf5ad7b08",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T16_LARGE_s20261004.pt",
+      "fit_ids_sha256": "56345646fa6b9a3bee3309cd4c24280f08e07080b7bbd4f73cd7c4fe9898a118",
+      "draws_sha256": "7f561e4e3f22035f663fd032b144ee4fa791e32993b4af624d316a941f079843",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 37.11675057100001,
+      "loss_last": 0.2795890271663666
+    },
+    {
+      "key": "T16_LARGE_s20261005",
+      "tolerance_nm": 16,
+      "arm": "LARGE",
+      "seed": 20261005,
+      "updates": 600,
+      "initial_state_sha256": "2a18f6df2ba139dc63af5b5e4503e711ff0556125b00fc5112cb456c00adfbe0",
+      "final_state_sha256": "dc65ffa416e85331d4c2d34f96d34f240d45d67ed04ca2ced1afde9826df655b",
+      "checkpoint_sha256": "153e7b4e6dfa259a3c538b512e16f64148078cb8c916eab620e048320274533f",
+      "checkpoint": "GNN_HSD_reproduction/via_experiment/label_endpoint_sensitivity_20261104/T16_LARGE_s20261005.pt",
+      "fit_ids_sha256": "56345646fa6b9a3bee3309cd4c24280f08e07080b7bbd4f73cd7c4fe9898a118",
+      "draws_sha256": "30b39eac14eb1ac6d23af3686c318c298b8e9b0f71e62b0553998acfaabea477",
+      "lr_changes": [
+        [
+          1,
+          0.001
+        ],
+        [
+          301,
+          0.0003
+        ],
+        [
+          451,
+          8.999999999999999e-05
+        ]
+      ],
+      "bn_counters": {
+        "encoder.0.fusions.0.1.num_batches_tracked": 600,
+        "encoder.0.fusions.0.5.num_batches_tracked": 600,
+        "encoder.0.fusions.1.1.num_batches_tracked": 600,
+        "encoder.0.fusions.1.5.num_batches_tracked": 600,
+        "encoder.0.lin_src.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.1.num_batches_tracked": 600,
+        "encoder.1.fusions.0.5.num_batches_tracked": 600,
+        "encoder.1.fusions.1.1.num_batches_tracked": 600,
+        "encoder.1.fusions.1.5.num_batches_tracked": 600,
+        "encoder.1.lin_src.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.1.num_batches_tracked": 600,
+        "encoder.2.fusions.0.5.num_batches_tracked": 600,
+        "encoder.2.fusions.1.1.num_batches_tracked": 600,
+        "encoder.2.fusions.1.5.num_batches_tracked": 600,
+        "encoder.2.lin_src.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.1.num_batches_tracked": 600,
+        "encoder.3.fusions.0.5.num_batches_tracked": 600,
+        "encoder.3.fusions.1.1.num_batches_tracked": 600,
+        "encoder.3.fusions.1.5.num_batches_tracked": 600,
+        "encoder.3.lin_src.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+        "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+        "head.bn.num_batches_tracked": 600
+      },
+      "seconds": 36.522773030999986,
+      "loss_last": 0.3198513388633728
+    }
+  ],
+  "calibration_locked_before_review": true,
+  "calibration_sha256": "dd2dfba8e048d88c5df2e795c62b2c114dfa89596907a53105188ffe1c270b36",
+  "baseline_15nm_reproduced": true,
+  "software": {
+    "torch": "2.0.1+cu118",
+    "numpy": "1.24.4",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "seconds": 459.154286752,
+  "ab_results_sha256": "f76a48e77f1714247ea7e53de18b0bb21b93955f50b94697312ebb296a4a00a3",
+  "default_scope": "LAST",
+  "old_artifacts_unchanged": true,
+  "files_sha256": {
+    "predictions.csv": "3b9b2d691a0c335e2b073ed732fd05fe3b82e86970a57f65e23afc326cc00f9d",
+    "seed_metrics.csv": "6f3467bca5b6776ac32ad06bcbbbc4eaf88092c3e9f01ef35394c385ea803f5a",
+    "comparisons.csv": "00968b38f3b302ec45658b5298866f337b373420cdf468db892589ced0349f6f",
+    "bootstrap_differences.npz": "46e1850367c98a8fe755b884b630645284984d4c96b15531772843e3f855f8e9"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "training_plan_fingerprint": "5e5a9678d1f84ca9041fd36cbb3a73320849100551249768d17ff1bc352e8a6d",
+  "source_sha256": "ade896e2fed1ccfcb2d2b8940b60ac9bf10f0535be25f110f180f4c0d3c6014e",
+  "bootstrap_replicates": 1000,
+  "RNG_by_domain": {
+    "calibration": 2026110301,
+    "AES_spatial_review": 2026110302,
+    "GCD_development_review": 2026110303
+  },
+  "contrasts": [
+    [
+      "C2_DIVERSE",
+      "C1_COMPACT"
+    ],
+    [
+      "E_LARGE",
+      "E_SMALL"
+    ],
+    [
+      "C1_COMPACT",
+      "A_SMALL"
+    ],
+    [
+      "C2_DIVERSE",
+      "A_SMALL"
+    ],
+    [
+      "B_LARGE",
+      "A_SMALL"
+    ],
+    [
+      "E_LARGE",
+      "B_LARGE"
+    ]
+  ],
+  "primary_contrasts": 2,
+  "pointwise_conditional_intervals": true,
+  "before_new_review_inference": true,
+  "seed_set_fixed": [
+    20261003,
+    20261004,
+    20261005
+  ],
+  "no_method_seed_or_budget_selection": true,
+  "fingerprint": "6da8dea54a8b7893306d9eee54de4621fd1179d52089b1a67e31a51d1df590c7"
+}

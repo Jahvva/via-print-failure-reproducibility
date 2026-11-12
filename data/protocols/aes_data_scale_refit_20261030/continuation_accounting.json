@@ -1,0 +1,11 @@
+{
+  "inherited_effective_updates": 3600,
+  "new_effective_updates": 3600,
+  "total_effective_updates": 7200,
+  "prior_discarded_updates_upper_bound": 99,
+  "total_physical_updates_upper_bound": 7299,
+  "total_physical_update_budget": 7299,
+  "new_inner_updates": 0,
+  "new_methods_or_step_search": false,
+  "default_scope": "LAST"
+}

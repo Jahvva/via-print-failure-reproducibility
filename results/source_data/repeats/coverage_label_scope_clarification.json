@@ -1,0 +1,9 @@
+{
+  "protocol_fingerprint": "9f54378a231407b9cb9a8a8fc09284cf7a5830f0f9553c82960385de3969cfa4",
+  "selection_uses_FIT_labels": "FIT labels define both fixed class quotas and class-stratified candidate pools; medoid/farthest calculations are within these FIT strata.",
+  "new_primary_coverage": "Unconditioned nearest distance to all selected geometry vectors, no label argument; FIT-only scaler and radii.",
+  "original_coverage": "Label-conditioned FIT nearest distance uses FIT labels for reporting strata, never validation labels.",
+  "meaning_of_quota_only_shorthand_in_sealed_metadata": "Label access is restricted to FIT class membership. It is not a claim that selection ignores FIT label-dependent strata.",
+  "validation_label_access_for_selection_or_coverage": false,
+  "no_selection_or_training_change": true
+}

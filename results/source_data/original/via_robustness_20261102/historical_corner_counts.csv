@@ -1,0 +1,9 @@
+historical_design,endpoint,n,failures,passes,changed_from_nominal
+aes_via1,nominal,1024,864,160,0
+aes_via1,maximum,1024,339,685,525
+aes_via1,minimum,1024,1024,0,160
+aes_via1,any_corner_failure,1024,1024,0,160
+gcd_via1,nominal,363,304,59,0
+gcd_via1,maximum,363,96,267,208
+gcd_via1,minimum,363,363,0,59
+gcd_via1,any_corner_failure,363,363,0,59

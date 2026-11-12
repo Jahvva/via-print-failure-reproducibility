@@ -1,0 +1,7 @@
+# Direct dependencies observed in the existing Python 3.10 WSL environment.
+# Not independently validated by installing into a fresh environment.
+# Install the historical PyTorch CUDA 11.8 wheel separately as documented below.
+numpy==1.24.4
+scipy==1.10.1
+scikit-learn==1.7.2
+torch-geometric==2.4.0

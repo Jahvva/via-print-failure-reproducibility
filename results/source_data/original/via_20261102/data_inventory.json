@@ -1,0 +1,47 @@
+[
+  {
+    "dataset": "Reused target layouts and supplied ILT masks",
+    "access_route": "reused public source",
+    "location": "https://github.com/shelljane/lithobench",
+    "status": "upstream distribution linked",
+    "supports": "nominal labels and geometry-only predictor inputs",
+    "rights": "dataset redistribution terms not established from the code licence"
+  },
+  {
+    "dataset": "Nominal labels and spatial cohort assignments",
+    "access_route": "public repository",
+    "status": "planned; local archived data available, public deposit and identifier absent",
+    "supports": "all controlled comparisons",
+    "rights": "derived-data licence unconfirmed"
+  },
+  {
+    "dataset": "Per-window predictions and archived interval summaries",
+    "access_route": "public repository",
+    "status": "planned; local archived records available, no public identifier",
+    "supports": "Figures 2–4 and full-seed appendix",
+    "rights": "derived-data licence unconfirmed"
+  },
+  {
+    "dataset": "Figure source tables",
+    "access_route": "within paper or supplement",
+    "status": "local source-data supplement prepared; not submitted or publicly deposited",
+    "supports": "Figures 2–4, seven quantitative panels",
+    "rights": "author confirmation pending"
+  },
+  {
+    "dataset": "Model checkpoints and training protocols",
+    "access_route": "public repository",
+    "status": "planned; preserved locally, complete training release not part of this figure package",
+    "supports": "predictor reproducibility",
+    "rights": "software and model licences to be recorded separately"
+  },
+  {
+    "dataset": "Reserved external OPC candidates",
+    "access_route": "reused public source",
+    "location": "https://huggingface.co/datasets/s11ss/LithoSim",
+    "revision": "758c03bc9843b8bc97472064a4780feb07d4b572",
+    "status": "167 input groups reserved, no classification labels or model scores",
+    "supports": "future external qualification only; no completed performance claim",
+    "rights": "current card lists AFL-3.0; fixed-release redistribution terms require verification"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "prediction_FPR_checks": 72,
+  "all_new_fits": 12,
+  "effective_updates": 11109,
+  "class_specific_exposures_equal": true,
+  "event_order_verified": true,
+  "old_protected_files_unchanged": 10,
+  "default_scope": "LAST",
+  "independent_bootstrap_metric_checks": 162000,
+  "contrast_interval_checks": 108,
+  "BN_update_counts_verified": true
+}

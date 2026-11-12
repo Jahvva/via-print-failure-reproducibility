@@ -1,0 +1,21 @@
+{
+  "completed": "2026-11-03",
+  "analysis_version": "20261102",
+  "selected_route": "controlled_data_coverage_and_evaluation_sensitivity_study",
+  "start_method_ablations": false,
+  "continue_novel_method_superiority_claim": false,
+  "rationale": [
+    "Conditional AES coverage improvement supported",
+    "GCD FPR98 mean-difference interval includes zero",
+    "Review FPR98 contrasts against GEOM-LARGE include zero",
+    "Current secondary-label negative supports are 14/18/10, all below 20",
+    "Architecture fixed; component-specific contributions not identified",
+    "Qualified independent final validation absent"
+  ],
+  "post_hoc": true,
+  "new_training_updates": 0,
+  "primary_labels_changed": false,
+  "original_thresholds_changed": false,
+  "default_scope": "LAST",
+  "independent_numerical_checks": 216096
+}

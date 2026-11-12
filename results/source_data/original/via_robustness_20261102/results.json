@@ -1,0 +1,171 @@
+{
+  "analysis": "post_hoc_conditional_uncertainty_and_archived_label_sensitivity",
+  "replicates": 3000,
+  "cohorts": [
+    {
+      "cohort": "calibration",
+      "windows": 823,
+      "positive": 695,
+      "negative": 128,
+      "resampling_units": 227,
+      "minimum_cluster_size": 1,
+      "maximum_cluster_size": 16,
+      "valid_replicates": 3000,
+      "skipped_replicates": 0,
+      "rng_seed": 2026110201,
+      "unit_definition": "archived merged spatial component"
+    },
+    {
+      "cohort": "AES_spatial_review",
+      "windows": 922,
+      "positive": 798,
+      "negative": 124,
+      "resampling_units": 260,
+      "minimum_cluster_size": 1,
+      "maximum_cluster_size": 15,
+      "valid_replicates": 3000,
+      "skipped_replicates": 0,
+      "rng_seed": 2026110202,
+      "unit_definition": "archived merged spatial component"
+    },
+    {
+      "cohort": "GCD_development_review",
+      "windows": 363,
+      "positive": 304,
+      "negative": 59,
+      "resampling_units": 37,
+      "minimum_cluster_size": 1,
+      "maximum_cluster_size": 24,
+      "valid_replicates": 3000,
+      "skipped_replicates": 0,
+      "rng_seed": 2026110203,
+      "unit_definition": "archived 16x16 source-index block"
+    }
+  ],
+  "label_sensitivity": [
+    {
+      "phase": "historical",
+      "cohort": "calibration",
+      "n_full": 202,
+      "excluded": 51,
+      "retained_failures": 146,
+      "retained_passes": 5,
+      "eligible": false,
+      "excluded_passes": 25,
+      "full_passes": 30
+    },
+    {
+      "phase": "historical",
+      "cohort": "GCD_development_review",
+      "n_full": 363,
+      "excluded": 95,
+      "retained_failures": 258,
+      "retained_passes": 10,
+      "eligible": false,
+      "excluded_passes": 49,
+      "full_passes": 59
+    },
+    {
+      "phase": "current",
+      "cohort": "calibration",
+      "n_full": 823,
+      "excluded": 208,
+      "retained_failures": 601,
+      "retained_passes": 14,
+      "eligible": false,
+      "excluded_passes": 114,
+      "full_passes": 128
+    },
+    {
+      "phase": "current",
+      "cohort": "AES_spatial_review",
+      "n_full": 922,
+      "excluded": 223,
+      "retained_failures": 681,
+      "retained_passes": 18,
+      "eligible": false,
+      "excluded_passes": 106,
+      "full_passes": 124
+    },
+    {
+      "phase": "current",
+      "cohort": "GCD_development_review",
+      "n_full": 363,
+      "excluded": 95,
+      "retained_failures": 258,
+      "retained_passes": 10,
+      "eligible": false,
+      "excluded_passes": 49,
+      "full_passes": 59
+    }
+  ],
+  "printed_variant_groups": 15,
+  "same_target_label_conflicts": 0,
+  "native_label_cache_records_read": 6361,
+  "main_FPR98_differences": [
+    {
+      "cohort": "calibration",
+      "comparison": "LARGE_minus_SMALL",
+      "metric": "FPR98_pct",
+      "estimate": -4.6875,
+      "ci95_low": -16.12065226819325,
+      "ci95_high": 3.582644628099177,
+      "n_resampling_units": 227,
+      "valid_replicates": 3000
+    },
+    {
+      "cohort": "calibration",
+      "comparison": "LARGE_minus_GEOM_LARGE",
+      "metric": "FPR98_pct",
+      "estimate": -14.583333333333329,
+      "ci95_low": -27.374694135290873,
+      "ci95_high": -2.1501075268817376,
+      "n_resampling_units": 227,
+      "valid_replicates": 3000
+    },
+    {
+      "cohort": "AES_spatial_review",
+      "comparison": "LARGE_minus_SMALL",
+      "metric": "FPR98_pct",
+      "estimate": -13.172043010752674,
+      "ci95_low": -26.544767244308535,
+      "ci95_high": -4.596394984326017,
+      "n_resampling_units": 260,
+      "valid_replicates": 3000
+    },
+    {
+      "cohort": "AES_spatial_review",
+      "comparison": "LARGE_minus_GEOM_LARGE",
+      "metric": "FPR98_pct",
+      "estimate": -8.602150537634401,
+      "ci95_low": -22.702530946065426,
+      "ci95_high": 4.255773777050371,
+      "n_resampling_units": 260,
+      "valid_replicates": 3000
+    },
+    {
+      "cohort": "GCD_development_review",
+      "comparison": "LARGE_minus_SMALL",
+      "metric": "FPR98_pct",
+      "estimate": -5.649717514124291,
+      "ci95_low": -19.49885195168213,
+      "ci95_high": 10.582611832611835,
+      "n_resampling_units": 37,
+      "valid_replicates": 3000
+    },
+    {
+      "cohort": "GCD_development_review",
+      "comparison": "LARGE_minus_GEOM_LARGE",
+      "metric": "FPR98_pct",
+      "estimate": -14.68926553672317,
+      "ci95_low": -32.05128205128206,
+      "ci95_high": 5.678973717146429,
+      "n_resampling_units": 37,
+      "valid_replicates": 3000
+    }
+  ],
+  "independent_designs": 2,
+  "new_training_updates": 0,
+  "default_scope": "LAST",
+  "strict_calibration_gate_changed": false
+}

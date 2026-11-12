@@ -1,0 +1,10 @@
+{
+  "normalized_schedule_consistent": true,
+  "fixed_terminal_checkpoint_rule_consistent": true,
+  "no_best_checkpoint_selection": true,
+  "off_by_one_error_found": false,
+  "exact_class_presentation_match": true,
+  "exact_class_normalized_LR_weight_match": false,
+  "equal_compute_or_optimizer_trajectory": false,
+  "new_model_updates": 0
+}

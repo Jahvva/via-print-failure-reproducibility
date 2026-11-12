@@ -1,0 +1,8 @@
+{
+  "new_fits": 12,
+  "new_effective_updates": 11109,
+  "physical_updates_upper_bound": 11109,
+  "inherited_models": 6,
+  "inherited_updates_not_reexecuted": 3600,
+  "default_scope": "LAST"
+}

@@ -1,0 +1,163 @@
+{
+  "promote_expanded_GNN": false,
+  "comparison": {
+    "LARGE_s20261003": {
+      "SMALL_s20261003": {
+        "candidate_minus_reference_FPR98": -0.1171875,
+        "ci95": [
+          -0.2580861175115207,
+          0.04002459016393433
+        ],
+        "bootstrap_spatial_components": 227,
+        "valid_replicates": 1000,
+        "skipped_replicates": 0,
+        "checks": {
+          "FPR98_lower": true,
+          "FPR95_no_worse": true,
+          "AP_no_worse": true,
+          "hard95_no_worse": true,
+          "hard98_no_worse": false,
+          "paired_CI_upper_below0": false
+        },
+        "passes": false
+      },
+      "GEOM_LARGE": {
+        "candidate_minus_reference_FPR98": -0.2109375,
+        "ci95": [
+          -0.34960365853658537,
+          -0.021119424882629086
+        ],
+        "bootstrap_spatial_components": 227,
+        "valid_replicates": 1000,
+        "skipped_replicates": 0,
+        "checks": {
+          "FPR98_lower": true,
+          "FPR95_no_worse": true,
+          "AP_no_worse": true,
+          "hard95_no_worse": true,
+          "hard98_no_worse": true,
+          "paired_CI_upper_below0": true
+        },
+        "passes": true
+      }
+    },
+    "LARGE_s20261004": {
+      "SMALL_s20261004": {
+        "candidate_minus_reference_FPR98": 0.015625,
+        "ci95": [
+          -0.1558125162633359,
+          0.07897368421052631
+        ],
+        "bootstrap_spatial_components": 227,
+        "valid_replicates": 1000,
+        "skipped_replicates": 0,
+        "checks": {
+          "FPR98_lower": false,
+          "FPR95_no_worse": true,
+          "AP_no_worse": true,
+          "hard95_no_worse": false,
+          "hard98_no_worse": false,
+          "paired_CI_upper_below0": false
+        },
+        "passes": false
+      },
+      "GEOM_LARGE": {
+        "candidate_minus_reference_FPR98": -0.0703125,
+        "ci95": [
+          -0.23433075933075936,
+          0.056344671804411404
+        ],
+        "bootstrap_spatial_components": 227,
+        "valid_replicates": 1000,
+        "skipped_replicates": 0,
+        "checks": {
+          "FPR98_lower": true,
+          "FPR95_no_worse": true,
+          "AP_no_worse": true,
+          "hard95_no_worse": false,
+          "hard98_no_worse": true,
+          "paired_CI_upper_below0": false
+        },
+        "passes": false
+      }
+    },
+    "LARGE_s20261005": {
+      "SMALL_s20261005": {
+        "candidate_minus_reference_FPR98": -0.0390625,
+        "ci95": [
+          -0.17442781265089335,
+          0.07476635514018692
+        ],
+        "bootstrap_spatial_components": 227,
+        "valid_replicates": 1000,
+        "skipped_replicates": 0,
+        "checks": {
+          "FPR98_lower": true,
+          "FPR95_no_worse": true,
+          "AP_no_worse": true,
+          "hard95_no_worse": false,
+          "hard98_no_worse": true,
+          "paired_CI_upper_below0": false
+        },
+        "passes": false
+      },
+      "GEOM_LARGE": {
+        "candidate_minus_reference_FPR98": -0.15625,
+        "ci95": [
+          -0.29097763347763345,
+          -0.01724137931034486
+        ],
+        "bootstrap_spatial_components": 227,
+        "valid_replicates": 1000,
+        "skipped_replicates": 0,
+        "checks": {
+          "FPR98_lower": true,
+          "FPR95_no_worse": true,
+          "AP_no_worse": true,
+          "hard95_no_worse": false,
+          "hard98_no_worse": true,
+          "paired_CI_upper_below0": true
+        },
+        "passes": false
+      }
+    }
+  },
+  "thresholds95_98": {
+    "GEOM_SMALL": {
+      "95": -1.8711821694307686,
+      "98": -2.4447085311748094
+    },
+    "SMALL_s20261003": {
+      "95": -1.6640437841415405,
+      "98": -3.3288609981536865
+    },
+    "SMALL_s20261004": {
+      "95": -0.7208195626735687,
+      "98": -3.2299201488494873
+    },
+    "SMALL_s20261005": {
+      "95": -1.3060771226882935,
+      "98": -3.399905562400818
+    },
+    "GEOM_LARGE": {
+      "95": -1.5796984405727783,
+      "98": -2.260916985143208
+    },
+    "LARGE_s20261003": {
+      "95": -1.9776837229728699,
+      "98": -2.7509188652038574
+    },
+    "LARGE_s20261004": {
+      "95": -1.7935524582862854,
+      "98": -2.924068808555603
+    },
+    "LARGE_s20261005": {
+      "95": -1.601269543170929,
+      "98": -2.603696644306183
+    }
+  },
+  "uses": "AEScalibrationonly;developmentreviewsnotyetinferred",
+  "default_scope": "LAST",
+  "automatic_policy_change": false,
+  "fingerprint": "de91daea7a85598d2aa1b99e307363a4a7774621b818b374752d2f17ffde0307"
+}

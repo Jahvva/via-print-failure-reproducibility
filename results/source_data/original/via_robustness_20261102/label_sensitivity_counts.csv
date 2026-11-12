@@ -1,0 +1,6 @@
+phase,cohort,n_full,excluded,retained_failures,retained_passes,eligible,excluded_passes,full_passes
+historical,calibration,202,51,146,5,False,25,30
+historical,GCD_development_review,363,95,258,10,False,49,59
+current,calibration,823,208,601,14,False,114,128
+current,AES_spatial_review,922,223,681,18,False,106,124
+current,GCD_development_review,363,95,258,10,False,49,59

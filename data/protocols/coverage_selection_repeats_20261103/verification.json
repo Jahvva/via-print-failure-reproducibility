@@ -1,0 +1,12 @@
+{
+  "status": "verified",
+  "independent_subsets_per_policy": 3,
+  "model_seeds_per_subset": 3,
+  "new_fits": 18,
+  "weighted_bootstrap_metric_checks": 162000,
+  "contrast_interval_endpoint_checks": 36,
+  "event_chain_verified": true,
+  "all_fits_then_threshold_lock_then_review": true,
+  "FIT_modes_diagnosed_before_training": true,
+  "default_scope": "LAST"
+}

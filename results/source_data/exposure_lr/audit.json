@@ -1,0 +1,751 @@
+{
+  "runtime": {
+    "torch": "2.0.1+cu118",
+    "scheduler_source": "/opt/envs/inference/lib/python3.10/site-packages/torch/optim/lr_scheduler.py",
+    "scheduler_source_sha256": "ae68600e8e4d7e341cfa977793bf6979cf991a207bca2dacc26a2328c2e24c55",
+    "audit_mode": "CPU checkpoint reads and scalar zero-gradient scheduler replay; no project-model optimization or inference",
+    "utc": "2026-11-03T09:29:52.487623+00:00"
+  },
+  "training_plan_fingerprint": "5e5a9678d1f84ca9041fd36cbb3a73320849100551249768d17ff1bc352e8a6d",
+  "phase_summaries": {
+    "E_SMALL": {
+      "steps": 598,
+      "milestones_after_updates": [
+        299,
+        449
+      ],
+      "first_update_using_decayed_LR": [
+        300,
+        450
+      ],
+      "phases": [
+        {
+          "first_update": 1,
+          "last_update": 299,
+          "updates": 299,
+          "LR": 0.001,
+          "fraction_of_updates": 0.5
+        },
+        {
+          "first_update": 300,
+          "last_update": 449,
+          "updates": 150,
+          "LR": 0.0003,
+          "fraction_of_updates": 0.2508361204013378
+        },
+        {
+          "first_update": 450,
+          "last_update": 598,
+          "updates": 149,
+          "LR": 8.999999999999999e-05,
+          "fraction_of_updates": 0.2491638795986622
+        }
+      ],
+      "milestone_progress_fractions": [
+        0.5,
+        0.7508361204013378
+      ],
+      "sum_LR_per_optimizer_update": 0.35741000000000045,
+      "terminal_LR": 8.999999999999999e-05
+    },
+    "E_LARGE": {
+      "steps": 1905,
+      "milestones_after_updates": [
+        953,
+        1429
+      ],
+      "first_update_using_decayed_LR": [
+        954,
+        1430
+      ],
+      "phases": [
+        {
+          "first_update": 1,
+          "last_update": 953,
+          "updates": 953,
+          "LR": 0.001,
+          "fraction_of_updates": 0.5002624671916011
+        },
+        {
+          "first_update": 954,
+          "last_update": 1429,
+          "updates": 476,
+          "LR": 0.0003,
+          "fraction_of_updates": 0.24986876640419947
+        },
+        {
+          "first_update": 1430,
+          "last_update": 1905,
+          "updates": 476,
+          "LR": 8.999999999999999e-05,
+          "fraction_of_updates": 0.24986876640419947
+        }
+      ],
+      "milestone_progress_fractions": [
+        0.5002624671916011,
+        0.7501312335958005
+      ],
+      "sum_LR_per_optimizer_update": 1.1386399999999486,
+      "terminal_LR": 8.999999999999999e-05
+    }
+  },
+  "runs": [
+    {
+      "arm": "E_SMALL",
+      "seed": 20261003,
+      "terminal_update": 598,
+      "latest_equals_final_bitwise": true,
+      "last_epoch": 598,
+      "scheduler_step_count": 599,
+      "terminal_LR": 8.999999999999999e-05,
+      "milestones": [
+        299,
+        449
+      ],
+      "gamma": 0.3,
+      "Adam_parameter_step_range": [
+        598.0,
+        598.0
+      ],
+      "LR_phase_presentations_by_class": [
+        {
+          "0": 9607,
+          "1": 9529
+        },
+        {
+          "1": 4781,
+          "0": 4819
+        },
+        {
+          "1": 4725,
+          "0": 4762
+        }
+      ],
+      "class_exposure": {
+        "0": {
+          "windows": 117,
+          "total_visits": {
+            "min": 164.0,
+            "mean": 164.0,
+            "max": 164.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            82.11111111111111,
+            41.18803418803419,
+            40.7008547008547
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.09799000000000012,
+            "mean": 0.09813059829059836,
+            "max": 0.09890000000000011,
+            "sd": 0.00024583119285740166
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.0015220785984848496,
+            "mean": 0.0015273931623931637,
+            "max": 0.0015423802759740278,
+            "sd": 4.277830450011067e-06
+          }
+        },
+        "1": {
+          "windows": 705,
+          "total_visits": {
+            "min": 27.0,
+            "mean": 27.0,
+            "max": 27.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            13.516312056737588,
+            6.781560283687943,
+            6.702127659574468
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.015730000000000004,
+            "mean": 0.016153971631205678,
+            "max": 0.016640000000000005,
+            "sd": 0.00036020459007755874
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.00024578125000000007,
+            "mean": 0.0002534822695035462,
+            "max": 0.0002633266129032259,
+            "sd": 5.767383761917311e-06
+          }
+        }
+      },
+      "candidate_files_present": [
+        "final.pt",
+        "latest.pt"
+      ],
+      "loss_history_steps": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        598
+      ],
+      "resumes": 0
+    },
+    {
+      "arm": "E_SMALL",
+      "seed": 20261004,
+      "terminal_update": 598,
+      "latest_equals_final_bitwise": true,
+      "last_epoch": 598,
+      "scheduler_step_count": 599,
+      "terminal_LR": 8.999999999999999e-05,
+      "milestones": [
+        299,
+        449
+      ],
+      "gamma": 0.3,
+      "Adam_parameter_step_range": [
+        598.0,
+        598.0
+      ],
+      "LR_phase_presentations_by_class": [
+        {
+          "1": 9529,
+          "0": 9607
+        },
+        {
+          "1": 4781,
+          "0": 4819
+        },
+        {
+          "0": 4762,
+          "1": 4725
+        }
+      ],
+      "class_exposure": {
+        "0": {
+          "windows": 117,
+          "total_visits": {
+            "min": 164.0,
+            "mean": 164.0,
+            "max": 164.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            82.11111111111111,
+            41.18803418803419,
+            40.7008547008547
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.09799000000000012,
+            "mean": 0.09813059829059836,
+            "max": 0.09890000000000011,
+            "sd": 0.00024066606505461589
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.0015213115530303052,
+            "mean": 0.0015273931623931637,
+            "max": 0.001542759063852816,
+            "sd": 4.179350695771171e-06
+          }
+        },
+        "1": {
+          "windows": 705,
+          "total_visits": {
+            "min": 27.0,
+            "mean": 27.0,
+            "max": 27.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            13.516312056737588,
+            6.781560283687943,
+            6.702127659574468
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.015730000000000004,
+            "mean": 0.016153971631205678,
+            "max": 0.016640000000000005,
+            "sd": 0.00036020459007755874
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.00024578125000000007,
+            "mean": 0.00025348226950354613,
+            "max": 0.0002652268145161291,
+            "sd": 5.789536486134429e-06
+          }
+        }
+      },
+      "candidate_files_present": [
+        "final.pt",
+        "latest.pt"
+      ],
+      "loss_history_steps": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        598
+      ],
+      "resumes": 0
+    },
+    {
+      "arm": "E_SMALL",
+      "seed": 20261005,
+      "terminal_update": 598,
+      "latest_equals_final_bitwise": true,
+      "last_epoch": 598,
+      "scheduler_step_count": 599,
+      "terminal_LR": 8.999999999999999e-05,
+      "milestones": [
+        299,
+        449
+      ],
+      "gamma": 0.3,
+      "Adam_parameter_step_range": [
+        598.0,
+        598.0
+      ],
+      "LR_phase_presentations_by_class": [
+        {
+          "0": 9607,
+          "1": 9529
+        },
+        {
+          "1": 4781,
+          "0": 4819
+        },
+        {
+          "0": 4762,
+          "1": 4725
+        }
+      ],
+      "class_exposure": {
+        "0": {
+          "windows": 117,
+          "total_visits": {
+            "min": 164.0,
+            "mean": 164.0,
+            "max": 164.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            82.11111111111111,
+            41.18803418803419,
+            40.7008547008547
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.09799000000000012,
+            "mean": 0.09813059829059835,
+            "max": 0.09890000000000011,
+            "sd": 0.0002458311928574016
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.0015214488636363652,
+            "mean": 0.0015273931623931637,
+            "max": 0.0015404876893939416,
+            "sd": 4.150890806828832e-06
+          }
+        },
+        "1": {
+          "windows": 705,
+          "total_visits": {
+            "min": 27.0,
+            "mean": 27.0,
+            "max": 27.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            13.516312056737588,
+            6.781560283687943,
+            6.702127659574468
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.015730000000000004,
+            "mean": 0.016153971631205678,
+            "max": 0.016640000000000005,
+            "sd": 0.0003630873904391625
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.00024578125000000007,
+            "mean": 0.0002534822695035462,
+            "max": 0.00026643145161290335,
+            "sd": 5.704720582701262e-06
+          }
+        }
+      },
+      "candidate_files_present": [
+        "final.pt",
+        "latest.pt"
+      ],
+      "loss_history_steps": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        598
+      ],
+      "resumes": 0
+    },
+    {
+      "arm": "E_LARGE",
+      "seed": 20261003,
+      "terminal_update": 1905,
+      "latest_equals_final_bitwise": true,
+      "last_epoch": 1905,
+      "scheduler_step_count": 1906,
+      "terminal_LR": 8.999999999999999e-05,
+      "milestones": [
+        953,
+        1429
+      ],
+      "gamma": 0.3,
+      "Adam_parameter_step_range": [
+        1905.0,
+        1905.0
+      ],
+      "LR_phase_presentations_by_class": [
+        {
+          "1": 29072,
+          "0": 31920
+        },
+        {
+          "1": 14520,
+          "0": 15944
+        },
+        {
+          "1": 14512,
+          "0": 15932
+        }
+      ],
+      "class_exposure": {
+        "0": {
+          "windows": 389,
+          "total_visits": {
+            "min": 164.0,
+            "mean": 164.0,
+            "max": 164.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            82.05655526992288,
+            40.987146529562985,
+            40.95629820051414
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.09799000000000012,
+            "mean": 0.09803876606683815,
+            "max": 0.09890000000000011,
+            "sd": 0.000169625382735244
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.0014569162210338706,
+            "mean": 0.0014635475578406185,
+            "max": 0.0014761764705882368,
+            "sd": 3.1378521201554166e-06
+          }
+        },
+        "1": {
+          "windows": 2152,
+          "total_visits": {
+            "min": 27.0,
+            "mean": 27.0,
+            "max": 27.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            13.509293680297398,
+            6.74721189591078,
+            6.743494423791821
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.015730000000000004,
+            "mean": 0.016140371747211897,
+            "max": 0.016640000000000005,
+            "sd": 0.00036154338114651006
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.00025417741935483874,
+            "mean": 0.000264553903345725,
+            "max": 0.00027562903225806465,
+            "sd": 6.021091834636848e-06
+          }
+        }
+      },
+      "candidate_files_present": [
+        "final.pt",
+        "latest.pt"
+      ],
+      "loss_history_steps": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000,
+        1100,
+        1200,
+        1300,
+        1400,
+        1500,
+        1600,
+        1700,
+        1800,
+        1900,
+        1905
+      ],
+      "resumes": 0
+    },
+    {
+      "arm": "E_LARGE",
+      "seed": 20261004,
+      "terminal_update": 1905,
+      "latest_equals_final_bitwise": true,
+      "last_epoch": 1905,
+      "scheduler_step_count": 1906,
+      "terminal_LR": 8.999999999999999e-05,
+      "milestones": [
+        953,
+        1429
+      ],
+      "gamma": 0.3,
+      "Adam_parameter_step_range": [
+        1905.0,
+        1905.0
+      ],
+      "LR_phase_presentations_by_class": [
+        {
+          "1": 29072,
+          "0": 31920
+        },
+        {
+          "1": 14520,
+          "0": 15944
+        },
+        {
+          "0": 15932,
+          "1": 14512
+        }
+      ],
+      "class_exposure": {
+        "0": {
+          "windows": 389,
+          "total_visits": {
+            "min": 164.0,
+            "mean": 164.0,
+            "max": 164.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            82.05655526992288,
+            40.987146529562985,
+            40.95629820051414
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.09799000000000012,
+            "mean": 0.09803876606683815,
+            "max": 0.09869000000000012,
+            "sd": 0.0001651096676293813
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.0014565240641711249,
+            "mean": 0.0014635475578406185,
+            "max": 0.001477758467023174,
+            "sd": 3.215725851983707e-06
+          }
+        },
+        "1": {
+          "windows": 2152,
+          "total_visits": {
+            "min": 27.0,
+            "mean": 27.0,
+            "max": 27.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            13.509293680297398,
+            6.74721189591078,
+            6.743494423791821
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.015730000000000004,
+            "mean": 0.016140371747211897,
+            "max": 0.016640000000000005,
+            "sd": 0.0003617322677771813
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.000254505376344086,
+            "mean": 0.000264553903345725,
+            "max": 0.00027616666666666675,
+            "sd": 6.003785460610707e-06
+          }
+        }
+      },
+      "candidate_files_present": [
+        "final.pt",
+        "latest.pt"
+      ],
+      "loss_history_steps": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000,
+        1100,
+        1200,
+        1300,
+        1400,
+        1500,
+        1600,
+        1700,
+        1800,
+        1900,
+        1905
+      ],
+      "resumes": 0
+    },
+    {
+      "arm": "E_LARGE",
+      "seed": 20261005,
+      "terminal_update": 1905,
+      "latest_equals_final_bitwise": true,
+      "last_epoch": 1905,
+      "scheduler_step_count": 1906,
+      "terminal_LR": 8.999999999999999e-05,
+      "milestones": [
+        953,
+        1429
+      ],
+      "gamma": 0.3,
+      "Adam_parameter_step_range": [
+        1905.0,
+        1905.0
+      ],
+      "LR_phase_presentations_by_class": [
+        {
+          "0": 31920,
+          "1": 29072
+        },
+        {
+          "1": 14520,
+          "0": 15944
+        },
+        {
+          "1": 14512,
+          "0": 15932
+        }
+      ],
+      "class_exposure": {
+        "0": {
+          "windows": 389,
+          "total_visits": {
+            "min": 164.0,
+            "mean": 164.0,
+            "max": 164.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            82.05655526992288,
+            40.987146529562985,
+            40.95629820051414
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.09799000000000012,
+            "mean": 0.09803876606683815,
+            "max": 0.09890000000000011,
+            "sd": 0.00016738275420837532
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.0014572237076648864,
+            "mean": 0.0014635475578406183,
+            "max": 0.0014788636363636373,
+            "sd": 3.3905366476222194e-06
+          }
+        },
+        "1": {
+          "windows": 2152,
+          "total_visits": {
+            "min": 27.0,
+            "mean": 27.0,
+            "max": 27.0,
+            "sd": 0.0
+          },
+          "mean_visits_by_LR_phase": [
+            13.509293680297398,
+            6.74721189591078,
+            6.743494423791821
+          ],
+          "LR_weighted_visit_sum": {
+            "min": 0.015730000000000004,
+            "mean": 0.016140371747211897,
+            "max": 0.016640000000000005,
+            "sd": 0.0003605974638693288
+          },
+          "nominal_loss_prefactor_sum": {
+            "min": 0.0002548763440860216,
+            "mean": 0.00026455390334572494,
+            "max": 0.00027616129032258073,
+            "sd": 6.006460915243807e-06
+          }
+        }
+      },
+      "candidate_files_present": [
+        "final.pt",
+        "latest.pt"
+      ],
+      "loss_history_steps": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000,
+        1100,
+        1200,
+        1300,
+        1400,
+        1500,
+        1600,
+        1700,
+        1800,
+        1900,
+        1905
+      ],
+      "resumes": 0
+    }
+  ],
+  "comparison": {
+    "steps_ratio": 3.18561872909699,
+    "cumulative_LR_ratio": 3.1858090148567393,
+    "milestone_progress_difference_percentage_points": [
+      0.02624671916010568,
+      -0.07048868055373747
+    ],
+    "class_nominal_prefactor_mean_ratio_large_small": {
+      "0": 0.9581996265764932,
+      "1": 1.0436781391608296
+    },
+    "class_LR_weighted_visit_mean_ratio_large_small": {
+      "0": 0.9990641835945169,
+      "1": 0.9991581089589443
+    }
+  },
+  "checkpoint_rule": "fixed terminal update only; no best/early-stopping selection",
+  "trace_evidence": "reconstructed using immutable training source and installed scheduler, checked against terminal saved state; historical per-step LR was not separately logged",
+  "event_order_verified": true,
+  "checkpoint_and_prediction_files_unchanged": true,
+  "new_model_updates": 0
+}

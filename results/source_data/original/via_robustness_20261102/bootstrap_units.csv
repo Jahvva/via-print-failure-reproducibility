@@ -1,0 +1,4 @@
+cohort,windows,positive,negative,resampling_units,minimum_cluster_size,maximum_cluster_size,valid_replicates,skipped_replicates,rng_seed,unit_definition
+calibration,823,695,128,227,1,16,3000,0,2026110201,archived merged spatial component
+AES_spatial_review,922,798,124,260,1,15,3000,0,2026110202,archived merged spatial component
+GCD_development_review,363,304,59,37,1,24,3000,0,2026110203,archived 16x16 source-index block

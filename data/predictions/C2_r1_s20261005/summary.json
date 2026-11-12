@@ -1,0 +1,113 @@
+{
+  "arm": "C2_r1",
+  "seed": 20261005,
+  "optimizer_updates": 600,
+  "seconds": 41.51346226600003,
+  "initial_state_sha256": "2a18f6df2ba139dc63af5b5e4503e711ff0556125b00fc5112cb456c00adfbe0",
+  "final_state_sha256": "f71a305f950d27ed061cfe13b2e25000d138a2efac8991172484fa3717b7f69c",
+  "draws_fingerprint": "1738cb5b9e9b5f5d9b4b389a7761f16017fc9801a7d8aaa45137172c31c3236e",
+  "sampling": {
+    "steps": 600,
+    "presentations": 38400,
+    "unique_visited": 822,
+    "classes": {
+      "0": {
+        "n": 117,
+        "min": 133,
+        "mean": 164.10256410256412,
+        "max": 188,
+        "sd": 12.757022276260319,
+        "unvisited": 0,
+        "presentations": 19200
+      },
+      "1": {
+        "n": 705,
+        "min": 13,
+        "mean": 27.23404255319149,
+        "max": 46,
+        "sd": 5.096290262328623,
+        "unvisited": 0,
+        "presentations": 19200
+      }
+    },
+    "batch_size_range": [
+      64,
+      64
+    ]
+  },
+  "LR_milestones": [
+    300,
+    450
+  ],
+  "BN_final": {
+    "encoder.0.fusions.0.1.num_batches_tracked": 600,
+    "encoder.0.fusions.0.5.num_batches_tracked": 600,
+    "encoder.0.fusions.1.1.num_batches_tracked": 600,
+    "encoder.0.fusions.1.5.num_batches_tracked": 600,
+    "encoder.0.lin_src.1.num_batches_tracked": 600,
+    "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+    "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+    "encoder.1.fusions.0.1.num_batches_tracked": 600,
+    "encoder.1.fusions.0.5.num_batches_tracked": 600,
+    "encoder.1.fusions.1.1.num_batches_tracked": 600,
+    "encoder.1.fusions.1.5.num_batches_tracked": 600,
+    "encoder.1.lin_src.1.num_batches_tracked": 600,
+    "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+    "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+    "encoder.2.fusions.0.1.num_batches_tracked": 600,
+    "encoder.2.fusions.0.5.num_batches_tracked": 600,
+    "encoder.2.fusions.1.1.num_batches_tracked": 600,
+    "encoder.2.fusions.1.5.num_batches_tracked": 600,
+    "encoder.2.lin_src.1.num_batches_tracked": 600,
+    "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+    "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+    "encoder.3.fusions.0.1.num_batches_tracked": 600,
+    "encoder.3.fusions.0.5.num_batches_tracked": 600,
+    "encoder.3.fusions.1.1.num_batches_tracked": 600,
+    "encoder.3.fusions.1.5.num_batches_tracked": 600,
+    "encoder.3.lin_src.1.num_batches_tracked": 600,
+    "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+    "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+    "head.bn.num_batches_tracked": 600
+  },
+  "checkpoint_sha256": "c5c27a112531696e1e3261529dacd65e919df77351b6de0716daeb480c2fee7a",
+  "resumes": 0,
+  "discarded_updates_upper_bound": 0,
+  "balanced_class_mean_loss": false,
+  "calibration": {
+    "n": 823,
+    "positives": 695,
+    "negatives": 128,
+    "hard_n": 408,
+    "prevalence": 0.8444714459295262,
+    "auprc": 0.9284679704632726,
+    "ap_skill": 0.5400714038380727,
+    "auroc": 0.7661982913669065,
+    "curve": {
+      "95": {
+        "threshold_margin": -2.1816834211349487,
+        "tp": 661,
+        "fp": 94,
+        "fn": 34,
+        "tn": 34,
+        "recall": 0.9510791366906475,
+        "fpr": 0.734375,
+        "hard_tp": 383,
+        "hard_recall": 0.9387254901960784
+      },
+      "98": {
+        "threshold_margin": -3.8980594873428345,
+        "tp": 682,
+        "fp": 116,
+        "fn": 13,
+        "tn": 12,
+        "recall": 0.981294964028777,
+        "fpr": 0.90625,
+        "hard_tp": 397,
+        "hard_recall": 0.9730392156862745
+      }
+    },
+    "source_locked_operating_points": {},
+    "margin_unique_values": 823
+  }
+}

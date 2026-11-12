@@ -1,0 +1,124 @@
+{
+  "source_files": {
+    "predictions": "source_data\\endpoint_robustness\\predictions.csv",
+    "seed_metrics": "source_data\\endpoint_robustness\\seed_metrics.csv",
+    "locked_operating_points": "source_data\\original\\via_20261102\\source_locked_operating_points.csv"
+  },
+  "rows": {
+    "predictions": 37944,
+    "per_model": 36,
+    "summary": 12
+  },
+  "locked_operating_point_checks": [
+    {
+      "configuration": "SMALL_s20261003",
+      "arm": "SMALL",
+      "seed": "20261003",
+      "expected": {
+        "tp": 297,
+        "fp": 46,
+        "fn": 7,
+        "tn": 13
+      },
+      "computed": {
+        "tp": 297,
+        "fp": 46,
+        "fn": 7,
+        "tn": 13
+      },
+      "status": "PASS"
+    },
+    {
+      "configuration": "SMALL_s20261004",
+      "arm": "SMALL",
+      "seed": "20261004",
+      "expected": {
+        "tp": 294,
+        "fp": 44,
+        "fn": 10,
+        "tn": 15
+      },
+      "computed": {
+        "tp": 294,
+        "fp": 44,
+        "fn": 10,
+        "tn": 15
+      },
+      "status": "PASS"
+    },
+    {
+      "configuration": "SMALL_s20261005",
+      "arm": "SMALL",
+      "seed": "20261005",
+      "expected": {
+        "tp": 294,
+        "fp": 46,
+        "fn": 10,
+        "tn": 13
+      },
+      "computed": {
+        "tp": 294,
+        "fp": 46,
+        "fn": 10,
+        "tn": 13
+      },
+      "status": "PASS"
+    },
+    {
+      "configuration": "LARGE_s20261003",
+      "arm": "LARGE",
+      "seed": "20261003",
+      "expected": {
+        "tp": 293,
+        "fp": 43,
+        "fn": 11,
+        "tn": 16
+      },
+      "computed": {
+        "tp": 293,
+        "fp": 43,
+        "fn": 11,
+        "tn": 16
+      },
+      "status": "PASS"
+    },
+    {
+      "configuration": "LARGE_s20261004",
+      "arm": "LARGE",
+      "seed": "20261004",
+      "expected": {
+        "tp": 299,
+        "fp": 49,
+        "fn": 5,
+        "tn": 10
+      },
+      "computed": {
+        "tp": 299,
+        "fp": 49,
+        "fn": 5,
+        "tn": 10
+      },
+      "status": "PASS"
+    },
+    {
+      "configuration": "LARGE_s20261005",
+      "arm": "LARGE",
+      "seed": "20261005",
+      "expected": {
+        "tp": 296,
+        "fp": 39,
+        "fn": 8,
+        "tn": 20
+      },
+      "computed": {
+        "tp": 296,
+        "fp": 39,
+        "fn": 8,
+        "tn": 20
+      },
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "note": "Read-only source data; derived outputs only. No retraining or relabeling."
+}

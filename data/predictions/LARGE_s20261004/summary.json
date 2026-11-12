@@ -1,0 +1,121 @@
+{
+  "key": "LARGE_s20261004",
+  "arm": "REG_CE",
+  "seed": 20261004,
+  "inner": false,
+  "optimizer_updates": 600,
+  "training_ids_sha256": "56345646fa6b9a3bee3309cd4c24280f08e07080b7bbd4f73cd7c4fe9898a118",
+  "validation_ids_sha256": "627c679ed9c353121216ea390fe4ff6257f76fe934ffd80947d331e3158a34a1",
+  "draws_fingerprint": "3c9b95ec7bc8d152a3063b7f0e10654dcbdec318f7e0f652079b36c42f448c89",
+  "initial_state_sha256": "623f6d1f37fee344efa79b8e22a33e77203b2df138e58f554b87cd35cedd4170",
+  "initial_head_sha256": "7be1c6a2f3b93233c3686497b6a983dd56cb918fd8679a3143a230bcae98464e",
+  "final_state_sha256": "4a7932f2b2655f3f3c0574078ee590f97ed2f5aafddc383fc50958431a949635",
+  "BN_final": {
+    "encoder.0.fusions.0.1.num_batches_tracked": 600,
+    "encoder.0.fusions.0.5.num_batches_tracked": 600,
+    "encoder.0.fusions.1.1.num_batches_tracked": 600,
+    "encoder.0.fusions.1.5.num_batches_tracked": 600,
+    "encoder.0.lin_src.1.num_batches_tracked": 600,
+    "encoder.0.lin_edge.0.1.num_batches_tracked": 600,
+    "encoder.0.lin_edge.1.1.num_batches_tracked": 600,
+    "encoder.1.fusions.0.1.num_batches_tracked": 600,
+    "encoder.1.fusions.0.5.num_batches_tracked": 600,
+    "encoder.1.fusions.1.1.num_batches_tracked": 600,
+    "encoder.1.fusions.1.5.num_batches_tracked": 600,
+    "encoder.1.lin_src.1.num_batches_tracked": 600,
+    "encoder.1.lin_edge.0.1.num_batches_tracked": 600,
+    "encoder.1.lin_edge.1.1.num_batches_tracked": 600,
+    "encoder.2.fusions.0.1.num_batches_tracked": 600,
+    "encoder.2.fusions.0.5.num_batches_tracked": 600,
+    "encoder.2.fusions.1.1.num_batches_tracked": 600,
+    "encoder.2.fusions.1.5.num_batches_tracked": 600,
+    "encoder.2.lin_src.1.num_batches_tracked": 600,
+    "encoder.2.lin_edge.0.1.num_batches_tracked": 600,
+    "encoder.2.lin_edge.1.1.num_batches_tracked": 600,
+    "encoder.3.fusions.0.1.num_batches_tracked": 600,
+    "encoder.3.fusions.0.5.num_batches_tracked": 600,
+    "encoder.3.fusions.1.1.num_batches_tracked": 600,
+    "encoder.3.fusions.1.5.num_batches_tracked": 600,
+    "encoder.3.lin_src.1.num_batches_tracked": 600,
+    "encoder.3.lin_edge.0.1.num_batches_tracked": 600,
+    "encoder.3.lin_edge.1.1.num_batches_tracked": 600,
+    "head.bn.num_batches_tracked": 600
+  },
+  "checkpoint_sha256": "c9ac76e5d359f6d384dfd213e6243926ae0963cf6d6118bf51397a406e93b570",
+  "seconds": 42.341079011999994,
+  "trainable_parameters": 220098,
+  "final_metrics": {
+    "fit": {
+      "n": 2541,
+      "positives": 2152,
+      "negatives": 389,
+      "hard_n": 1265,
+      "prevalence": 0.8469106650924833,
+      "auprc": 0.9984315166181243,
+      "ap_skill": 0.9897544568808585,
+      "auroc": 0.9910169054194818,
+      "curve": {
+        "95": {
+          "threshold_margin": -0.1995803862810135,
+          "tp": 2045,
+          "fp": 11,
+          "fn": 107,
+          "tn": 378,
+          "recall": 0.9502788104089219,
+          "fpr": 0.028277634961439587,
+          "hard_tp": 1214,
+          "hard_recall": 0.9596837944664032
+        },
+        "98": {
+          "threshold_margin": -1.5222400426864624,
+          "tp": 2109,
+          "fp": 56,
+          "fn": 43,
+          "tn": 333,
+          "recall": 0.9800185873605948,
+          "fpr": 0.14395886889460155,
+          "hard_tp": 1246,
+          "hard_recall": 0.9849802371541502
+        }
+      },
+      "source_locked_operating_points": {},
+      "margin_unique_values": 2541
+    },
+    "calibration": {
+      "n": 823,
+      "positives": 695,
+      "negatives": 128,
+      "hard_n": 408,
+      "prevalence": 0.8444714459295262,
+      "auprc": 0.9603231776747869,
+      "ap_skill": 0.7448904314558564,
+      "auroc": 0.8433453237410072,
+      "curve": {
+        "95": {
+          "threshold_margin": -1.7935524582862854,
+          "tp": 661,
+          "fp": 76,
+          "fn": 34,
+          "tn": 52,
+          "recall": 0.9510791366906475,
+          "fpr": 0.59375,
+          "hard_tp": 385,
+          "hard_recall": 0.9436274509803921
+        },
+        "98": {
+          "threshold_margin": -2.924068808555603,
+          "tp": 682,
+          "fp": 111,
+          "fn": 13,
+          "tn": 17,
+          "recall": 0.981294964028777,
+          "fpr": 0.8671875,
+          "hard_tp": 398,
+          "hard_recall": 0.9754901960784313
+        }
+      },
+      "source_locked_operating_points": {},
+      "margin_unique_values": 823
+    }
+  }
+}

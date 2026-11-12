@@ -1,0 +1,176 @@
+{
+  "schema": "fixed-update-endpoint-robustness-v1",
+  "utc": "2026-11-04T13:13:16.290510+00:00",
+  "timing": "Post hoc after baseline development and label-count results; sealed before new endpoint model fitting. No confirmatory or independent-test claim.",
+  "endpoints_nm": [
+    14,
+    16
+  ],
+  "baseline_nm": 15,
+  "baseline": "Reuse all six archived 15nm fits and original labels/scores; never relabel their predictions as a new fit.",
+  "fits": 12,
+  "optimizer_updates_each": 600,
+  "total_optimizer_update_budget": 7200,
+  "training": "SameREG_CE fixedG3W0/N4 architecture/dropout.25;freshscratch per seed;Adam lr.001 wd.02;64draws32perclass with replacement;ordinarybatchmeanCE;no augmentation",
+  "sampling": "Same ordered_draws function and seed, pools relabeled under each endpoint; same IDs/splits, not identical sampled IDs across endpoints; no presentation-matched claim.",
+  "scheduler": {
+    "milestones": [
+      300,
+      450
+    ],
+    "gamma": 0.3,
+    "order": "optimizer.step then scheduler.step",
+    "first_lower_rate_updates": [
+      301,
+      451
+    ]
+  },
+  "checkpoint": "Final600 only; allseeds retained;noinnersearch/earlystopping/ensembles. Budget inherited from15nm study and not reselected under alternatives.",
+  "seeds": [
+    20261003,
+    20261004,
+    20261005
+  ],
+  "calibration": "Per endpoint/model, thresholds95/98 from corresponding calibration labels only; seal all new-model thresholds before review inference.",
+  "metric": "Primary FPR98 LARGE-minus-SMALL; per-seed and mean of three separately evaluated models; score uses float64 subtraction of float32 output logits.",
+  "bootstrap": {
+    "replicates": 3000,
+    "units": "AES260 archived spatialcomponents;GCD37 sourceindex16x16 blocks",
+    "seeds": {
+      "AES_spatial_review": 2026110202,
+      "GCD_development_review": 2026110203
+    },
+    "method": "Paired whole-group draws shared across sizes/seeds/endpoints;recomputeeachmodelcurve threshold;average3metrics perarm;linear2.5/97.5percentiles;skiponeclassreplicates",
+    "conditional_on": "Fixedthree fittedmodels perarm, fixedsubsetandlabelrule;no retraining/seedresampling or independentdesign uncertainty"
+  },
+  "decision": "Report all endpoints and seeds regardless direction/interval. Interval crossing zero is inconclusive. No endpoint/seed/policy promotion or default change.",
+  "ab_gate": "Start only after complete hash/topology/label-identity-verified A/B audit; A/B outcome is not a model configuration selection criterion.",
+  "recovery": "No automatic retry or warm start; final checkpoint saved once per fit. Interrupted fit requires explicit technical accounting before any extra updates.",
+  "resource_estimate": {
+    "historical_six_fit_seconds": [
+      40.19533878599999,
+      41.04920728100001,
+      41.33020229899998,
+      41.964066221999985,
+      42.341079011999994,
+      41.26384982500002
+    ],
+    "estimated_12fit_seconds": 496.28748685
+  },
+  "support": {
+    "14": {
+      "small_fit": {
+        "passing": 48,
+        "failures": 774
+      },
+      "fit": {
+        "passing": 171,
+        "failures": 2370
+      },
+      "calibration": {
+        "passing": 67,
+        "failures": 756
+      },
+      "AES_spatial_review": {
+        "passing": 70,
+        "failures": 852
+      },
+      "GCD_development_review": {
+        "passing": 24,
+        "failures": 339
+      }
+    },
+    "15": {
+      "small_fit": {
+        "passing": 117,
+        "failures": 705
+      },
+      "fit": {
+        "passing": 389,
+        "failures": 2152
+      },
+      "calibration": {
+        "passing": 128,
+        "failures": 695
+      },
+      "AES_spatial_review": {
+        "passing": 124,
+        "failures": 798
+      },
+      "GCD_development_review": {
+        "passing": 59,
+        "failures": 304
+      }
+    },
+    "16": {
+      "small_fit": {
+        "passing": 230,
+        "failures": 592
+      },
+      "fit": {
+        "passing": 691,
+        "failures": 1850
+      },
+      "calibration": {
+        "passing": 222,
+        "failures": 601
+      },
+      "AES_spatial_review": {
+        "passing": 241,
+        "failures": 681
+      },
+      "GCD_development_review": {
+        "passing": 105,
+        "failures": 258
+      }
+    }
+  },
+  "labels_sha256": "b5057c974972320bc67847fed6d5e532e4fc1174031233771e985eb02ef84b6c",
+  "script_sha256": "989a1713aaa3ba80a03050babe377bf48cce5e632bccf1632165e3a0093a1a4f",
+  "source_sha256": {
+    "GNN_HSD_reproduction/via_experiment/aes_expansion_20261029/samples.jsonl": "715804825156e683538cf7577630f9f3ce910d271e0d13cdf620b628482e72dd",
+    "GNN_HSD_reproduction/via_experiment/aes_expansion_20261029/active_cohorts.json": "54b7a41e146e74469149f234c126fa291f28e22f2e9574e8d6bfb8cba125fed2",
+    "GNN_HSD_reproduction/via_experiment/aes_expansion_20261029/nominal_g3_w0_graphs.npz": "e6e98c22b5203c1da24346bc6b41d161da86590d61fa18a74d5c9635cdf7595a",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/plan.json": "ecb898a85408c0eaccde3a841a6b7f1e481a165c77f9c65168b776d51c313fb2",
+    "Paper/source_data/label_validity/ab_plan.json": "3178191a6ff397087b4a640551a495b5a63bad8a6e38bf1f0522959554715788",
+    "Paper/source_data/label_validity/ab_inputs.jsonl": "d601249de34de69a84ec03f71ee251e911496ad7dfc5155e06ff7043737a159c",
+    "GNN_HSD_reproduction/tools/run_aes_data_scale.py": "67a0e59666c49d3ba6e92829e67d0376a8dfe76813a7005ce87f7ff876169646",
+    "GNN_HSD_reproduction/tools/run_ilt_proxy_fpr_round2.py": "f0e9ec6d8ca368127b6c6a6b1eb798b9b4ff3e6b7842d70324b939a9a335a9bf",
+    "GNN_HSD_reproduction/tools/run_ilt_proxy_ce_baselines.py": "b64312d5122a234fe420f96e1e2d58a2eebe6a8028744f45d63d4f791e0b8d54",
+    "GNN_HSD_reproduction/src/via/ilt_proxy_ce.py": "88951afd6d5b85ca5839e95939666f22bb2dee208545a04e5e01f552dda930e7",
+    "GNN_HSD_reproduction/tools/run_via_deterministic_round.py": "30da83768bc545aea61f571a7fcb28ae53fac94cf3f09ecfc4d5b194cad50bc8",
+    "Paper/source_data/original/via_robustness_20261102/paired_differences.csv": "183c5568392c6ff1bea5cce96646793f641b839b24815dd6f3d1d0cd0ac11655",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261003/summary.json": "2e57074124ef5930591f4ff63ed02d4e99ad6646609e87a2955fccb918844f8d",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261003/final.pt": "9325628282c655aafe2c98e9a7fa827c23af9d85b9e33c450adb20a7e73a77cf",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261003/calibration_predictions.json": "4ea6eb803a6de55abc4eae0b328bfefe83e86a8e3db030d97d31cbf51e50050c",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261003/AES_spatial_review_predictions.json": "dbe1a4e84967352bd58b4c579180e9138dd30c27c770d7cf54166507424e8473",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261003/GCD_development_review_predictions.json": "d0507be710d2d795a6a55eec50b5309395faeabbe9616720dde234d1b0d8ec7b",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261004/summary.json": "7c3aa78ce0c427434bb42763e62229cb50cbd498801fd82142f1ce07af1a1114",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261004/final.pt": "cb7baba542d98cfc0fed81d5f2d4efdbc4f045353c22e1a8f86152a56b2db722",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261004/calibration_predictions.json": "9a681cbffb6c1c6632daa55d15e4a1808c9ca71e12ccddb1cef193f3024ad34c",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261004/AES_spatial_review_predictions.json": "6acd009572785b0cd1c38c4c047c50dd090a18e11c0a4378ff5660c52fa3a7bd",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261004/GCD_development_review_predictions.json": "858e85d368efe9e6ad3eca0ad11e1c0496422746ef44a5936a019d90afaacb6d",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261005/summary.json": "a258db75972550c6c9bf49008977d0ce7c33f9fed356416e38493c852c6fbf49",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261005/final.pt": "ce11f8bf37504e2161e663dc46f88db8544fbb70f4de837e3935a1c2fc3440bb",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261005/calibration_predictions.json": "8cb478dcaa3e794eb462ecdafb669510d96055a5bbf476524496398c13212a39",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261005/AES_spatial_review_predictions.json": "b7cf845c0e210508f58d203ae8fc8ac3f6552e43d3e88e09c5269b5c4efb6883",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/SMALL_s20261005/GCD_development_review_predictions.json": "0b6664ed258a1e363e9ca1d4f13aa998d928ca0b7df97a499569c69fde4a7409",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261003/summary.json": "72aec39d3071b06352fbfc051f226ccf9032190a22f89a2b55ebda705f02e58a",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261003/final.pt": "22b0e5caf2ae0d52b3ab4870404464cd3d884f03293bc47854763d302e766ba8",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261003/calibration_predictions.json": "6e7cbd12d9418b6b56b0faf78ce11c63c423c62519d0577800784e290680902b",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261003/AES_spatial_review_predictions.json": "d6209f61c0d3de636d0f5da100854bf25548c4358fcbdc3bca702fec15bb58de",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261003/GCD_development_review_predictions.json": "5f704c102d90c93ba3dcc0cd2cf08866657a402ccababbdcd229b02f72006bd5",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261004/summary.json": "26986d7d749efa8c12be56852bf59a0e0435f2c88e0fdf9842d01d977bf00ab9",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261004/final.pt": "c9ac76e5d359f6d384dfd213e6243926ae0963cf6d6118bf51397a406e93b570",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261004/calibration_predictions.json": "6cb131ee70d430780c1811d3566cc48000a2dacda89f21dc94d2ab452b262429",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261004/AES_spatial_review_predictions.json": "8da51e6763da54da5c5cf4e620c741fe123df56445e059a98c97d829b36c4673",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261004/GCD_development_review_predictions.json": "dc2421fda29e687c47ae7a719a87330d4e4b46dd748b0a18bb45e76647ff0fde",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261005/summary.json": "38ed56c3d1a2f91f6e13d00bdb28f0639f1c22153a89f3c410f6b143167620b4",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261005/final.pt": "795f046c9d0ea22707686a30e6226450684d1305dbd5f632813ce79a99e368b8",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261005/calibration_predictions.json": "e669a511e2fc5b1ae616b6933ce5030285cac6e59a850b68c858899592e3dff4",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261005/AES_spatial_review_predictions.json": "68a9069b570e8b481ed3e5c9780f3f2f907e8f06e69b84478fb6ccba16d86324",
+    "GNN_HSD_reproduction/via_experiment/aes_data_scale_refit_20261030/runs/LARGE_s20261005/GCD_development_review_predictions.json": "20723e49f231d93a7770dece11c2bc3b770f89bce45ba79fba11888c9bac2ac3"
+  },
+  "default_scope": "LAST",
+  "fingerprint": "55b730c6141e8ee0a1f7627ad398b96c6c377fde39909c71e38c96f339a8773c"
+}
