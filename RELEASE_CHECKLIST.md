@@ -1,35 +1,41 @@
-# Public-release checklist
+# Public repository and metadata checklist
 
-This is a local, reviewable release candidate. No upload, DOI registration, licensing decision, or author approval is implied by the presence of these files.
+The repository is already public. Version 1.0.0-rc2 is a metadata and
+permission-evidence update to the unchanged v1.0.0-rc1 scientific payload.
+Publication, citation completeness and upstream-data permissions are tracked
+separately below. No archive DOI is claimed.
 
-## Prepared and checked
+## Completed or documented
 
-- [x] Current source-data and workload records copied without changing original files.
-- [x] All six quantitative figures regenerated from the unchanged plotting script and archived data; regenerated PNG pixels match the current manuscript figures.
-- [x] Workload check reproduces 36 per-model rows and 12 summaries; all six original GCD locked operating points agree.
-- [x] Graph models, geometric baselines, input geometry, thresholds, and provenance organized separately from the manuscript submission files.
-- [x] Current figure/table evidence map, data card, and model card prepared.
-- [x] Archived procedural sources distinguished from tested portable entry points.
-- [x] Raw 14.7-GB benchmark image archive excluded; upstream source/hash documented.
-- [x] No training, checkpoint replacement, ensembling, seed selection, or new experimental/bootstrap result introduced.
+- [x] Public repository URL recorded; v1.0.0-rc1 scientific baseline identified.
+- [x] Version consistent across CFF, README, cards and manifest for this revision.
+- [x] Original-software MIT and contributor-owned artifact CC BY 4.0 declarations recorded with third-party exclusions; upstream notices retained.
+- [x] Official LithoBench research-use statement documented in `licenses/PERMISSION_EVIDENCE.md`.
+- [x] Owner reported no additional authorization record; upstream-derived redistribution scope explicitly left unconfirmed.
+- [x] All 48 final GNN models, two GEOM baselines, inputs, predictions, thresholds and numerical results retained without modification.
+- [x] Existing preparation QA retained: six quantitative figures, workload checks, all-model CUDA replay and representative CPU checks. These tests were not rerun by this metadata revision.
+- [x] Supported portable entry points distinguished from historical procedural sources.
+- [x] Raw 14.7-GB benchmark image archive excluded; source and local checksum documented.
+- [x] Existing scheduler-path sanitization described consistently; `SANITIZATION.md` is provenance, not an anonymity claim.
+- [x] Historical draft deposition metadata identified as provenance, not current citations.
+- [x] Manifest scope includes publication metadata and licence files; excludes itself and local VCS/cache/output files.
+- [x] Funding, conflicts and AI-use declarations completed in the manuscript; they do not resolve upstream-data permissions.
 
-Inference verification is a separate acceptance item: consult the inference report generated alongside the package. Do not infer that it passed merely from the inventory being complete. The final packaging report also records complete file hashes and source-integrity checks.
+## Still open
 
-## Required before public upload
+- [ ] Replace TBD creators in `AUTHORS.md` and `CITATION.cff`, and finalize copyright-holder names when approved. Do not ingest placeholders as final citation metadata.
+- [ ] Obtain or locate upstream terms/clarification covering redistribution and relicensing of the downloaded data and derived layout geometry. Research use is supported; the further scope remains unconfirmed.
+- [ ] Test a clean dependency installation. Existing replay success does not establish fresh-install portability.
+- [ ] After any further changes, regenerate the manifest, verify the exact publication snapshot and synchronize the manuscript's cited version. Do not move the original v1.0.0-rc1 tag.
 
-- [ ] Author/creator names, affiliations, ORCIDs and order approved. These may be filled last, but must precede public repository metadata.
-- [ ] Author confirms the right to distribute original code, derived geometry/labels, predictions and model weights; upstream raw-data/code licenses reviewed separately.
-- [x] Explicit licenses chosen for original code (MIT, `LICENSE`) and data/model artifacts (CC BY 4.0, `LICENSE-DATA.md`). Author confirmation of the right to distribute remains outstanding.
-- [x] Historical local-path disclosure resolved: the `scheduler_source` path is sanitized in this tree and the original and published SHA-256 values are recorded in `SANITIZATION.md`.
-- [ ] Metadata scan of copied provenance records completed before upload, including stale relative paths and historical draft citation files.
-- [ ] Inference QA result and its tolerances reviewed; limitations stated if any models were not verified on the release runtime.
-- [ ] Funding, conflicts, data redistribution permissions, and final AI-use statement approved in the manuscript. Do not infer “none” from a blank field.
-- [ ] Replace the reserved `CITATION.cff` author entries (`family-names: TBD`) with the approved creator list. A placeholder file is deliberately kept rather than an invented author list.
-- [ ] Choose the final release version and public repository identity; freeze files and retain the final manifest.
-- [ ] Reserve the Zenodo DOI when creating the deposit; insert the real identifier into metadata and manuscript. Do not invent or pre-claim a registered DOI.
-- [ ] Obtain explicit author authorization before public upload/publish. The clean repository and Zenodo archive must refer to the same frozen version.
-- [ ] Recheck manuscript links and Data Availability wording after actual publication of the release.
+A GitHub Release page and a DOI-backed archive can be added separately. Neither
+is implied by a Git tag. Add a DOI only after obtaining a real identifier;
+absence of a DOI does not mean the existing repository is not public.
 
-## Excluded intentionally
+## Intentionally excluded
 
-Reference-paper PDFs, personal workspace caches, old submission ZIPs, training recovery checkpoints, the historical default `LAST` model policy, and raw target/mask/resist image archives are not required for this results-and-inference release. The journal's LaTeX template/manuscript source is delivered separately for submission; it is not bundled into this clean code/data package.
+Reference-paper PDFs, workspace caches, old submission ZIPs, recovery
+checkpoints, the historical LAST policy and raw target/mask/resist image
+archives are outside this results-and-inference package. The manuscript and
+journal template are delivered separately. This metadata task does not retrain
+models, select seeds, run inference, resample groups or change scientific claims.

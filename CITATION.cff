@@ -1,9 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this package, please cite the accompanying article and this repository."
+message: "Versioned results and inference package. Creator entries remain placeholders pending author approval; do not use this file as final citation metadata yet."
 title: "Geometry-Aware Graph Learning for Nominal Via Print-Failure Prediction: Results and Inference Package"
 abstract: "Archived results, retained model weights and inference entry points for a controlled development-cohort study of nominal via print-failure prediction. No manufacturing validation or independent-design generalisation is claimed."
 type: software
-version: "1.0.0"
+version: "1.0.0-rc2"
+# MIT describes the software. See LICENSE-DATA.md for artifact-specific terms
+# and licenses/PERMISSION_EVIDENCE.md for the unresolved upstream-data scope.
 license: MIT
 repository-code: "https://github.com/Jahvva/via-print-failure-reproducibility"
 keywords:
@@ -16,4 +18,4 @@ authors:
   - family-names: "TBD"
     given-names: "TBD"
     # TODO: replace with the approved author list (names, ORCID, affiliation)
-    # and add the article's preferred-citation block once the DOI exists.
+    # and add the article's preferred-citation block once its metadata exists.

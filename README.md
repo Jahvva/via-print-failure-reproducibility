@@ -2,18 +2,20 @@
 
 Result tables, retained model weights and inference entry points for **Geometry-Aware Graph Learning for Nominal Via Print-Failure Prediction: A Controlled Empirical Study**. This repository supports inspection and reproduction of the archived results and of inference with the released models. It is not a turnkey training release, and it is not a claim of independent-design validation or manufacturing validation: both AES and GCD contributed to project development. No model was trained, selected, or ensembled to create this repository.
 
-This package supports inspection and reproduction of archived results and inference with the retained models. It is not a turnkey training release or a claim of independent-design validation. Both AES and GCD contributed to project development. No model was trained, selected, or ensembled to create this package.
+Version **1.0.0-rc2** is a metadata and permission-evidence update to the public `v1.0.0-rc1` scientific payload. It does not change the models, graph inputs, predictions, statistical results, runtime, or figures. The existing `v1.0.0-rc1` tag is retained. Author identities remain to be finalized; no archive DOI is claimed.
 
 ## Repository status
 
 | Item | State |
 |---|---|
-| Code (`*.py`, `runtime/`) | MIT, see `LICENSE` |
-| Derived data, results, weights (`data/`, `results/`, `models/`, `figures/`) | CC BY 4.0, see `LICENSE-DATA.md` |
+| Original code (`*.py`, original `runtime/` contributions) | MIT, see `LICENSE`; copied code retains upstream notices |
+| Contributors' rights in derived artifacts, results and weights | CC BY 4.0, within the scope of `LICENSE-DATA.md`; this does not grant third-party rights |
 | Third-party components | Upstream licences kept, see `licenses/` and `licenses/LICENSE_STATUS.md` |
+| LithoBench research use | Explicitly supported by the official supplement, Section F |
+| Downloaded data / derived-layout redistribution and relicensing | An explicit upstream grant was not located; this remains an evidence gap, see `licenses/PERMISSION_EVIDENCE.md` |
 | Raw benchmark image archive (~14.7 GB) | Not redistributed; provenance documented |
 | Records with workstation paths | One `scheduler_source` path sanitized, see `SANITIZATION.md` |
-| Citation metadata | `CITATION.cff` reserved; author list and article DOI are inserted at publication |
+| Citation metadata | Repository/version recorded in `CITATION.cff`; creator placeholders must be replaced before final citation use |
 
 The scope limitations below travel with the files: the labels are simulated outcomes of a supplied mask and nominal optical model, the released thresholds are AES-calibrated, and the conditional intervals describe the archived computation rather than a production process.
 
@@ -24,18 +26,18 @@ The scope limitations below travel with the files: the labels are simulated outc
 | `model_manifest.csv`, `models/` | All 48 final graph models and two deterministic geometric baselines; per-file identity and hashes |
 | `predict.py`, `runtime/` | Explicit model-ID inference entry point and the retained implementation dependency chain |
 | `data/` | Graph inputs, sample/cohort metadata, archived predictions, threshold records, and provenance |
-| `results/source_data/` | Unchanged 88-file manuscript source-data snapshot, including archived intervals, subset records, and endpoint predictions |
+| `results/source_data/` | 88-file manuscript source-data snapshot; one documented path-only sanitization, with numerical records unchanged (see `SANITIZATION.md`) |
 | `results/analysis/` | Unchanged workload analysis source and its archived outputs |
 | `figures/` | Unchanged plotting source, schematic source, and the current PDF/SVG exports |
 | `FIGURE_TABLE_MAP.md` | Current main/Supplementary figure and table to evidence-file map |
 | `DATA_CARD.md`, `MODEL_CARD.md` | Scope, inputs, model groups, label rules, and limitations |
-| `licenses/` | Upstream notices and unresolved original-material licensing status |
-| `CITATION.cff` | Citation metadata; the author list and article DOI are inserted at publication |
+| `licenses/` | Upstream notices, verified research-use evidence, and the unresolved upstream-data redistribution scope |
+| `CITATION.cff` | Versioned software citation draft; creator fields remain pending |
 | `verification/` | Preparation checks for quantitative figures and screening-workload reproduction |
 
 The old working repository's `LAST` policy is not used. Choose a model ID explicitly; the package does not choose a preferred seed or combine model predictions.
 
-After unpacking the frozen archive, run `python verify_manifest.py` to check all packaged files against `MANIFEST.json`. Additional outputs written under `reproduced/` are not part of the frozen input manifest.
+After unpacking the versioned package, run `python verify_manifest.py` to check all listed files against `MANIFEST.json`. The manifest inventories every distributed repository file except itself, including publication metadata and licence notices. It records sizes and SHA-256 hashes; it does not certify permission to redistribute. `.git/`, caches and locally generated outputs are outside this manifest. The verifier checks listed files, so run it before generating new outputs. Use the file list and hashes to identify the exact snapshot, rather than interpreting the public-repository status as proof that a local working tree has already been tagged.
 
 ## Inference
 
@@ -77,9 +79,9 @@ The unchanged archived analysis reads fixed predictions and calibration threshol
 
 The archived conditional intervals, bootstrap distributions, and detailed methodological records are included. This release does not promise that every historical research script runs standalone: some source-data scripts retain paths to the original research workspace or include training/label-generation operations. Use the explicit entry points above; do not execute archived scripts indiscriminately. Full end-to-end ILT simulation, raw-image reconstruction, original training execution, and new bootstrap replication are outside the tested package scope.
 
-Raw LithoBench target/mask/resist images are not duplicated here. Their source pointer, archive hash, and the distinction between upstream code licenses and raw-data redistribution rights are recorded in `DATA_CARD.md`. The upstream raw archive was approximately 14.7 GB. Derived target geometry may also carry upstream restrictions; its presence in this local candidate does not establish a redistribution license.
+Raw LithoBench target/mask/resist images are not duplicated here. Their source pointer and local archive hash are recorded in `DATA_CARD.md`. The upstream raw archive was approximately 14.7 GB. The official LithoBench supplement explicitly supports research use. The reviewed sources do not expressly settle redistribution or relicensing of the downloaded data and derived layout geometry. No additional authorization record was supplied for this metadata review. The project's MIT and CC BY 4.0 declarations apply only to rights the contributors hold; public access and a file hash do not resolve third-party rights. See `licenses/PERMISSION_EVIDENCE.md` for the sources and evidence boundary.
 
-Historical metadata files under `results/source_data/original/` are evidence, not current repository metadata. In particular, `dataset_metadata_draft.json` is not a registered record; the unused LithoSim entry in `dataset_citations_draft.bib` is not a dataset used for this study. One scheduler-source record retains a local username path; review it before publication rather than silently altering archived evidence.
+Historical metadata files under `results/source_data/original/` are evidence, not current repository metadata. In particular, `dataset_metadata_draft.json` is not a registered record; the unused LithoSim entry in `dataset_citations_draft.bib` is not a dataset used for this study. The public scheduler audit contains the path-only substitution documented in `SANITIZATION.md`. That provenance note retains the original path and hashes; it is not an identity-anonymization claim.
 
 ## Interpretation
 

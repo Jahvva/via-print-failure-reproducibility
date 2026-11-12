@@ -1,4 +1,4 @@
-# Data card — local release candidate
+# Data card — versioned public repository
 
 ## Scope and origin
 
@@ -45,6 +45,8 @@ Models and archived results are fixed. The package does not add training seeds, 
 
 ## Access and rights status
 
-No external upload or DOI registration has occurred in preparing this local candidate. Creators, repository release identifier, original-material licenses, upstream data redistribution permissions, and final citation must be confirmed. Upstream code notices are under `licenses/`; they do not automatically license this project's derived datasets or model weights.
+The repository is public at https://github.com/Jahvva/via-print-failure-reproducibility. This 1.0.0-rc2 metadata revision preserves the v1.0.0-rc1 scientific payload. No archive DOI is claimed; creator metadata remain pending. The publisher has selected MIT for original software and CC BY 4.0 for contributors' rights in non-code artifacts, subject to the scope and third-party exclusions in `LICENSE-DATA.md`.
 
-The archived `exposure_lr/audit.json` retains a local scheduler-source path containing the workstation username. Before public release, the author must choose whether to retain that provenance or issue a separately identified sanitized copy and record its distinct hash. No archival record has been silently redacted in this package.
+The official LithoBench supplement, Section F, explicitly supports research use. An explicit upstream grant covering redistribution or relicensing of the downloaded archive and derived layout geometry was not located in the reviewed sources. The project owner reported no additional authorization record for this review. This is an unresolved evidence gap, not a finding that upstream prohibits redistribution. Public access and the project's selected licences do not by themselves establish third-party permission. Exact sources and the remaining confirmation route are in `licenses/PERMISSION_EVIDENCE.md`.
+
+The public `results/source_data/exposure_lr/audit.json` contains a documented replacement of the workstation-specific `runtime.scheduler_source` path. Its numerical content is unchanged. `SANITIZATION.md` records both hashes and retains the original path as provenance; this is path portability cleanup, not full anonymization. No further scientific record is modified by this metadata revision.
