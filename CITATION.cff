@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Versioned results and inference package. Creator entries remain placeholders pending author approval; do not use this file as final citation metadata yet."
+message: "Versioned results and inference package for the accompanying article; cite the article where a preferred citation is available."
 title: "Geometry-Aware Graph Learning for Nominal Via Print-Failure Prediction: Results and Inference Package"
 abstract: "Archived results, retained model weights and inference entry points for a controlled development-cohort study of nominal via print-failure prediction. No manufacturing validation or independent-design generalisation is claimed."
 type: software
@@ -15,7 +15,23 @@ keywords:
   - nominal print-failure prediction
   - reproducibility
 authors:
-  - family-names: "TBD"
-    given-names: "TBD"
-    # TODO: replace with the approved author list (names, ORCID, affiliation)
-    # and add the article's preferred-citation block once its metadata exists.
+  - family-names: "Cui"
+    given-names: "Jiawang"
+    affiliation: "Northeastern University, Shenyang 110819, China"
+    email: cuijiawang@mails.neu.edu.cn
+  - family-names: "Zhuang"
+    given-names: "Wai"
+    affiliation: "Northeastern University, Shenyang 110819, China"
+    email: zhuangwai@mails.neu.edu.cn
+  - family-names: "Yang"
+    given-names: "Anqi"
+    affiliation: "Northeastern University, Shenyang 110819, China"
+    email: yanganqi@mails.neu.edu.cn
+  - family-names: "Chen"
+    given-names: "Jiqiu"
+    affiliation: "Northeastern University, Shenyang 110819, China"
+    email: chenjiqiu@mails.neu.edu.cn
+  - family-names: "Zhou"
+    given-names: "Yutong"
+    affiliation: "Northeastern University, Shenyang 110819, China"
+    email: zhouyutong@mails.neu.edu.cn

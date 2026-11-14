@@ -27,13 +27,13 @@
     },
     {
       "path": "AUTHORS.md",
-      "bytes": 426,
-      "sha256": "7bea26510e7514ea650214fcdf20e7ffeb7953836db52f98736c3f67bcb4d75b"
+      "bytes": 921,
+      "sha256": "f229a3b66553b5d53f943c4df873ca581315575571da6ffdc32f115f826c3e59"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1151,
-      "sha256": "dda41eea633b52f8b6ff69394e47b770a6239e17d90807b609828bd5c0efae49"
+      "bytes": 1697,
+      "sha256": "d7199fad776ef2bfcbd97af0ab8d81a704cd1b23f2b90d4283d43e4e8af7e7d7"
     },
     {
       "path": "DATA_CARD.md",
@@ -47,8 +47,8 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 1174,
-      "sha256": "1eb226879d0c4b8e845cb2bdc7a5a4a3ada389dc0655439015e0a95ed882c9f9"
+      "bytes": 1119,
+      "sha256": "a303d53b29623e25814dc9243272f1cd629d2dcf280795c9dbadeacee6caa938"
     },
     {
       "path": "LICENSE-DATA.md",
@@ -57,8 +57,8 @@
     },
     {
       "path": "MODEL_CARD.md",
-      "bytes": 5761,
-      "sha256": "8d14888405a678b215c70c4c4e3dd44070ff2b4212c231d6046721d4eddd4fa3"
+      "bytes": 5800,
+      "sha256": "e1543c8444701220eb628da30f2d09678b39e6f21ffdf23ccb436e9a9d93af7d"
     },
     {
       "path": "README.md",
