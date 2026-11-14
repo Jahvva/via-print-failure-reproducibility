@@ -27,13 +27,13 @@
     },
     {
       "path": "AUTHORS.md",
-      "bytes": 921,
-      "sha256": "f229a3b66553b5d53f943c4df873ca581315575571da6ffdc32f115f826c3e59"
+      "bytes": 1021,
+      "sha256": "bd70dc19c2b7dd49b8d76f2d852b4dc05cccfe9335be867d5230a949460443b5"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1697,
-      "sha256": "d7199fad776ef2bfcbd97af0ab8d81a704cd1b23f2b90d4283d43e4e8af7e7d7"
+      "bytes": 1748,
+      "sha256": "b63d2745f8b2ab559da75834bc869bcf21f8a7fd7a7ab1cd0186aef42a9b02e5"
     },
     {
       "path": "DATA_CARD.md",
