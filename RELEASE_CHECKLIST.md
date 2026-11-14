@@ -1,7 +1,7 @@
 # Public repository and metadata checklist
 
-The repository is already public. Version 1.0.0-rc2 is a metadata and
-permission-evidence update to the unchanged v1.0.0-rc1 scientific payload.
+The repository is already public. Version 1.0.0-rc3 adds author/ORCID metadata
+to the unchanged v1.0.0-rc1 scientific payload and the v1.0.0-rc2 permission evidence.
 Publication, citation completeness and upstream-data permissions are tracked
 separately below. No archive DOI is claimed.
 

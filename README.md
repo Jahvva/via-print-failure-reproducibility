@@ -2,7 +2,7 @@
 
 Result tables, retained model weights and inference entry points for **Geometry-Aware Graph Learning for Nominal Via Print-Failure Prediction: A Controlled Empirical Study**. This repository supports inspection and reproduction of the archived results and of inference with the released models. It is not a turnkey training release, and it is not a claim of independent-design validation or manufacturing validation: both AES and GCD contributed to project development. No model was trained, selected, or ensembled to create this repository.
 
-Version **1.0.0-rc2** is a metadata and permission-evidence update to the public `v1.0.0-rc1` scientific payload. It does not change the models, graph inputs, predictions, statistical results, runtime, or figures. The existing `v1.0.0-rc1` tag is retained. Author identities remain to be finalized; no archive DOI is claimed.
+Version **1.0.0-rc3** adds author and ORCID metadata to the public `v1.0.0-rc1` scientific payload and the `v1.0.0-rc2` metadata/permission-evidence update. It does not change the models, graph inputs, predictions, statistical results, runtime, or figures. The existing `v1.0.0-rc1` tag is retained. Author identities remain to be finalized; no archive DOI is claimed.
 
 ## Repository status
 

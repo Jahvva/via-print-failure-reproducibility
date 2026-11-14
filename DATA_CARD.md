@@ -45,7 +45,7 @@ Models and archived results are fixed. The package does not add training seeds, 
 
 ## Access and rights status
 
-The repository is public at https://github.com/Jahvva/via-print-failure-reproducibility. This 1.0.0-rc2 metadata revision preserves the v1.0.0-rc1 scientific payload. No archive DOI is claimed; creator metadata remain pending. The publisher has selected MIT for original software and CC BY 4.0 for contributors' rights in non-code artifacts, subject to the scope and third-party exclusions in `LICENSE-DATA.md`.
+The repository is public at https://github.com/Jahvva/via-print-failure-reproducibility. This 1.0.0-rc3 metadata revision preserves the v1.0.0-rc1 scientific payload. No archive DOI is claimed; creator metadata remain pending. The publisher has selected MIT for original software and CC BY 4.0 for contributors' rights in non-code artifacts, subject to the scope and third-party exclusions in `LICENSE-DATA.md`.
 
 The official LithoBench supplement, Section F, explicitly supports research use. An explicit upstream grant covering redistribution or relicensing of the downloaded archive and derived layout geometry was not located in the reviewed sources. The project owner reported no additional authorization record for this review. This is an unresolved evidence gap, not a finding that upstream prohibits redistribution. Public access and the project's selected licences do not by themselves establish third-party permission. Exact sources and the remaining confirmation route are in `licenses/PERMISSION_EVIDENCE.md`.
 

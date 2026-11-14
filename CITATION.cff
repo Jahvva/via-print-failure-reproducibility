@@ -3,7 +3,7 @@ message: "Versioned results and inference package for the accompanying article; 
 title: "Geometry-Aware Graph Learning for Nominal Via Print-Failure Prediction: Results and Inference Package"
 abstract: "Archived results, retained model weights and inference entry points for a controlled development-cohort study of nominal via print-failure prediction. No manufacturing validation or independent-design generalisation is claimed."
 type: software
-version: "1.0.0-rc2"
+version: "1.0.0-rc3"
 # MIT describes the software. See LICENSE-DATA.md for artifact-specific terms
 # and licenses/PERMISSION_EVIDENCE.md for the unresolved upstream-data scope.
 license: MIT

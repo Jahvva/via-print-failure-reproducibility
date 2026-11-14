@@ -33,12 +33,12 @@
     {
       "path": "CITATION.cff",
       "bytes": 1748,
-      "sha256": "b63d2745f8b2ab559da75834bc869bcf21f8a7fd7a7ab1cd0186aef42a9b02e5"
+      "sha256": "73223a82dea6e8fd80597a8e867e7941973538c7087a20a21c47e5ce6b6d05fd"
     },
     {
       "path": "DATA_CARD.md",
       "bytes": 6781,
-      "sha256": "16265e9590cdac37895d50a292f003c4d79bcaff875c9c83be6a1e024190d215"
+      "sha256": "c103fda677c6c0ccc183434d1f9a5ca355eb94e1f45887194e964c6270609585"
     },
     {
       "path": "FIGURE_TABLE_MAP.md",
@@ -58,17 +58,17 @@
     {
       "path": "MODEL_CARD.md",
       "bytes": 5800,
-      "sha256": "e1543c8444701220eb628da30f2d09678b39e6f21ffdf23ccb436e9a9d93af7d"
+      "sha256": "6d296b6a3340188326cbc5d20523b0d9a29ad9dc5ddafeb7cbbc065b9f6896dd"
     },
     {
       "path": "README.md",
-      "bytes": 9781,
-      "sha256": "ac6456b0a81e3fbd49c66c3fa5d0d71683abfa4070c4b298f3672d6528b29ce4"
+      "bytes": 9824,
+      "sha256": "df52b0a91b4a4bd196916bf5ac3f17d6681874942d241ba8da409f39dedc6a27"
     },
     {
       "path": "RELEASE_CHECKLIST.md",
-      "bytes": 3344,
-      "sha256": "1ccc8fecb76d575d2a18193cf187e64de88d7c15e51517c283f82acb4e87b366"
+      "bytes": 3365,
+      "sha256": "c733b1f63e2c5fe94a8e6063c673be4d38260e2a65676c2a9d5ea01ae18a2980"
     },
     {
       "path": "SANITIZATION.md",
