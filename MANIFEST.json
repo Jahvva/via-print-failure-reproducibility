@@ -67,8 +67,8 @@
     },
     {
       "path": "RELEASE_CHECKLIST.md",
-      "bytes": 3166,
-      "sha256": "475acb7b7e8fdf6d3e2eff95f8797d93b95e0502f382e820c1b5f1570997f888"
+      "bytes": 3344,
+      "sha256": "1ccc8fecb76d575d2a18193cf187e64de88d7c15e51517c283f82acb4e87b366"
     },
     {
       "path": "SANITIZATION.md",

@@ -23,7 +23,7 @@ separately below. No archive DOI is claimed.
 
 ## Still open
 
-- [ ] Replace TBD creators in `AUTHORS.md` and `CITATION.cff`, and finalize copyright-holder names when approved. Do not ingest placeholders as final citation metadata.
+- [x] Replace TBD creators in `AUTHORS.md` and `CITATION.cff`, and finalize copyright-holder names when approved. Done in `77965f5` (five authors, copyright holder, `MODEL_CARD` note) and `9cde719` (first-author ORCID 0009-0009-3196-9678); the corresponding author is still to be designated. Do not ingest placeholders as final citation metadata.
 - [ ] Obtain or locate upstream terms/clarification covering redistribution and relicensing of the downloaded data and derived layout geometry. Research use is supported; the further scope remains unconfirmed.
 - [ ] Test a clean dependency installation. Existing replay success does not establish fresh-install portability.
 - [ ] After any further changes, regenerate the manifest, verify the exact publication snapshot and synchronize the manuscript's cited version. Do not move the original v1.0.0-rc1 tag.
