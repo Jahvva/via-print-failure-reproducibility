@@ -1,5 +1,5 @@
 method,selected_step,params,train_sec_mean_600steps,cuda_peak_mb_mean,aes_review_ms_per_window
-G3_LARGE,600,220098,41.86,86.1,0.472
+G3_LARGE,600,220098,41.86,,0.472
 POLYHSD_CE,300,215234,29.86,93.6,0.5732
 POLYHSD_BS,500,215234,30.52,98.6,0.5115
 GCN,500,27266,8.9,91.4,0.1992

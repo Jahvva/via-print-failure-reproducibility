@@ -48,8 +48,8 @@ CONTRACTS = {
     'coverage_exposure_controls': 'Selection-distance audits and exact within-class sample presentations are distinct controls.',
     'geometry_mode_coverage': 'The diverse policy improves descriptor coverage and represents the defined observed FIT modes.',
     'selection_repeat_performance': 'All eighteen fixed fits remain necessary to judge repeated-policy high-recall behavior.',
-    'peer_baselines_ablation': 'Peer paradigms, stepwise GNN ablations, paired conditional contrasts and GPU efficiency jointly situate the directional-proximity graph representation.',
-    'physics_decomposed_results': 'A single tolerance-agnostic PD-GNN suite improves small-pool AP, dominates dedicated single-tolerance binary GNNs across 14-16 nm without retraining, and predicts physical contour distance monotonically.',
+    'peer_baselines_ablation': 'Peer paradigms, stepwise GNN ablations, paired conditional contrasts and measured GPU resource usage situate the adapted representation.',
+    'physics_decomposed_results': 'A single multi-tolerance PD-GNN fit improves small-pool AP, lowers mean FPR98 across 14-16 nm relative to dedicated binary GNNs without retraining, and predicts clamped contour distance.',
 }
 
 plt.rcParams.update({
@@ -475,14 +475,14 @@ def peer_baselines_ablation():
     ax_ci.set_xlabel('G3-LARGE − peer (pp)')
     ax_ci.xaxis.grid(True, alpha=.18)
 
-    panel(ax_eff, 'd', 'GPU memory & latency')
+    panel(ax_eff, 'd', 'Peak VRAM & latency')
     eff_items = [
         ('LAYOUT_CNN', 'CNN', '#D95F02', (-8, -16)),
-        ('POLYHSD_CE', 'PolyHSD', '#7570B3', (22, 26)),
-        ('G3_LARGE', 'G3', COLORS['LARGE'], (-2, 34)),
-        ('PD_GNN_2REL_LARGE', 'PD-GNN', '#0B7285', (28, 12)),
-        ('RGCN', 'R-GCN', '#1B9E77', (30, 3)),
-        ('GCN', 'GCN', '#66A61E', (28, -6)),
+        ('POLYHSD_CE', 'PolyHSD', '#7570B3', (20, 28)),
+        ('ABL_G3_GLOBAL', 'Abl-G3', '#2166AC', (-6, 33)),
+        ('PD_GNN_2REL_LARGE', 'PD-GNN', '#0B7285', (28, 13)),
+        ('RGCN', 'R-GCN', '#1B9E77', (30, 2)),
+        ('GCN', 'GCN', '#66A61E', (28, -7)),
     ]
     for m_key, lbl, col, ofs in eff_items:
         r = next(x for x in eff if x['method'] == m_key)
@@ -495,8 +495,8 @@ def peer_baselines_ablation():
     ax_eff.set_xlim(45, 9500)
     ax_eff.set_ylim(-.15, 4.15)
     ax_eff.set_xticks([100, 1000, 5000], ['100', '1k', '5k'])
-    ax_eff.set_xlabel('Peak VRAM (MB, log)')
-    ax_eff.set_ylabel('Latency (ms/window)')
+    ax_eff.set_xlabel('Peak VRAM (MiB, log)')
+    ax_eff.set_ylabel('Batch-64 ms/window')
     ax_eff.grid(True, alpha=.18)
     save(fig, 'peer_baselines_ablation')
 
@@ -568,7 +568,7 @@ def physics_decomposed_results():
     ax_c.yaxis.grid(True, alpha=.18)
     ax_c.legend(loc='lower right', frameon=False, handletextpad=.3, borderpad=.2)
 
-    panel(ax_d, 'd', 'Optical contour error')
+    panel(ax_d, 'd', 'Clamped contour error')
     ax_d.plot([14.3, 19.6], [14.3, 19.6], color='#777777', ls='--', lw=1.1, zorder=1)
     for cohort, col, mk, lbl in [
         ('AES_spatial_review', COLORS['LARGE'], 'o', 'AES (1.25 nm)'),
@@ -583,7 +583,7 @@ def physics_decomposed_results():
     ax_d.set_xticks([15, 17, 19])
     ax_d.set_yticks([15, 17, 19])
     ax_d.set_xlabel(r'Predicted $\hat{d}_{\infty}$ (nm)')
-    ax_d.set_ylabel(r'Optical $d_{\infty}$ (nm)')
+    ax_d.set_ylabel(r'Clamped $\bar{d}_{\infty}$ (nm)')
     ax_d.grid(True, alpha=.18)
     ax_d.legend(loc='lower right', frameon=False, handlelength=1.6, handletextpad=.4, borderpad=.2)
     save(fig, 'physics_decomposed_results')

@@ -1,6 +1,6 @@
 # Current manuscript evidence map
 
-Numbers below correspond to the upgraded manuscript (**Physics-Decomposed Geometry-Aware Graph Learning for Tolerance-Agile Nominal Via Print-Failure Screening**, `v1.1.0`). Paths are relative to this package; `D` abbreviates `results/source_data/`.
+Numbers below correspond to the upgraded manuscript (**Physics-Decomposed Geometry-Aware Graph Learning for Tolerance-Agile Nominal Via Print-Failure Screening**, `v1.1.1`). Paths are relative to this package; `D` abbreviates `results/source_data/`.
 
 ## Figures
 
@@ -12,7 +12,7 @@ Numbers below correspond to the upgraded manuscript (**Physics-Decomposed Geomet
 | 4 Pool-size comparison and seed summary | `::performance_seed_summary` | `D/original/via_20261102/{source_metrics,source_bootstrap_intervals}.csv` | `figures/published/performance_seed_summary.{pdf,svg}` |
 | 5 Conditional pool-size contrasts | `::conditional_uncertainty` | `D/original/via_robustness_20261102/paired_differences.csv` | `figures/published/main_uncertainty.{pdf,svg}` |
 | 6 Selection-distance and C1/C2/E-S/E-L controls | `::controls` | `D/controls/{geometry_selection_audit.json,contrasts.csv,all_metrics.csv}` | `figures/published/coverage_exposure_controls.{pdf,svg}` |
-| 7 Tolerance-agile `PD-GNN`, small-pool AP & optical contour calibration | `::physics_decomposed_results` | `D/physics_decomposed/{multitolerance_zero_retrain_vs_dedicated,main_15nm_summary,seed_metrics_15nm,boundary_distance_bins}.csv`, `D/original/via_20261102/source_metrics.csv` | `figures/published/physics_decomposed_results.{pdf,svg}` |
+| 7 Multi-tolerance `PD-GNN`, small-pool AP & clamped contour error | `::physics_decomposed_results` | `D/physics_decomposed/{multitolerance_zero_retrain_vs_dedicated,main_15nm_summary,seed_metrics_15nm,boundary_distance_bins}.csv`, `D/original/via_20261102/source_metrics.csv` | `figures/published/physics_decomposed_results.{pdf,svg}` |
 | 8 Binary ROC curves and transferred points | `::threshold_transfer` | `D/original/via_20261102/{source_gcd_roc_curves,source_locked_operating_points}.csv` | `figures/published/threshold_transfer.{pdf,svg}` |
 | S1 Coverage and observed modes | `::geometry_modes` | `D/repeats/{geometry_coverage,FIT_mode_coverage}.csv` | `figures/published/geometry_mode_coverage.{pdf,svg}` |
 | S2 Eighteen repeated fits | `::repeat_performance` | `D/repeats/all_metrics.csv` | `figures/published/selection_repeat_performance.{pdf,svg}` |
@@ -24,7 +24,7 @@ Numbers below correspond to the upgraded manuscript (**Physics-Decomposed Geomet
 | 1 | `tab:data` | Cohort counts and roles | `data/cohorts.json`, `data/samples.jsonl`, `D/cohorts.json` |
 | 2 | `tab:peer-ablation` | Peer baselines, ablations & GPU efficiency (15 nm) | `D/external_baselines/{method_summary,efficiency_complete}.csv` |
 | 3 | `tab:main` | Fixed-pool binary GNN & GEOM-LR baselines | `D/original/via_20261102/{source_metrics,source_method_means}.csv` |
-| 4 | `tab:pd-gnn-multitolerance` | Zero-retraining `PD-GNN` vs dedicated 14/15/16-nm binary GNNs | `D/physics_decomposed/multitolerance_zero_retrain_vs_dedicated.csv` |
+| 4 | `tab:pd-gnn-multitolerance` | Single-suite `PD-GNN` (`14–17 nm`) vs dedicated 14/15/16-nm binary GNNs | `D/physics_decomposed/multitolerance_zero_retrain_vs_dedicated.csv` |
 | 5 | `tab:workload` | Locked-threshold baseline screening workload | `results/analysis/screening_workload_summary.csv` |
 | 6 | `tab:endpoint-contrasts` | Dedicated binary 14/15/16-nm pool-size contrasts | `D/endpoint_robustness/{comparisons,seed_metrics}.csv` |
 
@@ -46,7 +46,7 @@ Numbers below correspond to the upgraded manuscript (**Physics-Decomposed Geomet
 | S12 `tab:connectivity-audit` | Four/eight-connectivity audit | `D/label_validity/ab_counts.csv` |
 | S13 `tab:overlap-audit` | Correspondence overlap support | `D/label_validity/ab_counts.csv` |
 | S14 `tab:endpoint-seeds` | Dedicated binary endpoint seed results | `D/endpoint_robustness/seed_metrics.csv` |
-| S15 `tab:lineage` | Architecture lineage and scope | Supplementary Methods S2 & S8 |
+| S15 `tab:lineage` | Architecture lineage and scope | Supplementary Methods S2 & S9 |
 | S16 `tab:label-support` | Near-15-nm exclusion support | `D/original/via_robustness_20261102/label_sensitivity_counts.csv` |
 | S17 `tab:coverage-budget` | Training/presentation budgets | `D/controls/compute_costs.csv` |
 | S18 `tab:selectionrepeats` | Repeated subset means | `D/repeats/{subset_means,policy_means}.csv` |

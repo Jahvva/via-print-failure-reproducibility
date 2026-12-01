@@ -2,13 +2,13 @@
   "schema": "results-inference-file-manifest-v2",
   "scope": "reproducibility",
   "repository": "https://github.com/Jahvva/via-print-failure-reproducibility",
-  "version": "1.1.0",
-  "tag": "v1.1.0",
+  "version": "1.1.1",
+  "tag": "v1.1.1",
   "scientific_baseline_tag": "v1.0.0-rc1",
   "scientific_baseline_commit": "1c4894f141e2dbecec673ff77c3e7df88cf79c47",
   "publicly_deposited": true,
   "public_status_scope": "The repository is public. The matching Git tag identifies availability of this exact version; this status is not a permission certificate.",
-  "release_status": "peer_baselines_and_pd_gnn_release",
+  "release_status": "peer_baselines_and_pd_gnn_audit_aligned_release",
   "rights_status": "Research use supported by official LithoBench supplement; upstream-derived data redistribution/relicensing scope remains unconfirmed.",
   "inventory_exclusions": [
     "MANIFEST.json (self-reference)",
@@ -32,18 +32,18 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1674,
-      "sha256": "49e23da572d790ad07e68d5dabfd55c34397539a8fd538166316f1f807a5da63"
+      "bytes": 1680,
+      "sha256": "6238a7ebd07d18f36fe6e599eebb744048bff4f4537e771a9ddc1cd768381912"
     },
     {
       "path": "DATA_CARD.md",
-      "bytes": 3084,
-      "sha256": "a631406c3f27ffecc7ad1e5e449cad795f9dbc87e4681597fe2ad346126a9718"
+      "bytes": 3161,
+      "sha256": "6c98d2e2a65c5963c8bb8831f51cc550f61b5fc207c1932408af533a8975dfbc"
     },
     {
       "path": "FIGURE_TABLE_MAP.md",
-      "bytes": 6272,
-      "sha256": "726b5bf19d1d1d8bd468bb30700db8e2dcdbb7d62bd87a57e5bd7f61ed6a5f4b"
+      "bytes": 6278,
+      "sha256": "02f38414b99fb0fc688797cdf1e312e8279edfbb58d0a466dea87076dbaccabe"
     },
     {
       "path": "LICENSE",
@@ -57,18 +57,18 @@
     },
     {
       "path": "MODEL_CARD.md",
-      "bytes": 3970,
-      "sha256": "921eab0f84aade027098e97d1a3f1e8f1dccbcb38114a7250db1a5d9eed500da"
+      "bytes": 4914,
+      "sha256": "bd8aec282409e76efd72b992eeebfc2ee305f174ec4ef5d755d44de6362eed10"
     },
     {
       "path": "README.md",
-      "bytes": 4933,
-      "sha256": "1a6a1878895853eccb19b12c5d34f295eb2319d467672d6ee4167c10e9f8dcf8"
+      "bytes": 5057,
+      "sha256": "e6d3bfbad5577b5acb62c97ae374584640893d6af158322a14e19d01f4c9e0ee"
     },
     {
       "path": "RELEASE_CHECKLIST.md",
-      "bytes": 2998,
-      "sha256": "86f2673e311191fca925274f95274558a9c744d4db8b183931aae975f1c11c75"
+      "bytes": 3117,
+      "sha256": "a3b80000dfabcd8670a901a9642f4108cf4820adce52c834c23fd2b57551a1cc"
     },
     {
       "path": "SANITIZATION.md",
@@ -1712,8 +1712,8 @@
     },
     {
       "path": "figures/plot_figures.py",
-      "bytes": 35389,
-      "sha256": "05b74a6e971c33c72f2ca483cafa38734d0db3716488cb3b7274afd5dfef991b"
+      "bytes": 35365,
+      "sha256": "3a0ec3199090e1b22bff5018a7ef7abfa6ff7b6c46ca698c98c351428eb11ced"
     },
     {
       "path": "figures/published/coverage_exposure_controls.pdf",
@@ -1757,13 +1757,13 @@
     },
     {
       "path": "figures/published/peer_baselines_ablation.pdf",
-      "bytes": 67192,
-      "sha256": "d11b67bc5ee16ac142168b996dec82bf0f859a8aacd1d7fc95d6737ae74ea74b"
+      "bytes": 67744,
+      "sha256": "d5958ff48139cf9e8038a8bcab51b62f1d2ccc382fbbbba2d8f42a0296da9a0d"
     },
     {
       "path": "figures/published/peer_baselines_ablation.svg",
-      "bytes": 73543,
-      "sha256": "409f67c9d6dc4f115502a0e5067e0158627ca567c470fb3f1094836d9618f572"
+      "bytes": 73544,
+      "sha256": "7b9b17d92bc884c8c88046241fcb76dc395eec481043c35a1e835a0b33233726"
     },
     {
       "path": "figures/published/performance_seed_summary.pdf",
@@ -1777,13 +1777,13 @@
     },
     {
       "path": "figures/published/physics_decomposed_results.pdf",
-      "bytes": 62968,
-      "sha256": "4f7c14cc9d8dd3f02ac3f1b595750577eddb27965383051582bd125c3d8d3679"
+      "bytes": 62692,
+      "sha256": "5254a0b5a25ca1d96516f1306fe02e482f16d0214117445600f2619a6e8894e7"
     },
     {
       "path": "figures/published/physics_decomposed_results.svg",
-      "bytes": 45310,
-      "sha256": "22e4e91be0f692cdb2456b62478a0f3b1dfd290e864c5eec875d4a6a25bbc517"
+      "bytes": 45435,
+      "sha256": "2760534bbb2a3e0f67f1960ced39e4238eb5994792bfc83728beb5c354de8408"
     },
     {
       "path": "figures/published/selection_repeat_performance.pdf",
@@ -1807,8 +1807,8 @@
     },
     {
       "path": "figures/workflow_source.tex",
-      "bytes": 1914,
-      "sha256": "55304a289fd1598585b6439d5f36f3101b7be054dc8829a891a684545cdfe608"
+      "bytes": 1937,
+      "sha256": "7d0d7d20f3e599dfd9dbce56a4d5c0bb6a3604a95cf867d51c856365894cc72b"
     },
     {
       "path": "licenses/GNN_HSD-MIT.txt",
@@ -2482,8 +2482,8 @@
     },
     {
       "path": "results/source_data/external_baselines/efficiency_complete.csv",
-      "bytes": 543,
-      "sha256": "4a122cb3daba11988733a15185b6b7b85dd00951dfb2e17c19bfef4b59891e97"
+      "bytes": 539,
+      "sha256": "b1605e1ff798e651327daadf95db8ce60bebe786d72ba1c0e7d0a07d27c62f4d"
     },
     {
       "path": "results/source_data/external_baselines/efficiency_summary.csv",
@@ -2752,8 +2752,8 @@
     },
     {
       "path": "results/source_data/physics_decomposed/multitolerance_paired_contrasts.csv",
-      "bytes": 5985,
-      "sha256": "4643d6a1be974a6e29eeb6b1e0c076ebc6ed0ea937cc7dd8bc2ae237c810d979"
+      "bytes": 5982,
+      "sha256": "6997cb252f97b112f129305897b1922242cd23f4dd1375be8b9eae45f8c21865"
     },
     {
       "path": "results/source_data/physics_decomposed/multitolerance_zero_retrain_vs_dedicated.csv",
