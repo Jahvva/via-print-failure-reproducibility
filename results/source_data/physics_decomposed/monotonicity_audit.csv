@@ -1,0 +1,13 @@
+cohort,method,score_monotonicity_violation_pct,locked98_decision_contradiction_pct_mean
+AES_spatial_review,Dedicated_Binary_G3_SMALL,N/A (incomparable logits),4.63
+AES_spatial_review,Dedicated_Binary_G3_LARGE,N/A (incomparable logits),4.37
+AES_spatial_review,PD_GNN_SMALL_BEST,0.0,0.0
+AES_spatial_review,PD_GNN_LARGE_BEST,0.0,0.04
+AES_spatial_review,PD_GNN_2REL_LARGE_BEST,0.0,0.07
+GCD_development_review,Dedicated_Binary_G3_SMALL,N/A (incomparable logits),4.32
+GCD_development_review,Dedicated_Binary_G3_LARGE,N/A (incomparable logits),5.33
+GCD_development_review,PD_GNN_SMALL_BEST,0.0,0.09
+GCD_development_review,PD_GNN_LARGE_BEST,0.0,0.0
+GCD_development_review,PD_GNN_2REL_LARGE_BEST,0.0,0.18
+AES_spatial_review,PD_GNN_2REL_SMALL_BEST,0.0,0.51
+GCD_development_review,PD_GNN_2REL_SMALL_BEST,0.0,0.28

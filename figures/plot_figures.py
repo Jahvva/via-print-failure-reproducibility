@@ -48,6 +48,8 @@ CONTRACTS = {
     'coverage_exposure_controls': 'Selection-distance audits and exact within-class sample presentations are distinct controls.',
     'geometry_mode_coverage': 'The diverse policy improves descriptor coverage and represents the defined observed FIT modes.',
     'selection_repeat_performance': 'All eighteen fixed fits remain necessary to judge repeated-policy high-recall behavior.',
+    'peer_baselines_ablation': 'Peer paradigms, stepwise GNN ablations, paired conditional contrasts and GPU efficiency jointly situate the directional-proximity graph representation.',
+    'physics_decomposed_results': 'A single tolerance-agnostic PD-GNN suite improves small-pool AP, dominates dedicated single-tolerance binary GNNs across 14-16 nm without retraining, and predicts physical contour distance monotonically.',
 }
 
 plt.rcParams.update({
@@ -400,8 +402,195 @@ def repeat_performance():
     fig.text(.55,.07,'Black bars: three-seed subset means.',ha='center',fontsize=8.5)
     save(fig,'selection_repeat_performance')
 
+def peer_baselines_ablation():
+    summary = read(DATA / 'external_baselines/method_summary.csv')
+    seeds = read(DATA / 'external_baselines/seed_metrics.csv')
+    contrasts = read(DATA / 'external_baselines/paired_contrasts_vs_g3_large.csv')
+    eff = read(DATA / 'external_baselines/efficiency_complete.csv')
+
+    order = [
+        ('GEOM_LARGE', 'GEOM-LR', '#7F7F7F'),
+        ('GEOM_GBDT', 'GEOM-GBDT', '#595959'),
+        ('LAYOUT_CNN_BEST', 'Layout-CNN', '#D95F02'),
+        ('POLYHSD_CE_BEST', 'PolyHSD-CE', '#7570B3'),
+        ('POLYHSD_BS_BEST', 'PolyHSD-BS', '#6A51A3'),
+        ('GCN_BEST', 'GCN', '#66A61E'),
+        ('GATV2_BEST', 'GATv2', '#E6AB02'),
+        ('RGCN_BEST', 'R-GCN', '#1B9E77'),
+        ('ABL_12D_PROJ_BEST', 'Abl-12D', '#4393C3'),
+        ('ABL_G3_GLOBAL_BEST', 'Abl-G3', '#2166AC'),
+        ('G3_LARGE', 'G3-LARGE', COLORS['LARGE']),
+    ]
+
+    fig = plt.figure(figsize=(140 / 25.4, 152 / 25.4))
+    top = fig.add_gridspec(1, 2, left=.205, right=.975, bottom=.555, top=.935, wspace=.18)
+    ax_aes = fig.add_subplot(top[0])
+    ax_gcd = fig.add_subplot(top[1], sharey=ax_aes)
+    panel(ax_aes, 'a', 'AES spatial FPR98')
+    panel(ax_gcd, 'b', 'GCD FPR98')
+
+    y_pos = np.arange(len(order))[::-1]
+    for ax, cohort in [(ax_aes, 'AES_spatial_review'), (ax_gcd, 'GCD_development_review')]:
+        ax.axhspan(-.5, 2.5, color='#F2F4F6', zorder=-2)
+        for idx, (m_key, _, color) in enumerate(order):
+            y = y_pos[idx]
+            mean_val = next(number(r, 'FPR98_pct') for r in summary if r['cohort'] == cohort and r['method'] == m_key)
+            s_vals = [number(r, 'FPR98_pct') for r in seeds if r['cohort'] == cohort and r['method'] == m_key]
+            shifts = np.linspace(-.14, .14, len(s_vals)) if len(s_vals) > 1 else [0.]
+            for dy, sv in zip(shifts, s_vals):
+                ax.scatter(sv, y + dy, s=22, color=color, alpha=.78, edgecolor='white', linewidth=.4, zorder=3)
+            ax.plot([mean_val, mean_val], [y - .26, y + .26], color='#1F1F1F', lw=2.1, zorder=4)
+        ax.set_xlim(54, 102)
+        ax.set_xticks([60, 75, 90])
+        ax.set_xlabel('FPR98 (%)')
+        ax.xaxis.grid(True, alpha=.18)
+    ax_aes.set_yticks(y_pos, [lbl for _, lbl, _ in order], fontsize=8.5)
+    plt.setp(ax_gcd.get_yticklabels(), visible=False)
+
+    bot = fig.add_gridspec(1, 2, left=.205, right=.975, bottom=.095, top=.415, wspace=.52)
+    ax_ci = fig.add_subplot(bot[0])
+    ax_eff = fig.add_subplot(bot[1])
+    panel(ax_ci, 'c', 'AES paired ΔFPR98')
+    ax_ci.axvline(0, color='#666666', ls='--', lw=1.1)
+    ci_methods = [
+        ('GEOM_LARGE', 'GEOM-LR'),
+        ('GEOM_GBDT', 'GEOM-GBDT'),
+        ('LAYOUT_CNN_BEST', 'Layout-CNN'),
+        ('POLYHSD_CE_BEST', 'PolyHSD-CE'),
+        ('POLYHSD_BS_BEST', 'PolyHSD-BS'),
+        ('GCN_BEST', 'GCN'),
+        ('GATV2_BEST', 'GATv2'),
+        ('RGCN_BEST', 'R-GCN'),
+    ]
+    cy = np.arange(len(ci_methods))[::-1]
+    for idx, (m_key, lbl) in enumerate(ci_methods):
+        row = next(r for r in contrasts if r['cohort'] == 'AES_spatial_review'
+                   and r['comparison'] == f'G3_LARGE_minus_{m_key}' and r['metric'] == 'FPR98_pct')
+        col = COLORS['LARGE'] if row['excludes_zero'] == 'True' else '#6E7B8B'
+        ax_ci.plot([number(row, 'ci95_low'), number(row, 'ci95_high')], [cy[idx]] * 2, color=col, lw=2.0)
+        ax_ci.plot(number(row, 'estimate'), cy[idx], marker='o', ms=4.8, color=col)
+    ax_ci.set_yticks(cy, [lbl for _, lbl in ci_methods], fontsize=8.5)
+    ax_ci.set_xlim(-31, 9)
+    ax_ci.set_xticks([-25, -10, 0])
+    ax_ci.set_xlabel('G3-LARGE − peer (pp)')
+    ax_ci.xaxis.grid(True, alpha=.18)
+
+    panel(ax_eff, 'd', 'GPU memory & latency')
+    eff_items = [
+        ('LAYOUT_CNN', 'CNN', '#D95F02', (-8, -16)),
+        ('POLYHSD_CE', 'PolyHSD', '#7570B3', (22, 26)),
+        ('G3_LARGE', 'G3', COLORS['LARGE'], (-2, 34)),
+        ('PD_GNN_2REL_LARGE', 'PD-GNN', '#0B7285', (28, 12)),
+        ('RGCN', 'R-GCN', '#1B9E77', (30, 3)),
+        ('GCN', 'GCN', '#66A61E', (28, -6)),
+    ]
+    for m_key, lbl, col, ofs in eff_items:
+        r = next(x for x in eff if x['method'] == m_key)
+        mb = number(r, 'cuda_peak_mb_mean')
+        ms = number(r, 'aes_review_ms_per_window')
+        ax_eff.scatter(mb, ms, s=44, color=col, edgecolor='white', linewidth=.6, zorder=4)
+        ax_eff.annotate(lbl, (mb, ms), xytext=ofs, textcoords='offset points', fontsize=8.5,
+                        arrowprops={'arrowstyle': '-', 'color': '#888888', 'lw': .55})
+    ax_eff.set_xscale('log')
+    ax_eff.set_xlim(45, 9500)
+    ax_eff.set_ylim(-.15, 4.15)
+    ax_eff.set_xticks([100, 1000, 5000], ['100', '1k', '5k'])
+    ax_eff.set_xlabel('Peak VRAM (MB, log)')
+    ax_eff.set_ylabel('Latency (ms/window)')
+    ax_eff.grid(True, alpha=.18)
+    save(fig, 'peer_baselines_ablation')
+
+def physics_decomposed_results():
+    mt = read(DATA / 'physics_decomposed/multitolerance_zero_retrain_vs_dedicated.csv')
+    m15 = read(DATA / 'physics_decomposed/main_15nm_summary.csv')
+    s15 = read(DATA / 'physics_decomposed/seed_metrics_15nm.csv')
+    orig_s = read(ORIGINAL / 'source_metrics.csv')
+    bins = read(DATA / 'physics_decomposed/boundary_distance_bins.csv')
+
+    fig = plt.figure(figsize=(140 / 25.4, 152 / 25.4))
+    top = fig.add_gridspec(1, 2, left=.13, right=.975, bottom=.575, top=.855, wspace=.28)
+    ax_a = fig.add_subplot(top[0])
+    ax_b = fig.add_subplot(top[1], sharey=ax_a)
+    panel(ax_a, 'a', 'AES tolerance sweep')
+    panel(ax_b, 'b', 'GCD tolerance sweep')
+
+    series = [
+        ('Dedicated_Binary_G3_SMALL', 'Bin G3-S (sep.)', COLORS['SMALL'], '--', 'o', [14, 15, 16]),
+        ('Dedicated_Binary_G3_LARGE', 'Bin G3-L (sep.)', COLORS['LARGE'], '--', '^', [14, 15, 16]),
+        ('PD_GNN_2REL_SMALL_BEST (Zero-Retrain)', 'PD-GNN-S (1 fit)', '#1D91C0', '-', 's', [14, 15, 16, 17]),
+        ('PD_GNN_2REL_LARGE_BEST (Zero-Retrain)', 'PD-GNN-L (1 fit)', '#08589E', '-', 'D', [14, 15, 16, 17]),
+    ]
+    for ax, cohort in [(ax_a, 'AES_spatial_review'), (ax_b, 'GCD_development_review')]:
+        for m_name, lbl, col, ls, mk, taus in series:
+            ys = [next(number(r, 'FPR98_pct') for r in mt
+                       if r['cohort'] == cohort and int(r['tolerance_nm']) == t and r['method'] == m_name)
+                  for t in taus]
+            ax.plot(taus, ys, color=col, ls=ls, marker=mk, ms=5.2, lw=1.7, label=lbl)
+        ax.set_xticks([14, 15, 16, 17])
+        ax.set_xlim(13.7, 17.3)
+        ax.set_ylim(58, 95)
+        ax.set_xlabel('Tolerance τ (nm)')
+        ax.yaxis.grid(True, alpha=.18)
+    ax_a.set_ylabel('FPR98 (%)')
+    plt.setp(ax_b.get_yticklabels(), visible=False)
+    handles, labels = ax_a.get_legend_handles_labels()
+    fig.legend(handles, labels, loc='upper center', bbox_to_anchor=(.54, .995),
+               ncol=2, frameon=False, columnspacing=1.2, handlelength=2.3)
+
+    bot = fig.add_gridspec(1, 2, left=.13, right=.975, bottom=.105, top=.435, wspace=.44)
+    ax_c = fig.add_subplot(bot[0])
+    ax_d = fig.add_subplot(bot[1])
+    panel(ax_c, 'c', '822-pool AP (15 nm)')
+    small_arms = [
+        ('GEOM_SMALL', 'GEOM-S', '#8C8C8C', 's'),
+        ('G3_SMALL', 'G3-S', COLORS['SMALL'], 'o'),
+        ('PD_GNN_2REL_SMALL_BEST', 'PD-GNN-S', '#08589E', 'D'),
+    ]
+    for c_i, cohort in enumerate(['AES_spatial_review', 'GCD_development_review']):
+        for j, (m_key, lbl, col, mk) in enumerate(small_arms):
+            x = c_i + (j - 1) * .23
+            if m_key == 'GEOM_SMALL':
+                vals = [next(number(r, 'AP') for r in m15 if r['cohort'] == cohort and r['method'] == m_key)]
+            elif m_key == 'G3_SMALL':
+                vals = [number(r, 'AP') for r in orig_s if r['cohort'] == cohort and r['method'] == 'SMALL']
+            else:
+                vals = [number(r, 'AP') for r in s15 if r['cohort'] == cohort and r['method'] == m_key]
+            shifts = np.linspace(-.04, .04, len(vals)) if len(vals) > 1 else [0.]
+            ax_c.scatter(x + np.asarray(shifts), vals, color=col, marker=mk, s=34,
+                         edgecolor='white', linewidth=.5, zorder=3, label=lbl if c_i == 0 else None)
+            if len(vals) > 1:
+                ax_c.plot(x, np.mean(vals), marker='_', ms=11, mew=2.1, color='#202020', zorder=4)
+    ax_c.set_xticks([0, 1], ['AES\nspatial', 'GCD'])
+    ax_c.set_xlim(-.48, 1.48)
+    ax_c.set_ylim(.89, .995)
+    ax_c.set_yticks([.90, .94, .98])
+    ax_c.set_ylabel('AP')
+    ax_c.yaxis.grid(True, alpha=.18)
+    ax_c.legend(loc='lower right', frameon=False, handletextpad=.3, borderpad=.2)
+
+    panel(ax_d, 'd', 'Optical contour error')
+    ax_d.plot([14.3, 19.6], [14.3, 19.6], color='#777777', ls='--', lw=1.1, zorder=1)
+    for cohort, col, mk, lbl in [
+        ('AES_spatial_review', COLORS['LARGE'], 'o', 'AES (1.25 nm)'),
+        ('GCD_development_review', '#08589E', 'D', 'GCD (1.14 nm)'),
+    ]:
+        sub = [r for r in bins if r['cohort'] == cohort]
+        px = [number(r, 'pred_mean_nm') for r in sub]
+        ty = [number(r, 'true_mean_nm') for r in sub]
+        ax_d.plot(px, ty, color=col, marker=mk, ms=4.6, lw=1.6, label=lbl, zorder=3)
+    ax_d.set_xlim(14.4, 19.5)
+    ax_d.set_ylim(14.4, 19.6)
+    ax_d.set_xticks([15, 17, 19])
+    ax_d.set_yticks([15, 17, 19])
+    ax_d.set_xlabel(r'Predicted $\hat{d}_{\infty}$ (nm)')
+    ax_d.set_ylabel(r'Optical $d_{\infty}$ (nm)')
+    ax_d.grid(True, alpha=.18)
+    ax_d.legend(loc='lower right', frameon=False, handlelength=1.6, handletextpad=.4, borderpad=.2)
+    save(fig, 'physics_decomposed_results')
+
 if __name__=='__main__':
     OUT.mkdir(exist_ok=True)
     for draw in [performance_seed_summary,threshold_transfer,conditional_uncertainty,
-                 controls,geometry_modes,repeat_performance]:
+                 controls,geometry_modes,repeat_performance,
+                 peer_baselines_ablation,physics_decomposed_results]:
         draw()

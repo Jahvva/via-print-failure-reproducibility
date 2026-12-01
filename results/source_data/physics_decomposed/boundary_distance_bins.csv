@@ -1,0 +1,17 @@
+cohort,bin,n,pred_mean_nm,true_mean_nm,true_q25_nm,true_q75_nm
+AES_spatial_review,1,103,15.016,14.932,14.0,16.0
+AES_spatial_review,2,103,16.042,16.67,15.0,17.0
+AES_spatial_review,3,103,16.806,17.087,16.0,18.0
+AES_spatial_review,4,102,17.3,17.755,17.0,19.0
+AES_spatial_review,5,103,17.588,18.019,17.0,19.0
+AES_spatial_review,6,103,17.87,18.117,17.0,19.0
+AES_spatial_review,7,103,18.21,18.379,18.0,19.0
+AES_spatial_review,8,103,18.831,18.981,18.0,20.0
+GCD_development_review,1,43,14.913,15.186,14.0,16.0
+GCD_development_review,2,42,15.978,15.762,15.0,17.0
+GCD_development_review,3,42,16.971,17.119,16.0,18.0
+GCD_development_review,4,42,17.449,17.69,17.0,18.0
+GCD_development_review,5,42,17.826,17.81,17.0,18.75
+GCD_development_review,6,42,18.145,17.976,17.0,18.75
+GCD_development_review,7,42,18.502,17.81,17.0,18.0
+GCD_development_review,8,43,19.036,19.023,18.0,20.0

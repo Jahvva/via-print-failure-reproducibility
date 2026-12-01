@@ -1,8 +1,8 @@
-# Nominal via print-failure prediction: results and inference package
+# Nominal via print-failure screening: results and inference package
 
-Result tables, retained model weights and inference entry points for **Geometry-Aware Graph Learning for Nominal Via Print-Failure Prediction: A Controlled Empirical Study**. This repository supports inspection and reproduction of the archived results and of inference with the released models. It is not a turnkey training release, and it is not a claim of independent-design validation or manufacturing validation: both AES and GCD contributed to project development. No model was trained, selected, or ensembled to create this repository.
+Result tables, retained model weights and deterministic inference entry points for **Physics-Decomposed Geometry-Aware Graph Learning for Tolerance-Agile Nominal Via Print-Failure Screening**. This repository supports inspection and reproduction of all archived tables, quantitative figures, and terminal-checkpoint inference across the 50 original binary/tabular baselines and the 39 peer-baseline, stepwise-ablation, and Physics-Decomposed Cumulative Hazard GNN (`PD-GNN`) models. Both AES and GCD contributed to project development; no independent-chip or wafer-metrology validation is claimed.
 
-Version **1.0.0-rc3** adds author and ORCID metadata to the public `v1.0.0-rc1` scientific payload and the `v1.0.0-rc2` metadata/permission-evidence update. It does not change the models, graph inputs, predictions, statistical results, runtime, or figures. The existing `v1.0.0-rc1` tag is retained. Author identities remain to be finalized; no archive DOI is claimed.
+Version **1.1.0** extends the `v1.0.0-rc3` package with peer-paradigm benchmarks (`PolyHSD-CE`, `PolyHSD-BS`, `GCN`, `GATv2`, `R-GCN`, `Layout-CNN`, `GEOM-GBDT`), stepwise graph component ablations (`Abl-12D`, `Abl-G3`), and tolerance-agile `PD-GNN` hazard checkpoints (`13–20 nm`), while preserving all 50 original checkpoints, all 88 historical `results/source_data/` files, and all historical workload checks unchanged.
 
 ## Repository status
 
@@ -15,74 +15,51 @@ Version **1.0.0-rc3** adds author and ORCID metadata to the public `v1.0.0-rc1` 
 | Downloaded data / derived-layout redistribution and relicensing | An explicit upstream grant was not located; this remains an evidence gap, see `licenses/PERMISSION_EVIDENCE.md` |
 | Raw benchmark image archive (~14.7 GB) | Not redistributed; provenance documented |
 | Records with workstation paths | One `scheduler_source` path sanitized, see `SANITIZATION.md` |
-| Citation metadata | Repository/version recorded in `CITATION.cff`; creator placeholders must be replaced before final citation use |
-
-The scope limitations below travel with the files: the labels are simulated outcomes of a supplied mask and nominal optical model, the released thresholds are AES-calibrated, and the conditional intervals describe the archived computation rather than a production process.
+| Citation metadata | Author metadata finalized in `CITATION.cff`; no archive DOI is claimed |
 
 ## Contents
 
 | Path | Purpose |
 |---|---|
-| `model_manifest.csv`, `models/` | All 48 final graph models and two deterministic geometric baselines; per-file identity and hashes |
-| `predict.py`, `runtime/` | Explicit model-ID inference entry point and the retained implementation dependency chain |
-| `data/` | Graph inputs, sample/cohort metadata, archived predictions, threshold records, and provenance |
-| `results/source_data/` | 88-file manuscript source-data snapshot; one documented path-only sanitization, with numerical records unchanged (see `SANITIZATION.md`) |
-| `results/analysis/` | Unchanged workload analysis source and its archived outputs |
-| `figures/` | Unchanged plotting source, schematic source, and the current PDF/SVG exports |
-| `FIGURE_TABLE_MAP.md` | Current main/Supplementary figure and table to evidence-file map |
-| `DATA_CARD.md`, `MODEL_CARD.md` | Scope, inputs, model groups, label rules, and limitations |
-| `licenses/` | Upstream notices, verified research-use evidence, and the unresolved upstream-data redistribution scope |
-| `CITATION.cff` | Versioned software citation draft; creator fields remain pending |
-| `verification/` | Preparation checks for quantitative figures and screening-workload reproduction |
+| `model_manifest.csv`, `models/` | All 89 released models (48 original binary GNNs, 2 deterministic logistic baselines, 24 peer/ablation neural fits, and 15 `PD-GNN` hazard fits); per-file SHA-256 hashes |
+| `predict.py`, `runtime/` | Explicit model-ID inference entry point (including `--tolerance-nm` for `PD-GNN`) and deterministic runtime modules |
+| `data/` | `graph_cache.npz` (G3/W0), auxiliary projection caches (`active_proj_4d_e1_graphs.npz`, `active_proj_12d_w0_graphs.npz`), sample/cohort metadata, archived predictions, and threshold records |
+| `results/source_data/` | All 88 original source-data files (unchanged) plus `external_baselines/` and `physics_decomposed/` |
+| `results/analysis/` | Unchanged baseline workload analysis source and archived outputs |
+| `figures/` | Plotting script (`plot_figures.py`), schematic/TikZ sources, and PDF/SVG exports |
+| `FIGURE_TABLE_MAP.md` | Main and Supplementary figure/table to evidence-file map |
+| `DATA_CARD.md`, `MODEL_CARD.md` | Scope, inputs, model families, label rules, and limitations |
+| `licenses/` | Upstream notices, verified research-use evidence, and permission boundary |
 
-The old working repository's `LAST` policy is not used. Choose a model ID explicitly; the package does not choose a preferred seed or combine model predictions.
-
-After unpacking the versioned package, run `python verify_manifest.py` to check all listed files against `MANIFEST.json`. The manifest inventories every distributed repository file except itself, including publication metadata and licence notices. It records sizes and SHA-256 hashes; it does not certify permission to redistribute. `.git/`, caches and locally generated outputs are outside this manifest. The verifier checks listed files, so run it before generating new outputs. Use the file list and hashes to identify the exact snapshot, rather than interpreting the public-repository status as proof that a local working tree has already been tagged.
+Run `python verify_manifest.py` before generating new outputs to verify every packaged file's byte size and SHA-256 hash against `MANIFEST.json`.
 
 ## Inference
 
-Use the inference environment documented in `runtime/README.md`; it is separate from the modern figure environment below. Then, from this directory:
+Using the inference environment documented in `runtime/README.md`:
 
 ```bash
 python predict.py --list-models
-python predict.py --model-id SMALL_s20261003 --cohort GCD_development_review --output ../reproduced-inference/small_gcd.csv --device cpu
+python predict.py --model-id SMALL_s20261003 --cohort GCD_development_review --output ../reproduced-inference/small_gcd.csv --device cuda
+python predict.py --model-id PD_GNN_2REL_LARGE_BEST_s20261003 --cohort GCD_development_review --tolerance-nm 15 --output ../reproduced-inference/pd_gnn_gcd15.csv --device cuda
 ```
 
-The score is the float64 difference of two float32 graph logits, not a softmax probability. Locked operating-point flags use the archived AES-calibration thresholds and `score >= threshold`; GCD labels do not recalibrate those thresholds. See the model manifest and `MODEL_CARD.md` for endpoint/model identities. Consult the packaged inference verification report before interpreting numerical agreement across a different platform.
+For binary classifiers, `margin64` is the float64 difference of the two float32 logits. For `PD-GNN` models, `margin64` stores the exact cumulative survival hazard $H(\mathcal{G};\tau) = -\log P(\text{Pass at }\tau)$ at `--tolerance-nm` (`13..20`, default `15`), while `logit0_float32` and `logit1_float32` record auxiliary `z_topo` and `d_hat_nm` predictions.
 
-Preparation replay covered all 50 models on all three archived cohorts (105,400 scores): CUDA scores matched the archives exactly in the measured environment. Seven representative models also passed the actual CPU CLI on GCD, with maximum absolute score difference 8.65e-6 and no locked-threshold flag differences. The CPU result is a tolerance check, not a bitwise claim. See `runtime/inference_verification.json`; fresh-environment installation remains untested.
+## Reproduce quantitative figures
 
-## Reproduce current quantitative figures
-
-In a separate Python 3.11 environment:
+In a Python 3.11 environment with `requirements-figures.txt`:
 
 ```bash
 python -m pip install -r requirements-figures.txt
-python reproduce_figures.py --output reproduced/figures
+python reproduce_figures.py --output ../reproduced-figures
 ```
 
-The output directory must be empty or new. The wrapper only redirects paths in the unchanged plotting module. It redraws Figures 3–6 and Supplementary Figures S1–S2 from archived tables and curves, without fitting models, changing scores, or generating new bootstrap draws. It exports PDF/SVG plus PNG and 600-dpi TIFF previews. Its built-in checks verify canvas bounds, minimum text size, vector text, and raster resolution. All six regenerated PNGs matched the current manuscript figures pixel for pixel in the preparation environment (Python 3.11.15, packages pinned in `requirements-figures.txt`, Arial installed). Font substitution on other systems can change layout; it does not change data. Captions remain in the manuscript.
-
-Figure 1 is a schematic, not an observed graph. Its unchanged editable source is `figures/geometry_to_graph.py`; its PDF/SVG are under `figures/published/`. Figure 2 is a LaTeX/TikZ workflow; `figures/workflow_source.tex` preserves the figure environment. It is built as part of the separate manuscript submission source, not by the quantitative plotting command.
+This redraws all eight quantitative manuscript and Supplementary figures (`Figures 3–8` and `Figures S1–S2`) directly from `results/source_data/` and verifies canvas bounds, minimum font size (`>= 8.5 pt`), vector text retention, and 600-dpi LZW TIFF resolution.
 
 ## Verify descriptive screening workload
 
-This check requires only Python's standard library:
-
 ```bash
-python verify_workload.py --output reproduced/workload
+python verify_workload.py --output ../reproduced-workload
 ```
 
-The unchanged archived analysis reads fixed predictions and calibration thresholds, reconstructs confusion counts, and compares new outputs with the archived tables. It does not recalibrate, resample, retrain, or modify inputs. Preparation checks reproduced all 36 per-model rows, 12 summary rows, and six original GCD operating-point checks. The Table 3 summaries use only the 15-nm rows. The comparison reports both byte identity and content identity because newline conventions can differ across operating systems.
-
-## Reproduction boundary
-
-The archived conditional intervals, bootstrap distributions, and detailed methodological records are included. This release does not promise that every historical research script runs standalone: some source-data scripts retain paths to the original research workspace or include training/label-generation operations. Use the explicit entry points above; do not execute archived scripts indiscriminately. Full end-to-end ILT simulation, raw-image reconstruction, original training execution, and new bootstrap replication are outside the tested package scope.
-
-Raw LithoBench target/mask/resist images are not duplicated here. Their source pointer and local archive hash are recorded in `DATA_CARD.md`. The upstream raw archive was approximately 14.7 GB. The official LithoBench supplement explicitly supports research use. The reviewed sources do not expressly settle redistribution or relicensing of the downloaded data and derived layout geometry. No additional authorization record was supplied for this metadata review. The project's MIT and CC BY 4.0 declarations apply only to rights the contributors hold; public access and a file hash do not resolve third-party rights. See `licenses/PERMISSION_EVIDENCE.md` for the sources and evidence boundary.
-
-Historical metadata files under `results/source_data/original/` are evidence, not current repository metadata. In particular, `dataset_metadata_draft.json` is not a registered record; the unused LithoSim entry in `dataset_citations_draft.bib` is not a dataset used for this study. The public scheduler audit contains the path-only substitution documented in `SANITIZATION.md`. That provenance note retains the original path and hashes; it is not an identity-anonymization claim.
-
-## Interpretation
-
-Ranking-curve FPR98 and fixed AES-calibrated workload use different threshold procedures. Conditional intervals fix archived models and specified evaluation groups; exploratory crossed intervals additionally resample subset and shared model-seed indices without refitting. Neither establishes independent-design or manufacturing-level generalization. Descriptor coverage is not proof of predictive improvement or complete physical failure-mechanism coverage.
+Reconstructs the original archived confusion counts and Table 5 summary rows using standard library Python only.

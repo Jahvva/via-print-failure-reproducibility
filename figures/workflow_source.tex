@@ -1,4 +1,3 @@
-% Extracted unchanged from the current Paper.tex figure environment.
 \begin{figure}[!htbp]
 		\centering
 		\resizebox{\linewidth}{!}{\begin{tikzpicture}[
@@ -9,20 +8,20 @@
 			\node[block] (target) at (0,0) {Target\\rectangles};
 			\node[block] (graph) at (3.2,0) {Geometry graph\\G3 / W0};
 			\node[block] (gnn) at (6.4,0) {Four-layer\\relation-aware GNN};
-			\node[block] (pool) at (9.6,0) {Global pooling\\and N4 readout};
-			\node[block] (score) at (12.8,0) {Nominal failure\\score};
+			\node[block] (pool) at (9.6,0) {Global pooling\\(or +N4 readout)};
+			\node[block] (score) at (12.8,0) {Binary margin $s$\\or hazard $H(\mathcal{G};\tau)$};
 			\draw[flow] (target)--(graph);\draw[flow] (graph)--(gnn);
 			\draw[flow] (gnn)--(pool);\draw[flow] (pool)--(score);
-			\node[block] (mask) at (0,-1.8) {Supplied fixed\\ILT mask};
-			\node[block,font=\footnotesize] (sim) at (3.2,-1.8) {Nominal SOCS\\simulation\\(24 focus kernels)};
-			\node[block] (rule) at (6.4,-1.8) {Topology and\\boundary rule};
-			\node[block] (label) at (9.6,-1.8) {Fixed nominal\\label};
-			\node[block] (loss) at (12.8,-1.8) {Cross-entropy\\training loss};
+			\node[block] (mask) at (0,-2.05) {Supplied fixed\\ILT mask};
+			\node[block,font=\footnotesize] (sim) at (3.2,-2.05) {Nominal SOCS\\simulation\\(24 focus kernels)};
+			\node[block] (rule) at (6.4,-2.05) {Topology $q_{\mathrm{topo}}$ and\\contour distance $d_\infty$};
+			\node[block] (label) at (9.6,-2.05) {Binary $y$ or\\survival targets};
+			\node[block] (loss) at (12.8,-2.05) {CE loss or\\hazard + Huber};
 			\draw[flow] (mask)--(sim);\draw[flow] (sim)--(rule);
 			\draw[flow] (rule)--(label);\draw[supervision] (label)--(loss);
 			\draw[supervision] (score)--(loss);
-			\draw[supervision] (target.south) -- (0,-0.95) -- (6.4,-0.95) -- (rule.north);
+			\draw[supervision] (target.south) -- (0,-1.0) -- (6.4,-1.0) -- (rule.north);
 		\end{tikzpicture}}
-		\caption{Target-only prediction and offline supervision. The upper path is used for prediction. The lower path defines labels from supplied masks; optimized masks and printed images are not predictor inputs. Dashed connections identify supervision-related dependencies, not additional prediction features.}
+		\caption{Target-only prediction and offline supervision. The upper path maps target rectangles through graph construction, message passing, and readout to either a binary failure margin $s$ or a tolerance-indexed cumulative hazard $H(\mathcal{G};\tau)$. The lower path derives labels and physical quantities offline from supplied masks; masks and printed images are never predictor inputs.}
 		\label{fig:workflow}
 	\end{figure}

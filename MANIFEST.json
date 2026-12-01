@@ -2,13 +2,13 @@
   "schema": "results-inference-file-manifest-v2",
   "scope": "reproducibility",
   "repository": "https://github.com/Jahvva/via-print-failure-reproducibility",
-  "version": "1.0.0-rc2",
-  "tag": "v1.0.0-rc2",
+  "version": "1.1.0",
+  "tag": "v1.1.0",
   "scientific_baseline_tag": "v1.0.0-rc1",
   "scientific_baseline_commit": "1c4894f141e2dbecec673ff77c3e7df88cf79c47",
   "publicly_deposited": true,
   "public_status_scope": "The repository is public. The matching Git tag identifies availability of this exact version; this status is not a permission certificate.",
-  "release_status": "metadata_revision",
+  "release_status": "peer_baselines_and_pd_gnn_release",
   "rights_status": "Research use supported by official LithoBench supplement; upstream-derived data redistribution/relicensing scope remains unconfirmed.",
   "inventory_exclusions": [
     "MANIFEST.json (self-reference)",
@@ -32,18 +32,18 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 1748,
-      "sha256": "73223a82dea6e8fd80597a8e867e7941973538c7087a20a21c47e5ce6b6d05fd"
+      "bytes": 1674,
+      "sha256": "49e23da572d790ad07e68d5dabfd55c34397539a8fd538166316f1f807a5da63"
     },
     {
       "path": "DATA_CARD.md",
-      "bytes": 6781,
-      "sha256": "c103fda677c6c0ccc183434d1f9a5ca355eb94e1f45887194e964c6270609585"
+      "bytes": 3084,
+      "sha256": "a631406c3f27ffecc7ad1e5e449cad795f9dbc87e4681597fe2ad346126a9718"
     },
     {
       "path": "FIGURE_TABLE_MAP.md",
-      "bytes": 6214,
-      "sha256": "76b921b4b745923b440c77afd81e7035f2a4cd1dd3b763b4dc78a1996a4d2a9e"
+      "bytes": 6272,
+      "sha256": "726b5bf19d1d1d8bd468bb30700db8e2dcdbb7d62bd87a57e5bd7f61ed6a5f4b"
     },
     {
       "path": "LICENSE",
@@ -57,23 +57,38 @@
     },
     {
       "path": "MODEL_CARD.md",
-      "bytes": 5800,
-      "sha256": "6d296b6a3340188326cbc5d20523b0d9a29ad9dc5ddafeb7cbbc065b9f6896dd"
+      "bytes": 3970,
+      "sha256": "921eab0f84aade027098e97d1a3f1e8f1dccbcb38114a7250db1a5d9eed500da"
     },
     {
       "path": "README.md",
-      "bytes": 9824,
-      "sha256": "df52b0a91b4a4bd196916bf5ac3f17d6681874942d241ba8da409f39dedc6a27"
+      "bytes": 4933,
+      "sha256": "1a6a1878895853eccb19b12c5d34f295eb2319d467672d6ee4167c10e9f8dcf8"
     },
     {
       "path": "RELEASE_CHECKLIST.md",
-      "bytes": 3365,
-      "sha256": "c733b1f63e2c5fe94a8e6063c673be4d38260e2a65676c2a9d5ea01ae18a2980"
+      "bytes": 2998,
+      "sha256": "86f2673e311191fca925274f95274558a9c744d4db8b183931aae975f1c11c75"
     },
     {
       "path": "SANITIZATION.md",
       "bytes": 1043,
       "sha256": "e33f7c9a64ab342b91908e3f5124c07d21f920c45b71c7e3260feb17a6885295"
+    },
+    {
+      "path": "data/active_proj_12d_w0_graphs.npz",
+      "bytes": 252850,
+      "sha256": "6393a65c2618e7f5a2bd0ab117dcbbb9a3485e7dbcd7a1d6b83b4171217bcc46"
+    },
+    {
+      "path": "data/active_proj_4d_e1_graphs.npz",
+      "bytes": 140300,
+      "sha256": "ac57cb74c0e724c9a1f16a8079be1123d030254f20726358094798f080d1a02b"
+    },
+    {
+      "path": "data/auxiliary_graph_caches.json",
+      "bytes": 212,
+      "sha256": "b67d9c7de113395297320e2ea73ee9f0bf143e1fc5f1b252cf132a3449b80558"
     },
     {
       "path": "data/cohorts.json",
@@ -129,6 +144,96 @@
       "path": "data/manifest.json",
       "bytes": 2214,
       "sha256": "9ca279ef693673b288082691fbe119866b266a3a38415820cb3d0b603a0709e4"
+    },
+    {
+      "path": "data/predictions/ABL_12D_PROJ_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 128808,
+      "sha256": "a5e3678bef750773d4b2274277957e66160dafafbf59b0db95cf5d9afa0a652f"
+    },
+    {
+      "path": "data/predictions/ABL_12D_PROJ_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 51037,
+      "sha256": "9b3483880db2218f19b4f94f9316b87182501e23e4a61d91846c671316cead8e"
+    },
+    {
+      "path": "data/predictions/ABL_12D_PROJ_BEST_s20261003/calibration_predictions.json",
+      "bytes": 114803,
+      "sha256": "71d02fce3c0bc1597c7e9e9cdd55d5ab436cb67a329eb2976b623261bb26c20e"
+    },
+    {
+      "path": "data/predictions/ABL_12D_PROJ_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 128715,
+      "sha256": "b6bd496fb8b68ec990cedb904523e7761879de8d8dd5204e7cb456ed5f511663"
+    },
+    {
+      "path": "data/predictions/ABL_12D_PROJ_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 50950,
+      "sha256": "5d29b0ec347a3d2deb61e4dd35329db7055f81186811235ac5ba4286ed353d80"
+    },
+    {
+      "path": "data/predictions/ABL_12D_PROJ_BEST_s20261004/calibration_predictions.json",
+      "bytes": 114647,
+      "sha256": "68fe463fa60833a2af64be4ab5008ed10e5e06fe8c6275433f08524ed0759178"
+    },
+    {
+      "path": "data/predictions/ABL_12D_PROJ_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 128774,
+      "sha256": "73546f149fd3a6e2f13f0e394a0e0d431f201499ddb7a9518b8b13f5030d2ead"
+    },
+    {
+      "path": "data/predictions/ABL_12D_PROJ_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 50962,
+      "sha256": "d8c5b701aaf0228e70ca8840a0b6ab3d74de5b38e4b3abdba3846cb7491b0a07"
+    },
+    {
+      "path": "data/predictions/ABL_12D_PROJ_BEST_s20261005/calibration_predictions.json",
+      "bytes": 114679,
+      "sha256": "48e5468f7571d3bcfa472641aeaf84e407e1cc5621511702debc07e5e9dd1196"
+    },
+    {
+      "path": "data/predictions/ABL_G3_GLOBAL_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 128516,
+      "sha256": "51bdaf7093b203220bf3da5a81b80408371a0d45035a2e0a59824a053ee3c270"
+    },
+    {
+      "path": "data/predictions/ABL_G3_GLOBAL_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 50856,
+      "sha256": "53f3bb76cd668aa096799dea6a7bdfc51c8a035c9d5b99dc17a214da07a85e82"
+    },
+    {
+      "path": "data/predictions/ABL_G3_GLOBAL_BEST_s20261003/calibration_predictions.json",
+      "bytes": 114495,
+      "sha256": "9ec74822c49c6ef78ab91ac6064371fa94687f8b3a4608d2d8aecfe089933f05"
+    },
+    {
+      "path": "data/predictions/ABL_G3_GLOBAL_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 128490,
+      "sha256": "ba667c24c62ffb785ea79904beadea870192eea1af7fc073f332b743767b0913"
+    },
+    {
+      "path": "data/predictions/ABL_G3_GLOBAL_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 50851,
+      "sha256": "2ee9f96b4d9aab8f49faedb5a282892a73f1293bdc8be8272d5aa04c639e65dd"
+    },
+    {
+      "path": "data/predictions/ABL_G3_GLOBAL_BEST_s20261004/calibration_predictions.json",
+      "bytes": 114464,
+      "sha256": "de671c42a8ac6cd512336febd68532546f90ee0decda038896e5f2cca4b6fc32"
+    },
+    {
+      "path": "data/predictions/ABL_G3_GLOBAL_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 128460,
+      "sha256": "6a629220bd8172e42954a860d10e735ef7a70e51b6fe912557990dfe8d21b796"
+    },
+    {
+      "path": "data/predictions/ABL_G3_GLOBAL_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 50804,
+      "sha256": "2f1ca73e6379fcd9e7d3bb8f64af3bb37989bebc398b5037650763d56a380eb8"
+    },
+    {
+      "path": "data/predictions/ABL_G3_GLOBAL_BEST_s20261005/calibration_predictions.json",
+      "bytes": 114419,
+      "sha256": "3ccc6a43e2632a2defa4d709a1fc4b99b5d3a75af511a3aa8660ccd646564ab5"
     },
     {
       "path": "data/predictions/C1_COMPACT_s20261003/AES_spatial_review_predictions.json",
@@ -731,6 +836,96 @@
       "sha256": "f8af742a7d6ee9fbeb040216e5d76189eab6b111230cc4dc040c3a8bf83bc723"
     },
     {
+      "path": "data/predictions/GATV2_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 129296,
+      "sha256": "e76f49e96e2674c12041475867fd1d2c011bbc62f67ab105dd405633a3c9c642"
+    },
+    {
+      "path": "data/predictions/GATV2_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 51210,
+      "sha256": "58e8604f3c8fdc537d927e3274631c182b04d4fda8368f300f834ad806a938b3"
+    },
+    {
+      "path": "data/predictions/GATV2_BEST_s20261003/calibration_predictions.json",
+      "bytes": 115230,
+      "sha256": "7678b468cef92c8e960b45cc179341d4a164d29536f0517c5b2b93bda6290168"
+    },
+    {
+      "path": "data/predictions/GATV2_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 129000,
+      "sha256": "7ab12a83dba116e23c8a9142663a5e3b51cdc904f22160ad9a35c781e2d36571"
+    },
+    {
+      "path": "data/predictions/GATV2_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 51068,
+      "sha256": "2a5e897eeb4e1a8b4ed407855e2232237811c037a4aa60c7843d228a5b463f15"
+    },
+    {
+      "path": "data/predictions/GATV2_BEST_s20261004/calibration_predictions.json",
+      "bytes": 114929,
+      "sha256": "7383091f5514078e2d8233c041e66ab077cc88aae79cb87447b3cca9fcf3a684"
+    },
+    {
+      "path": "data/predictions/GATV2_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 129125,
+      "sha256": "fb0a8e69b394d09a254dece25ae0e1b91b16b68e0bcf781eb8833b0bf556d496"
+    },
+    {
+      "path": "data/predictions/GATV2_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 51177,
+      "sha256": "9db670b3cd4e57c1f843d2add215260beff3ff7137453dad4d316cd83ad0d0aa"
+    },
+    {
+      "path": "data/predictions/GATV2_BEST_s20261005/calibration_predictions.json",
+      "bytes": 115108,
+      "sha256": "d248d66994206d2fcb1d8bee8302755ee15319afe2530dd3e95afa49905ad04b"
+    },
+    {
+      "path": "data/predictions/GCN_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 129453,
+      "sha256": "f5ee610a79f361e5cbf9481038a6771fc2cfc52160da648e8c1634d9605032cc"
+    },
+    {
+      "path": "data/predictions/GCN_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 51233,
+      "sha256": "d58dc277927de1ca612fdfd9524b1f8c62ce0ec2ec0d5295309636d67d88749e"
+    },
+    {
+      "path": "data/predictions/GCN_BEST_s20261003/calibration_predictions.json",
+      "bytes": 115285,
+      "sha256": "22f5606da2f5607ed76bcc0ce38d34808eac3b96cbe8edfe2a6d5185dbeb90b4"
+    },
+    {
+      "path": "data/predictions/GCN_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 129045,
+      "sha256": "5ab2088cf98991199945c2ea62763b7a7f37dda841789458a6c261f5ceeb8e2d"
+    },
+    {
+      "path": "data/predictions/GCN_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 51098,
+      "sha256": "4b8ede58056ab01baa6061f192982012fbbe860d6e17d9373f0936ba15d93ec1"
+    },
+    {
+      "path": "data/predictions/GCN_BEST_s20261004/calibration_predictions.json",
+      "bytes": 114944,
+      "sha256": "05d3c933cfd2dc4a4ad797aeafd287ab16ff68db3fa0a90db200a57f52d152ca"
+    },
+    {
+      "path": "data/predictions/GCN_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 129219,
+      "sha256": "8c48e9341e3ac352369ad624d5f134f945ff174e96a3b8c49f6a5598d74af3ee"
+    },
+    {
+      "path": "data/predictions/GCN_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 51160,
+      "sha256": "3994e175c91219ccbd36047ed22e8360f2600aad84bff5da5ff18c7119ca6218"
+    },
+    {
+      "path": "data/predictions/GCN_BEST_s20261005/calibration_predictions.json",
+      "bytes": 115074,
+      "sha256": "8828f370b8b6dce0aba2d2ad291fb8ccecc650455cda1464396a050d4c932f16"
+    },
+    {
       "path": "data/predictions/GEOM_LARGE/AES_spatial_review_predictions.json",
       "bytes": 69357,
       "sha256": "2a408b5caa8be125681df7a11b1d2bbf7929303b83e15295059f5c3acb61813e"
@@ -829,6 +1024,411 @@
       "path": "data/predictions/LARGE_s20261005/summary.json",
       "bytes": 4360,
       "sha256": "38ed56c3d1a2f91f6e13d00bdb28f0639f1c22153a89f3c410f6b143167620b4"
+    },
+    {
+      "path": "data/predictions/LAYOUT_CNN_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 129660,
+      "sha256": "cacabe65af54dd924a0eaa6d7c4ecc00f4230ca2497de1a491fdbab5ba1f1077"
+    },
+    {
+      "path": "data/predictions/LAYOUT_CNN_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 51323,
+      "sha256": "64799052a697f7c790abc7cab82e5b5b791688b9fddbbdb5f294f6a40d6ab69f"
+    },
+    {
+      "path": "data/predictions/LAYOUT_CNN_BEST_s20261003/calibration_predictions.json",
+      "bytes": 115563,
+      "sha256": "a34ea7222db85f03de4aff0286a68d0896e17e8f8417d42c64419e6c2b201d50"
+    },
+    {
+      "path": "data/predictions/LAYOUT_CNN_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 129466,
+      "sha256": "213e48ce9bffe550ff0fff0660ab582634ebf0d33eb4e6dc33737599fe240f7b"
+    },
+    {
+      "path": "data/predictions/LAYOUT_CNN_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 51296,
+      "sha256": "357a5b11650c29f6344101055f2b65f29ed39b07f03842be81e069e452cdfdaf"
+    },
+    {
+      "path": "data/predictions/LAYOUT_CNN_BEST_s20261004/calibration_predictions.json",
+      "bytes": 115351,
+      "sha256": "6736843c00a589d5dd4ebe3308dec6bee14aeb801d554d6469496ed79070e40b"
+    },
+    {
+      "path": "data/predictions/LAYOUT_CNN_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 129276,
+      "sha256": "08b6e4f5409111d2740493ba184e777db1b1e2956b2738aac7a8b18b541ef47e"
+    },
+    {
+      "path": "data/predictions/LAYOUT_CNN_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 51258,
+      "sha256": "0744cafba12c2e0d59ebd48c9e1f1d853db2df98ed94bf4d3d25bd67b8cbc9cd"
+    },
+    {
+      "path": "data/predictions/LAYOUT_CNN_BEST_s20261005/calibration_predictions.json",
+      "bytes": 115190,
+      "sha256": "814a76a52f42da96dc57c3cb8396d18bead784844e2efff27c759680e1cd6fed"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 282765,
+      "sha256": "c325d4238e1d0d9776c88c052433fc7722a66c1f619c50419c6da12321f24682"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 114384,
+      "sha256": "36175b7217acc88594115eb61fbc67ca8941f133ddaf643d2f80f380529af993"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_BEST_s20261003/calibration_predictions.json",
+      "bytes": 252086,
+      "sha256": "64ed850838e1a7c53c29502d9d91f5ec90d2f7376c63b52eded187acce7dd83c"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 282813,
+      "sha256": "825aa513121a7503c584d81878c4aeac43a4a7ffda049fe1332c91d9c453f606"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 114477,
+      "sha256": "f75a6252b9400b47a59a1bc2119711725f9e804d33c328568f821ce05411edbe"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_BEST_s20261004/calibration_predictions.json",
+      "bytes": 252080,
+      "sha256": "8f24198998e50baf14c0a45012557e4b00f356a3db3e29af80c57a0afc65ca39"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 282910,
+      "sha256": "a5ec9c3cd3a415e31cadaa84827b020548452249dc794832cbfbbf86b05fbbfd"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 114518,
+      "sha256": "383884290ac1d5d63c1f986c556c96048cfdb33b14a2916efbf04210a51b7d27"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_BEST_s20261005/calibration_predictions.json",
+      "bytes": 252078,
+      "sha256": "72cb0ad2e91172fc3e08ee225aa7f838edb732a9a679317d2a34991f5cc567b9"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_S600_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 282840,
+      "sha256": "738c52d97dad64a2f0ca19c3e0b0198d7dda4b0f9fea2975d9cb039052d7cbcf"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_S600_s20261003/GCD_development_review_predictions.json",
+      "bytes": 114588,
+      "sha256": "a04f9d4e7bc89244fc5b03111d34d2196aab4f0025131501e41c6cce04731052"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_S600_s20261003/calibration_predictions.json",
+      "bytes": 252309,
+      "sha256": "236c6b3fd97869275fd83e08ad146730c9a9fc61c491d25a0aae46cab3314118"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_S600_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 283096,
+      "sha256": "80e673a3ee06a436d6b6a5b8ebbe54382b515c7afc133ddaeb12118ec2b9e58e"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_S600_s20261004/GCD_development_review_predictions.json",
+      "bytes": 114638,
+      "sha256": "10cf5c45324c0f0e4b26b652c28a58a1a9f9697989552f45cec843e2f39220e3"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_S600_s20261004/calibration_predictions.json",
+      "bytes": 252471,
+      "sha256": "f6d1a2e325b67e3579c4876b2b98dfda9aac8a140daba3d806348b1f84405507"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_S600_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 283018,
+      "sha256": "f39b4acda0dbda2fe1e909ef129da1cb0887bd1e09858cf19fb01d139c60b059"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_S600_s20261005/GCD_development_review_predictions.json",
+      "bytes": 114645,
+      "sha256": "4df07bfdadc4dcedc708c66f6b35a7064901ff415dde2d0617ef58218dd49849"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_LARGE_S600_s20261005/calibration_predictions.json",
+      "bytes": 252210,
+      "sha256": "da2661c1e67d78634aee5ee7880861be09251f15e48c91f0709c8735c12a39c4"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_SMALL_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 283831,
+      "sha256": "9712efc94950086a41d564c0ea0b7ca79ba4faa31f2e8d2e216283b58d1d9d5c"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_SMALL_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 114694,
+      "sha256": "275473e1a554c265f4a83730523ed37999e12a512f6d7d905aef48055bdd896b"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_SMALL_BEST_s20261003/calibration_predictions.json",
+      "bytes": 252981,
+      "sha256": "f6a0a54ea5534c11c02afeadef4ad763d6c6682328719df66290c64115015934"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_SMALL_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 282807,
+      "sha256": "f638bc4d68c943435c34eaaa6df56fca3a98c84125b1d0118ab474b4c1bcea0a"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_SMALL_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 114424,
+      "sha256": "39224ec6f9c0b6dc6e735d2326f498dc60ddbc572393bbd10cd0746e962f8846"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_SMALL_BEST_s20261004/calibration_predictions.json",
+      "bytes": 252125,
+      "sha256": "2abdbf0319ee2fc078ee132aaa672c84f8ce8efd20f27d7aa6a1fbb103afcfb2"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_SMALL_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 283327,
+      "sha256": "1a94be67ca66515e5a6771d7d6d697f541a73fac981341fe60a1e721a8272d6c"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_SMALL_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 114684,
+      "sha256": "9c7d6859bb0146b54e759d939892803da38b5dca77fc18211dbbc3062200b0ba"
+    },
+    {
+      "path": "data/predictions/PD_GNN_2REL_SMALL_BEST_s20261005/calibration_predictions.json",
+      "bytes": 252600,
+      "sha256": "a5c425bd709f3df3225968ea233b70dc2897c85d6f24ccf2081a4d4dee3e5084"
+    },
+    {
+      "path": "data/predictions/PD_GNN_LARGE_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 282735,
+      "sha256": "6027597945f32c3b319a75d59974240af5ed42365eb2315b313900b1aed03317"
+    },
+    {
+      "path": "data/predictions/PD_GNN_LARGE_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 114534,
+      "sha256": "f925c8cda679ac72f8822066e3cbac56ec9cee6060dce355fec09812abf960e1"
+    },
+    {
+      "path": "data/predictions/PD_GNN_LARGE_BEST_s20261003/calibration_predictions.json",
+      "bytes": 252119,
+      "sha256": "b64f149ea992c727dc175e89a1c5f66344cd6fad4c0120a028a639b0c9b459f3"
+    },
+    {
+      "path": "data/predictions/PD_GNN_LARGE_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 282947,
+      "sha256": "ef543e1f1338c40510f84744639c253e887c489fc4aa2dbdaa0cb342780f6b9f"
+    },
+    {
+      "path": "data/predictions/PD_GNN_LARGE_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 114529,
+      "sha256": "cf48e15baa2736f700832f8eb3815ac2a39142f3906123b83f7ae7d2c844563e"
+    },
+    {
+      "path": "data/predictions/PD_GNN_LARGE_BEST_s20261004/calibration_predictions.json",
+      "bytes": 252240,
+      "sha256": "ad31a6079d30295780e1f7e3f15777af523b8bf6076ed641aafd7b2c0d5761ef"
+    },
+    {
+      "path": "data/predictions/PD_GNN_LARGE_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 282953,
+      "sha256": "1b92369885b33d44beaa954e0c808fb0ad40db299e62756e94988842a7f4e0d4"
+    },
+    {
+      "path": "data/predictions/PD_GNN_LARGE_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 114460,
+      "sha256": "60e2644a904c9c4474db4d095d1281aba32162640da509a1c7105490876f234a"
+    },
+    {
+      "path": "data/predictions/PD_GNN_LARGE_BEST_s20261005/calibration_predictions.json",
+      "bytes": 252176,
+      "sha256": "4e90026bb1c0b4af910e097446250af098b07edd010e543b97def664b003f4e5"
+    },
+    {
+      "path": "data/predictions/PD_GNN_TAIL_LARGE_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 282767,
+      "sha256": "b35de542b1548699bca63935767fca5f011973e92aeef03ef8b40cded089646e"
+    },
+    {
+      "path": "data/predictions/PD_GNN_TAIL_LARGE_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 114396,
+      "sha256": "8083b1d6e29946b074801a560d48363212f44dc32c55af56b28e86d6e9d4c47c"
+    },
+    {
+      "path": "data/predictions/PD_GNN_TAIL_LARGE_BEST_s20261003/calibration_predictions.json",
+      "bytes": 251939,
+      "sha256": "d37d929c0d7afa79b386d2b464562e83f05568f122cd4760ad21ae1b4bc12a25"
+    },
+    {
+      "path": "data/predictions/PD_GNN_TAIL_LARGE_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 282797,
+      "sha256": "5cb660c4677cbe686bc014e665cd573057d9e2ea8eccc588550b6d001650d0d3"
+    },
+    {
+      "path": "data/predictions/PD_GNN_TAIL_LARGE_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 114479,
+      "sha256": "52c6cad511ffaeae45c4950088899eb75ce41d8a38ddc5832dba9e2725c6edc1"
+    },
+    {
+      "path": "data/predictions/PD_GNN_TAIL_LARGE_BEST_s20261004/calibration_predictions.json",
+      "bytes": 252084,
+      "sha256": "96a99f0d8776a73c2955e9cb27f2e77fc26622204e95722999cd6de6e61accec"
+    },
+    {
+      "path": "data/predictions/PD_GNN_TAIL_LARGE_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 282719,
+      "sha256": "5e92ec5482e89270b685390d9eb83c488fac8ae7b3a2a1bca04c797e70026dde"
+    },
+    {
+      "path": "data/predictions/PD_GNN_TAIL_LARGE_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 114484,
+      "sha256": "9ca5ace88db3f41ca035cb2593bb54f48094bec97abc3945cda31b55bfac19e9"
+    },
+    {
+      "path": "data/predictions/PD_GNN_TAIL_LARGE_BEST_s20261005/calibration_predictions.json",
+      "bytes": 252132,
+      "sha256": "5c59e2fd010f41142945a03761d97f8d05680f02f664d37aaf4ab8ca398765d3"
+    },
+    {
+      "path": "data/predictions/POLYHSD_BS_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 129299,
+      "sha256": "22f646cd8f07b6c8b6cda4b81d1701ecf5585944238687f6f00dd7f16f5d37ff"
+    },
+    {
+      "path": "data/predictions/POLYHSD_BS_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 51215,
+      "sha256": "5945dd8fb7f3d00bb7aa9e69523dd775d8974bf8b4d801f68871a32a02ca030a"
+    },
+    {
+      "path": "data/predictions/POLYHSD_BS_BEST_s20261003/calibration_predictions.json",
+      "bytes": 115248,
+      "sha256": "722aa0582668c0698ea9cac86ef7372012195dd23c1692fce1d9749a45ee2213"
+    },
+    {
+      "path": "data/predictions/POLYHSD_BS_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 129246,
+      "sha256": "65993c7e5515d94a0909494a4df01d22462fb502d586114c7b4e8578782cae25"
+    },
+    {
+      "path": "data/predictions/POLYHSD_BS_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 51143,
+      "sha256": "62e737d79b3a33a53ede17dbe80ce90dbc41b273d11850ad803cdf22203d39dc"
+    },
+    {
+      "path": "data/predictions/POLYHSD_BS_BEST_s20261004/calibration_predictions.json",
+      "bytes": 115157,
+      "sha256": "1f7368cbb0c4baf433237778f4d83ee89cb1d5d8ed065dd811893f475bc502dc"
+    },
+    {
+      "path": "data/predictions/POLYHSD_BS_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 129116,
+      "sha256": "bd8d89ab310487aa3786ccabed8050c6e9cd88533dc0863cc5ccc82d08b936af"
+    },
+    {
+      "path": "data/predictions/POLYHSD_BS_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 51152,
+      "sha256": "7861b818d39e8aac20d5229a19bdaebfbd8fc177e4c09a076492b810869fe6e8"
+    },
+    {
+      "path": "data/predictions/POLYHSD_BS_BEST_s20261005/calibration_predictions.json",
+      "bytes": 115047,
+      "sha256": "a59cc3ce5f0f3962138de3ef62c0ff540882a5abec31fb4764ed2abcc8d782b8"
+    },
+    {
+      "path": "data/predictions/POLYHSD_CE_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 129724,
+      "sha256": "8cbdf3c22745bc316022cfd093361af9d33fd1ee20fca22309b078ffeb634c51"
+    },
+    {
+      "path": "data/predictions/POLYHSD_CE_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 51340,
+      "sha256": "126f8f40c641041ef48b4b31078c65a839a62c2eafcdebf60cd012c79addc1bc"
+    },
+    {
+      "path": "data/predictions/POLYHSD_CE_BEST_s20261003/calibration_predictions.json",
+      "bytes": 115611,
+      "sha256": "882d47d1d5849a30cbe82d31a56928ae2a46e94f5a46c1a50d4f99cfe717058a"
+    },
+    {
+      "path": "data/predictions/POLYHSD_CE_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 129500,
+      "sha256": "ec92fa96277b7f60c3f5c0f5f36ff252e92c267e3b3ea3578c8a42248234b56f"
+    },
+    {
+      "path": "data/predictions/POLYHSD_CE_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 51156,
+      "sha256": "e9135b93efd43408de2a8b9d3f9b6c933c0c36d526b02ce2f8badc5207b302d6"
+    },
+    {
+      "path": "data/predictions/POLYHSD_CE_BEST_s20261004/calibration_predictions.json",
+      "bytes": 115310,
+      "sha256": "2d883dfeea1685f0a725ea466dd8519bf92ea92d3ff6d3e21ef383b86a3530af"
+    },
+    {
+      "path": "data/predictions/POLYHSD_CE_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 129500,
+      "sha256": "140b1c8fd2c0fa60bd53dface756a7a26e8abf6f8eb1fadef0291b28a9ce5f30"
+    },
+    {
+      "path": "data/predictions/POLYHSD_CE_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 51185,
+      "sha256": "2ffd9a8d1192c050388dec0115372c0458a4081be8d50d337b2e9ffbed4ccdcf"
+    },
+    {
+      "path": "data/predictions/POLYHSD_CE_BEST_s20261005/calibration_predictions.json",
+      "bytes": 115259,
+      "sha256": "e4a87f4fbb8001a153b6856752408374e56c5a4f8794722120d4702ad86d16aa"
+    },
+    {
+      "path": "data/predictions/RGCN_BEST_s20261003/AES_spatial_review_predictions.json",
+      "bytes": 129370,
+      "sha256": "9f1c986d99f68a707ab6b57b7a0c3cac46f23b389163d1c210d32874becf7a1e"
+    },
+    {
+      "path": "data/predictions/RGCN_BEST_s20261003/GCD_development_review_predictions.json",
+      "bytes": 51224,
+      "sha256": "7ba19fbeb62dbb49d2c730cea81f3f9fe81bf93316c5c68a7f65587b206a3a42"
+    },
+    {
+      "path": "data/predictions/RGCN_BEST_s20261003/calibration_predictions.json",
+      "bytes": 115295,
+      "sha256": "144f37080fa0d00a7a0e04213af16db3031e6e59618fc0a518e553a0883a007b"
+    },
+    {
+      "path": "data/predictions/RGCN_BEST_s20261004/AES_spatial_review_predictions.json",
+      "bytes": 128859,
+      "sha256": "c95f4d9d0b0bb9b3ae2b052834a59c9ae22f9fc4eecf8553195452bf9a97c868"
+    },
+    {
+      "path": "data/predictions/RGCN_BEST_s20261004/GCD_development_review_predictions.json",
+      "bytes": 51029,
+      "sha256": "6f24372d6e47ac0fb74882ea3e470e815c5ba72bf00beff0386222ada476d524"
+    },
+    {
+      "path": "data/predictions/RGCN_BEST_s20261004/calibration_predictions.json",
+      "bytes": 114786,
+      "sha256": "ba6a7c9cdf9b767843441ecd7681321dfbcd65c63d1ed2823a72ab11dd126cb5"
+    },
+    {
+      "path": "data/predictions/RGCN_BEST_s20261005/AES_spatial_review_predictions.json",
+      "bytes": 129261,
+      "sha256": "746fe35ccadb37ed2b0fcf96e262906779cc506ba93c92518708a21eeb737dd8"
+    },
+    {
+      "path": "data/predictions/RGCN_BEST_s20261005/GCD_development_review_predictions.json",
+      "bytes": 51189,
+      "sha256": "e5078b2ce9b904ae0015ff6c3892899faf4a038ba30b79c3da7d011440c6a04e"
+    },
+    {
+      "path": "data/predictions/RGCN_BEST_s20261005/calibration_predictions.json",
+      "bytes": 115117,
+      "sha256": "d42a3dab8f021efa38039cca1f2d98ad15bce5f081d7cfd26e21293e97fbd587"
     },
     {
       "path": "data/predictions/SMALL_s20261003/AES_spatial_review_predictions.json",
@@ -1112,8 +1712,8 @@
     },
     {
       "path": "figures/plot_figures.py",
-      "bytes": 25376,
-      "sha256": "b1f2619da676b7abb454c47cde8e62149813ee61e3815bb81d8f5e5b141b78ae"
+      "bytes": 35389,
+      "sha256": "05b74a6e971c33c72f2ca483cafa38734d0db3716488cb3b7274afd5dfef991b"
     },
     {
       "path": "figures/published/coverage_exposure_controls.pdf",
@@ -1156,6 +1756,16 @@
       "sha256": "c711c597987e58e2c7b2c2b45ac411388080d197d49f54a633d899e0cd0ebc5f"
     },
     {
+      "path": "figures/published/peer_baselines_ablation.pdf",
+      "bytes": 67192,
+      "sha256": "d11b67bc5ee16ac142168b996dec82bf0f859a8aacd1d7fc95d6737ae74ea74b"
+    },
+    {
+      "path": "figures/published/peer_baselines_ablation.svg",
+      "bytes": 73543,
+      "sha256": "409f67c9d6dc4f115502a0e5067e0158627ca567c470fb3f1094836d9618f572"
+    },
+    {
       "path": "figures/published/performance_seed_summary.pdf",
       "bytes": 56412,
       "sha256": "f8ba03dfe08f549428a9ebe90f5141fbce757825b0a901d47961ce4d06e8c992"
@@ -1164,6 +1774,16 @@
       "path": "figures/published/performance_seed_summary.svg",
       "bytes": 58304,
       "sha256": "01905da8d102144ade8378a482efa5a96a5f17a9555edb38219fc7a86934add1"
+    },
+    {
+      "path": "figures/published/physics_decomposed_results.pdf",
+      "bytes": 62968,
+      "sha256": "4f7c14cc9d8dd3f02ac3f1b595750577eddb27965383051582bd125c3d8d3679"
+    },
+    {
+      "path": "figures/published/physics_decomposed_results.svg",
+      "bytes": 45310,
+      "sha256": "22e4e91be0f692cdb2456b62478a0f3b1dfd290e864c5eec875d4a6a25bbc517"
     },
     {
       "path": "figures/published/selection_repeat_performance.pdf",
@@ -1187,8 +1807,8 @@
     },
     {
       "path": "figures/workflow_source.tex",
-      "bytes": 1824,
-      "sha256": "09447e687675669fb6f4631334b1ecf6a00d8878769d051a9b2a7d30cb884518"
+      "bytes": 1914,
+      "sha256": "55304a289fd1598585b6439d5f36f3101b7be054dc8829a891a684545cdfe608"
     },
     {
       "path": "licenses/GNN_HSD-MIT.txt",
@@ -1217,8 +1837,38 @@
     },
     {
       "path": "model_manifest.csv",
-      "bytes": 20338,
-      "sha256": "fd2c5bb1cb41c727a911d2f63627ba01e07791c65be28ec876440615020cafe0"
+      "bytes": 38047,
+      "sha256": "96b8ce98bb68900787c9c4a9ca365b32ef40550576de5c50777040a6504a4b9b"
+    },
+    {
+      "path": "models/ABL_12D_PROJ_BEST_s20261003.pt",
+      "bytes": 949407,
+      "sha256": "fc865da23a4084aa656a4ef3eadfadc3ca2d0993dea7290dce916c119a11a308"
+    },
+    {
+      "path": "models/ABL_12D_PROJ_BEST_s20261004.pt",
+      "bytes": 949407,
+      "sha256": "70967e4bf005b84b6806041bf39868d16c71ee23956da9afca5b9f2b848f1591"
+    },
+    {
+      "path": "models/ABL_12D_PROJ_BEST_s20261005.pt",
+      "bytes": 949407,
+      "sha256": "db8c76b23ee010da9c491edaa7dc6da5f55acee8e1b799b2b6012b6e526b17a6"
+    },
+    {
+      "path": "models/ABL_G3_GLOBAL_BEST_s20261003.pt",
+      "bytes": 949407,
+      "sha256": "a87ce4d8afbc7b4a3b596cbaa51a3da4b7154a0397d2aef9afcaeb50a77ea729"
+    },
+    {
+      "path": "models/ABL_G3_GLOBAL_BEST_s20261004.pt",
+      "bytes": 949407,
+      "sha256": "c24dce5dbddf86510e32d98db1fbbef7441ad98e9c26454f4e850b60230fd044"
+    },
+    {
+      "path": "models/ABL_G3_GLOBAL_BEST_s20261005.pt",
+      "bytes": 949407,
+      "sha256": "74af0ae4497913bd19774a9d9b9561075b80e99f32cc8460aeee2469abae583b"
     },
     {
       "path": "models/C1_COMPACT_s20261003.pt",
@@ -1371,6 +2021,36 @@
       "sha256": "d88b960cf4a226db27dfd8de69e3ce3f45b8c263d2a33e4f36823bbdb64ce426"
     },
     {
+      "path": "models/GATV2_BEST_s20261003.pt",
+      "bytes": 181976,
+      "sha256": "eec8fa76d72a7aac25256ca6d2376d8ede98b66244e8c2670b3fa0b6bc01ba81"
+    },
+    {
+      "path": "models/GATV2_BEST_s20261004.pt",
+      "bytes": 181976,
+      "sha256": "fa57af3ff8a94dc601cb839274080af7e3675f7d100b7f3bc6dabce9acfd832e"
+    },
+    {
+      "path": "models/GATV2_BEST_s20261005.pt",
+      "bytes": 181976,
+      "sha256": "b753bf8558981262c64db0b4d18648b7fd4c7a75dcc9c827e83e3978ae1e0f65"
+    },
+    {
+      "path": "models/GCN_BEST_s20261003.pt",
+      "bytes": 123824,
+      "sha256": "84ccc4b59ac9ad7d454cd86832044e5c3d6de9e6fd6942b8c3aa1f1cc37d2ed3"
+    },
+    {
+      "path": "models/GCN_BEST_s20261004.pt",
+      "bytes": 123824,
+      "sha256": "249c6f543a1caa7872bcff12baa9b6dc6fbe306ea7e250cb301bfcfc7bd89b4c"
+    },
+    {
+      "path": "models/GCN_BEST_s20261005.pt",
+      "bytes": 123824,
+      "sha256": "a5f1c00fe5311923d02db17e2eca975b4544c9f336dc22f8dbb2892a088d7065"
+    },
+    {
       "path": "models/GEOM_LARGE.npz",
       "bytes": 3178,
       "sha256": "c78c21b7d64dfc969c1f790eeb548136551f70fba3ff21e425b418cb8cb5594d"
@@ -1394,6 +2074,141 @@
       "path": "models/LARGE_s20261005.pt",
       "bytes": 954425,
       "sha256": "795f046c9d0ea22707686a30e6226450684d1305dbd5f632813ce79a99e368b8"
+    },
+    {
+      "path": "models/LAYOUT_CNN_BEST_s20261003.pt",
+      "bytes": 518133,
+      "sha256": "1ca8662ecde301af2ca11c7c65aec4d237d9200b756ed2208a1f67b1977f500c"
+    },
+    {
+      "path": "models/LAYOUT_CNN_BEST_s20261004.pt",
+      "bytes": 518133,
+      "sha256": "e87fe7e7d8c88a3e6ab0bb89c7e0c48ee662bfc39ade43efd7518d582e8badd0"
+    },
+    {
+      "path": "models/LAYOUT_CNN_BEST_s20261005.pt",
+      "bytes": 518133,
+      "sha256": "a190f1d0a05d61023607525379464a15ef6995411c17396497eab846ec3b3b8e"
+    },
+    {
+      "path": "models/PD_GNN_2REL_LARGE_BEST_s20261003.pt",
+      "bytes": 954065,
+      "sha256": "934a71d8142cb02f96497839c7afc0cd4d197a09f48b50184c80df8f409f2cc3"
+    },
+    {
+      "path": "models/PD_GNN_2REL_LARGE_BEST_s20261004.pt",
+      "bytes": 954065,
+      "sha256": "99e75d4778d848f33dd883ba299722207331adcd9fb2c84596ba29c63b4d3241"
+    },
+    {
+      "path": "models/PD_GNN_2REL_LARGE_BEST_s20261005.pt",
+      "bytes": 954065,
+      "sha256": "14665290590791fd4d89abd8cccdb16f2c60fc14a400827b6e68800e7da4cb0f"
+    },
+    {
+      "path": "models/PD_GNN_2REL_LARGE_S600_s20261003.pt",
+      "bytes": 954065,
+      "sha256": "2071c4b63f0abd2d898d36cefe08a1a32e9549c2ea13894e1f93c83707ff7f28"
+    },
+    {
+      "path": "models/PD_GNN_2REL_LARGE_S600_s20261004.pt",
+      "bytes": 954065,
+      "sha256": "34399f6fc5c9f0ec5d12563d91f8d44c11168f1f505fcb5943f7f2653c091199"
+    },
+    {
+      "path": "models/PD_GNN_2REL_LARGE_S600_s20261005.pt",
+      "bytes": 954065,
+      "sha256": "b4bb810be2b93db55c7c09de888fb50a8cf1b52362e92338c72dcb948d8e058f"
+    },
+    {
+      "path": "models/PD_GNN_2REL_SMALL_BEST_s20261003.pt",
+      "bytes": 954065,
+      "sha256": "04b199f3956bbe9a4bc89f90014e317978ed6e229a6ba1885461a8310fdd1c9b"
+    },
+    {
+      "path": "models/PD_GNN_2REL_SMALL_BEST_s20261004.pt",
+      "bytes": 954065,
+      "sha256": "f263535b039e9bd4d472edc6917a261956d3aaf6d12d177a57c5d37c2919b803"
+    },
+    {
+      "path": "models/PD_GNN_2REL_SMALL_BEST_s20261005.pt",
+      "bytes": 954065,
+      "sha256": "8e3955b84c8489533557f87970f96b9d51b4e1bf45cd664eebad7d91b3a582d2"
+    },
+    {
+      "path": "models/PD_GNN_LARGE_BEST_s20261003.pt",
+      "bytes": 1375593,
+      "sha256": "46ce9e782ac7d53fa5fd362072998d8ce46d3c894c4ed03c1a24efd2acb545ce"
+    },
+    {
+      "path": "models/PD_GNN_LARGE_BEST_s20261004.pt",
+      "bytes": 1375593,
+      "sha256": "95e49da4b4b077c61d55eb9502b463120a798c735e287962919f4f38001b7c4f"
+    },
+    {
+      "path": "models/PD_GNN_LARGE_BEST_s20261005.pt",
+      "bytes": 1375593,
+      "sha256": "33c1738a74308a299223872962ce66a28fd3aab2e8feedb1a6cdd7e208dd2a12"
+    },
+    {
+      "path": "models/PD_GNN_TAIL_LARGE_BEST_s20261003.pt",
+      "bytes": 1375657,
+      "sha256": "3168c89200a42ae0d4b7a5cb52230ed28c44f5746e059ada41afcaf718f30156"
+    },
+    {
+      "path": "models/PD_GNN_TAIL_LARGE_BEST_s20261004.pt",
+      "bytes": 1375657,
+      "sha256": "6f3cead80156c53c169f33395d815b771ec2c98ae14b14fe202a18b2e936156c"
+    },
+    {
+      "path": "models/PD_GNN_TAIL_LARGE_BEST_s20261005.pt",
+      "bytes": 1375657,
+      "sha256": "eb2f05bb495be035870147a408735e96c7ee006c477d72d7e2021a9176277e15"
+    },
+    {
+      "path": "models/POLYHSD_BS_BEST_s20261003.pt",
+      "bytes": 946335,
+      "sha256": "bd3ae30f8085824bc26f3384adf6df606c991e226068e66c8fa9f08e58b48851"
+    },
+    {
+      "path": "models/POLYHSD_BS_BEST_s20261004.pt",
+      "bytes": 946335,
+      "sha256": "3926934cd1ef91bd901f4c05612618170310f2b10023fc8210df4780ecfa6ffa"
+    },
+    {
+      "path": "models/POLYHSD_BS_BEST_s20261005.pt",
+      "bytes": 946335,
+      "sha256": "31b776a9db584f1324ebf28929531a9e7f3deb1b156f8a660416c7d31e4d5b7f"
+    },
+    {
+      "path": "models/POLYHSD_CE_BEST_s20261003.pt",
+      "bytes": 946335,
+      "sha256": "1c7655247e6f30f3f38520b3edca25138ebdc5de9f246f7859c58cf2c6c37920"
+    },
+    {
+      "path": "models/POLYHSD_CE_BEST_s20261004.pt",
+      "bytes": 946335,
+      "sha256": "9e1b16f4f26dbf6b520ee3d0cda82e824bbf7f9ca2902df7ab4d4d9a958c4f30"
+    },
+    {
+      "path": "models/POLYHSD_CE_BEST_s20261005.pt",
+      "bytes": 946335,
+      "sha256": "a1f4c08116b28aea0d9de782e8147a51367e70b348cbcccfcf90d3a8bc87c5fe"
+    },
+    {
+      "path": "models/RGCN_BEST_s20261003.pt",
+      "bytes": 231320,
+      "sha256": "10481aaaea5fda3a52fe3ef895d17ab5e5d24e13af3f68dce64fdafc341415f2"
+    },
+    {
+      "path": "models/RGCN_BEST_s20261004.pt",
+      "bytes": 231320,
+      "sha256": "e743fe559046180cf07ce520157e417761223283f61352d46100442eae5d2f8a"
+    },
+    {
+      "path": "models/RGCN_BEST_s20261005.pt",
+      "bytes": 231320,
+      "sha256": "ff3cb0d7097e950d14f946312622621ed74f6d11daba22ce6ddaa19771f39ca4"
     },
     {
       "path": "models/SMALL_s20261003.pt",
@@ -1472,13 +2287,13 @@
     },
     {
       "path": "predict.py",
-      "bytes": 7088,
-      "sha256": "a7e7f8cd7b404f1bb3f7e174962f5dd7fa00a642218618e9e63ec3c8aee99723"
+      "bytes": 10875,
+      "sha256": "0826a62c678e0afeb97f86300c89cdd5ebe6408003ba46721814e38371a70ab0"
     },
     {
       "path": "reproduce_figures.py",
-      "bytes": 1698,
-      "sha256": "78657abe746be9ba82e04afdca6f38a2737454b6f39c47188e36be152b0788f5"
+      "bytes": 1772,
+      "sha256": "46628b121e42fc7206a4b80d6bad51243a47cad6bece2a98f53c55ff9a5abc7f"
     },
     {
       "path": "requirements-figures.txt",
@@ -1664,6 +2479,41 @@
       "path": "results/source_data/exposure_lr/scheduler_replay.csv",
       "bytes": 84604,
       "sha256": "cf24f8a59d8dec48774e0e150b7b841a226242afd8312d8a206fae1167562d60"
+    },
+    {
+      "path": "results/source_data/external_baselines/efficiency_complete.csv",
+      "bytes": 543,
+      "sha256": "4a122cb3daba11988733a15185b6b7b85dd00951dfb2e17c19bfef4b59891e97"
+    },
+    {
+      "path": "results/source_data/external_baselines/efficiency_summary.csv",
+      "bytes": 444,
+      "sha256": "405affe3bec5f97f57e6e3fe72e76e94c06d797876e53adb619a28d956c9035e"
+    },
+    {
+      "path": "results/source_data/external_baselines/inner_selection.json",
+      "bytes": 14202,
+      "sha256": "0c2e0a080c9d879d4205b8ee4647f5bbb8e8a5c5fa310b3378194e2040ffb345"
+    },
+    {
+      "path": "results/source_data/external_baselines/method_summary.csv",
+      "bytes": 8973,
+      "sha256": "5cd09095965dbad06142fb59f75afa921f8a3311dadcb565b49bba6c3a92f788"
+    },
+    {
+      "path": "results/source_data/external_baselines/paired_contrasts_vs_g3_large.csv",
+      "bytes": 26682,
+      "sha256": "e4cc02f0295a37a3800dec97a2ce6ca038169408c530ebf1fda49ad4a2027d97"
+    },
+    {
+      "path": "results/source_data/external_baselines/screening_workload_all_methods.csv",
+      "bytes": 5121,
+      "sha256": "bc728e58036489078c74c1c125c3194fdae3792498fc5f85bfa5f0787519a05c"
+    },
+    {
+      "path": "results/source_data/external_baselines/seed_metrics.csv",
+      "bytes": 10510,
+      "sha256": "ab1af13c2750c87fdeacdf654f7b06df2ad1dfa48c98e255ab248bf6f80d87b8"
     },
     {
       "path": "results/source_data/label_validity/ab_counts.csv",
@@ -1881,6 +2731,51 @@
       "sha256": "bcc33fc2ac87cad487c9bbb8e5eecd14c02e15f74c6667d86d454b90907bb022"
     },
     {
+      "path": "results/source_data/physics_decomposed/boundary_distance_bins.csv",
+      "bytes": 882,
+      "sha256": "50757ebbe430c7d6a618d3df16ab1dc2364be28255565821e145005bfdbf46db"
+    },
+    {
+      "path": "results/source_data/physics_decomposed/inner_selection.json",
+      "bytes": 7655,
+      "sha256": "d761f2032ac2ebe95273645574cedf97eb1c949413a91c244524af0b33e2a4e5"
+    },
+    {
+      "path": "results/source_data/physics_decomposed/main_15nm_summary.csv",
+      "bytes": 3905,
+      "sha256": "d6274ad074e179135cd187bf601e81ab1a057eaf474608b43d6a8e4e7f31bf46"
+    },
+    {
+      "path": "results/source_data/physics_decomposed/monotonicity_audit.csv",
+      "bytes": 815,
+      "sha256": "02c04b51aef1b4f7dadd52892f14bf59969c7738f0026cf3a1e23ad7c020d1be"
+    },
+    {
+      "path": "results/source_data/physics_decomposed/multitolerance_paired_contrasts.csv",
+      "bytes": 5985,
+      "sha256": "4643d6a1be974a6e29eeb6b1e0c076ebc6ed0ea937cc7dd8bc2ae237c810d979"
+    },
+    {
+      "path": "results/source_data/physics_decomposed/multitolerance_zero_retrain_vs_dedicated.csv",
+      "bytes": 8116,
+      "sha256": "a0b8a6a91ea859d1822c591b7ea8f127c8ebcdce1af485081ea7dd6dd3ae4c37"
+    },
+    {
+      "path": "results/source_data/physics_decomposed/paired_contrasts_15nm.csv",
+      "bytes": 9969,
+      "sha256": "f23b5e19f55a8244efc9d9a447e5bd924037bc23a76e39daf557430b555569ab"
+    },
+    {
+      "path": "results/source_data/physics_decomposed/physical_interpretability_diagnostics.csv",
+      "bytes": 1459,
+      "sha256": "a01a094d4ef09ef06bb0695deeb9d4657cfbd9effccf858e21db786769f5ad8d"
+    },
+    {
+      "path": "results/source_data/physics_decomposed/seed_metrics_15nm.csv",
+      "bytes": 6146,
+      "sha256": "649443b75d2eb072380719f5ea7b78adb7c3763036e87fead584d9d3d95c7763"
+    },
+    {
       "path": "results/source_data/repeats/FIT_mode_by_motif.csv",
       "bytes": 9665,
       "sha256": "0bd8737137c07eeddffeb928a7d400bc6cbb4892a03e636b7cbfa5f31390f551"
@@ -2029,6 +2924,16 @@
       "path": "runtime/GNN_HSD_reproduction/src/via/metrics.py",
       "bytes": 4080,
       "sha256": "1c41bcca79d2bae92123ee136fc0eb634c5c84d449dc05c8db9638fadba786a7"
+    },
+    {
+      "path": "runtime/GNN_HSD_reproduction/src/via/peer_baselines.py",
+      "bytes": 15663,
+      "sha256": "c3a2953bcd9868af988c0abaac5db755213df6c744f0fad81789a91dc861007f"
+    },
+    {
+      "path": "runtime/GNN_HSD_reproduction/src/via/physics_decomposed_gnn.py",
+      "bytes": 12978,
+      "sha256": "ee2b5fcbf40d902e65b9d2960ecd81cff41877e2addad09df9f7633fbd780c10"
     },
     {
       "path": "runtime/README.md",

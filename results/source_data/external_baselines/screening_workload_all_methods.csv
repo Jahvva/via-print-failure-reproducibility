@@ -1,0 +1,41 @@
+cohort,method,display,category,review_pct_mean,miss_pct_mean,screen_out_pct_mean,achieved_recall_pct_mean,achieved_recall_min_max,achieved_fpr_pct_mean,seeds_reaching_98pct
+AES_spatial_review,GEOM_LARGE,GEOM-LR (Linear Tabular),Tabular,98.05,0.88,1.19,99.12,99.12--99.12,91.13,1/1
+AES_spatial_review,G3_SMALL,"G3-SMALL (822 Pool, Archived)",Reference,94.97,2.88,2.53,97.12,96.74--97.49,81.18,0/3
+AES_spatial_review,G3_LARGE,"G3-LARGE (Ours, 2,541 Pool)",Ours,94.47,2.21,3.62,97.79,97.24--98.25,73.12,1/3
+AES_spatial_review,GEOM_GBDT,GEOM-GBDT (Boosted Trees),Tabular,96.96,1.88,1.41,98.12,98.12--98.12,89.52,3/3
+AES_spatial_review,POLYHSD_CE_BEST,"PolyHSD-CE (DATE 2025, CE) [BEST:300]",Peer-GNN,95.48,2.51,2.35,97.49,97.24--97.74,82.53,0/3
+AES_spatial_review,POLYHSD_CE_S600,"PolyHSD-CE (DATE 2025, CE) [S600:600]",Peer-GNN,96.1,1.71,2.42,98.29,97.87--98.75,81.99,2/3
+AES_spatial_review,POLYHSD_BS_BEST,"PolyHSD-BS (DATE 2025, Biased) [BEST:500]",Peer-GNN,96.49,1.63,2.1,98.37,98.12--98.75,84.41,3/3
+AES_spatial_review,POLYHSD_BS_S600,"PolyHSD-BS (DATE 2025, Biased) [S600:600]",Peer-GNN,96.42,1.5,2.28,98.5,98.37--98.62,83.06,3/3
+AES_spatial_review,GCN_BEST,GCN (ICLR 2017) [BEST:500],Peer-GNN,95.12,2.42,2.78,97.58,97.12--98.25,79.3,1/3
+AES_spatial_review,GCN_S600,GCN (ICLR 2017) [S600:600],Peer-GNN,95.08,2.55,2.71,97.45,96.99--97.99,79.84,0/3
+AES_spatial_review,GATV2_BEST,GATv2 (ICLR 2022) [BEST:600],Peer-GNN,95.12,2.67,2.57,97.33,96.62--98.37,80.91,1/3
+AES_spatial_review,GATV2_S600,GATv2 (ICLR 2022) [S600:600],Peer-GNN,95.12,2.67,2.57,97.33,96.62--98.37,80.91,1/3
+AES_spatial_review,RGCN_BEST,R-GCN (ESWC 2018) [BEST:600],Peer-GNN,94.87,2.38,3.07,97.62,96.99--97.99,77.15,0/3
+AES_spatial_review,RGCN_S600,R-GCN (ESWC 2018) [S600:600],Peer-GNN,94.87,2.38,3.07,97.62,96.99--97.99,77.15,0/3
+AES_spatial_review,LAYOUT_CNN_BEST,Layout-CNN (Native 2048px) [BEST:200],Peer-CNN,95.55,2.63,2.17,97.37,96.12--97.99,83.87,0/3
+AES_spatial_review,LAYOUT_CNN_S600,Layout-CNN (Native 2048px) [S600:600],Peer-CNN,95.44,3.26,1.74,96.74,96.49--97.12,87.1,0/3
+AES_spatial_review,ABL_12D_PROJ_BEST,Ablation: 12D + Proj + Global [BEST:400],Ablation,95.12,2.13,3.04,97.87,97.24--98.25,77.42,2/3
+AES_spatial_review,ABL_12D_PROJ_S600,Ablation: 12D + Proj + Global [S600:600],Ablation,94.69,2.05,3.54,97.95,97.49--98.75,73.66,1/3
+AES_spatial_review,ABL_G3_GLOBAL_BEST,Ablation: 12D + G3 + Global (no N4) [BEST:500],Ablation,94.58,2.3,3.43,97.7,97.24--97.99,74.46,0/3
+AES_spatial_review,ABL_G3_GLOBAL_S600,Ablation: 12D + G3 + Global (no N4) [S600:600],Ablation,94.97,1.92,3.36,98.08,97.49--98.75,75.0,1/3
+GCD_development_review,GEOM_LARGE,GEOM-LR (Linear Tabular),Tabular,94.77,3.62,2.2,96.38,96.38--96.38,86.44,0/1
+GCD_development_review,G3_SMALL,"G3-SMALL (822 Pool, Archived)",Reference,93.76,2.96,3.76,97.04,96.71--97.70,76.84,0/3
+GCD_development_review,G3_LARGE,"G3-LARGE (Ours, 2,541 Pool)",Ours,93.57,2.63,4.22,97.37,96.38--98.36,74.01,1/3
+GCD_development_review,GEOM_GBDT,GEOM-GBDT (Boosted Trees),Tabular,95.32,2.96,2.2,97.04,97.04--97.04,86.44,0/3
+GCD_development_review,POLYHSD_CE_BEST,"PolyHSD-CE (DATE 2025, CE) [BEST:300]",Peer-GNN,93.3,3.07,4.13,96.93,96.71--97.04,74.58,0/3
+GCD_development_review,POLYHSD_CE_S600,"PolyHSD-CE (DATE 2025, CE) [S600:600]",Peer-GNN,95.22,2.3,2.85,97.7,97.37--98.36,82.49,1/3
+GCD_development_review,POLYHSD_BS_BEST,"PolyHSD-BS (DATE 2025, Biased) [BEST:500]",Peer-GNN,95.78,2.19,2.39,97.81,97.70--98.03,85.31,1/3
+GCD_development_review,POLYHSD_BS_S600,"PolyHSD-BS (DATE 2025, Biased) [S600:600]",Peer-GNN,95.5,2.3,2.57,97.7,97.70--97.70,84.18,0/3
+GCD_development_review,GCN_BEST,GCN (ICLR 2017) [BEST:500],Peer-GNN,94.95,2.85,2.66,97.15,96.71--97.70,83.62,0/3
+GCD_development_review,GCN_S600,GCN (ICLR 2017) [S600:600],Peer-GNN,94.31,3.4,2.85,96.6,96.05--97.04,82.49,0/3
+GCD_development_review,GATV2_BEST,GATv2 (ICLR 2022) [BEST:600],Peer-GNN,95.32,2.96,2.2,97.04,96.05--97.70,86.44,0/3
+GCD_development_review,GATV2_S600,GATv2 (ICLR 2022) [S600:600],Peer-GNN,95.32,2.96,2.2,97.04,96.05--97.70,86.44,0/3
+GCD_development_review,RGCN_BEST,R-GCN (ESWC 2018) [BEST:600],Peer-GNN,93.94,2.85,3.67,97.15,96.71--97.70,77.4,0/3
+GCD_development_review,RGCN_S600,R-GCN (ESWC 2018) [S600:600],Peer-GNN,93.94,2.85,3.67,97.15,96.71--97.70,77.4,0/3
+GCD_development_review,LAYOUT_CNN_BEST,Layout-CNN (Native 2048px) [BEST:200],Peer-CNN,93.76,3.07,3.67,96.93,95.72--97.70,77.4,0/3
+GCD_development_review,LAYOUT_CNN_S600,Layout-CNN (Native 2048px) [S600:600],Peer-CNN,95.32,2.3,2.75,97.7,97.04--98.68,83.05,1/3
+GCD_development_review,ABL_12D_PROJ_BEST,Ablation: 12D + Proj + Global [BEST:400],Ablation,94.67,2.41,3.31,97.59,97.04--98.03,79.66,1/3
+GCD_development_review,ABL_12D_PROJ_S600,Ablation: 12D + Proj + Global [S600:600],Ablation,93.76,2.41,4.22,97.59,96.71--98.36,74.01,1/3
+GCD_development_review,ABL_G3_GLOBAL_BEST,Ablation: 12D + G3 + Global (no N4) [BEST:500],Ablation,92.93,2.52,4.96,97.48,96.05--98.36,69.49,2/3
+GCD_development_review,ABL_G3_GLOBAL_S600,Ablation: 12D + G3 + Global (no N4) [S600:600],Ablation,93.3,3.07,4.13,96.93,95.72--97.70,74.58,0/3

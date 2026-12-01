@@ -34,7 +34,8 @@ def main() -> None:
     module.ROBUST = module.DATA / 'original/via_robustness_20261102'
     module.OUT = out
     for name in ['performance_seed_summary', 'conditional_uncertainty', 'controls',
-                 'threshold_transfer', 'geometry_modes', 'repeat_performance']:
+                 'threshold_transfer', 'geometry_modes', 'repeat_performance',
+                 'peer_baselines_ablation', 'physics_decomposed_results']:
         getattr(module, name)()
 
 

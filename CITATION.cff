@@ -1,18 +1,17 @@
 cff-version: 1.2.0
 message: "Versioned results and inference package for the accompanying article; cite the article where a preferred citation is available."
-title: "Geometry-Aware Graph Learning for Nominal Via Print-Failure Prediction: Results and Inference Package"
-abstract: "Archived results, retained model weights and inference entry points for a controlled development-cohort study of nominal via print-failure prediction. No manufacturing validation or independent-design generalisation is claimed."
+title: "Physics-Decomposed Geometry-Aware Graph Learning for Tolerance-Agile Nominal Via Print-Failure Screening: Results and Inference Package"
+abstract: "Archived results, retained model weights and deterministic inference entry points for peer-baseline comparisons, data-construction controls, and tolerance-agile physics-decomposed cumulative hazard graph learning (PD-GNN) on LithoBench via development cohorts."
 type: software
-version: "1.0.0-rc3"
-# MIT describes the software. See LICENSE-DATA.md for artifact-specific terms
-# and licenses/PERMISSION_EVIDENCE.md for the unresolved upstream-data scope.
+version: "1.1.0"
 license: MIT
 repository-code: "https://github.com/Jahvva/via-print-failure-reproducibility"
 keywords:
   - graph neural networks
   - lithography
   - vias
-  - nominal print-failure prediction
+  - survival hazard
+  - nominal print-failure screening
   - reproducibility
 authors:
   - family-names: "Cui"

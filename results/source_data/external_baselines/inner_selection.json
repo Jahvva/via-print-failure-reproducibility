@@ -1,0 +1,498 @@
+{
+  "POLYHSD_CE": {
+    "selected_step": 300,
+    "selection_rule_used": "strict_hard_recall_gate",
+    "selected_candidate": {
+      "step": 300,
+      "strict_eligible": true,
+      "mean_fpr98": 0.8061968028401414,
+      "mean_fpr95": 0.6670752683734776,
+      "mean_ap": 0.9688723081502147,
+      "min_hard98": 0.9809069212410502
+    },
+    "candidates": [
+      {
+        "step": 100,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8754299384064971,
+        "mean_fpr95": 0.7140069415396312,
+        "mean_ap": 0.9639026691378803,
+        "min_hard98": 0.9812206572769953
+      },
+      {
+        "step": 200,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8386110793275048,
+        "mean_fpr95": 0.6359996548612973,
+        "mean_ap": 0.9697886600012254,
+        "min_hard98": 0.9832935560859188
+      },
+      {
+        "step": 300,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8061968028401414,
+        "mean_fpr95": 0.6670752683734776,
+        "mean_ap": 0.9688723081502147,
+        "min_hard98": 0.9809069212410502
+      },
+      {
+        "step": 400,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8407325568963028,
+        "mean_fpr95": 0.6535751555156227,
+        "mean_ap": 0.9731586685303748,
+        "min_hard98": 0.9785202863961814
+      },
+      {
+        "step": 500,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8298456817333465,
+        "mean_fpr95": 0.6510097495430976,
+        "mean_ap": 0.9736476076093589,
+        "min_hard98": 0.9761336515513126
+      },
+      {
+        "step": 600,
+        "strict_eligible": true,
+        "mean_fpr98": 0.810559493596489,
+        "mean_fpr95": 0.6526035150376057,
+        "mean_ap": 0.9727637977209572,
+        "min_hard98": 0.9761336515513126
+      }
+    ]
+  },
+  "POLYHSD_BS": {
+    "selected_step": 500,
+    "selection_rule_used": "strict_hard_recall_gate",
+    "selected_candidate": {
+      "step": 500,
+      "strict_eligible": true,
+      "mean_fpr98": 0.824341907404038,
+      "mean_fpr95": 0.6714379591298254,
+      "mean_ap": 0.9741749468556588,
+      "min_hard98": 0.9761336515513126
+    },
+    "candidates": [
+      {
+        "step": 100,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8451780934463037,
+        "mean_fpr95": 0.7146612669966744,
+        "mean_ap": 0.9614201209990333,
+        "min_hard98": 0.9788732394366197
+      },
+      {
+        "step": 200,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8620973928897676,
+        "mean_fpr95": 0.7080942528778752,
+        "mean_ap": 0.9677725541147663,
+        "min_hard98": 0.9812206572769953
+      },
+      {
+        "step": 300,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8368566242558728,
+        "mean_fpr95": 0.6605501460899599,
+        "mean_ap": 0.9718206082729592,
+        "min_hard98": 0.9785202863961814
+      },
+      {
+        "step": 400,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8259356728985461,
+        "mean_fpr95": 0.6652001398061848,
+        "mean_ap": 0.9736162414843919,
+        "min_hard98": 0.9785202863961814
+      },
+      {
+        "step": 500,
+        "strict_eligible": true,
+        "mean_fpr98": 0.824341907404038,
+        "mean_fpr95": 0.6714379591298254,
+        "mean_ap": 0.9741749468556588,
+        "min_hard98": 0.9761336515513126
+      },
+      {
+        "step": 600,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8486460496311956,
+        "mean_fpr95": 0.6564356800889358,
+        "mean_ap": 0.9734529414221352,
+        "min_hard98": 0.9761336515513126
+      }
+    ]
+  },
+  "GCN": {
+    "selected_step": 500,
+    "selection_rule_used": "strict_hard_recall_gate",
+    "selected_candidate": {
+      "step": 500,
+      "strict_eligible": true,
+      "mean_fpr98": 0.8190435281178624,
+      "mean_fpr95": 0.6217733126500212,
+      "mean_ap": 0.9706431110856005,
+      "min_hard98": 0.9788732394366197
+    },
+    "candidates": [
+      {
+        "step": 100,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8424870119679345,
+        "mean_fpr95": 0.680442827961487,
+        "mean_ap": 0.9633223350032644,
+        "min_hard98": 0.9832935560859188
+      },
+      {
+        "step": 200,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8763324886188637,
+        "mean_fpr95": 0.661325145042664,
+        "mean_ap": 0.9668046980336671,
+        "min_hard98": 0.9809069212410502
+      },
+      {
+        "step": 300,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8600615747453508,
+        "mean_fpr95": 0.6548856821835275,
+        "mean_ap": 0.9697913061686197,
+        "min_hard98": 0.9832935560859188
+      },
+      {
+        "step": 400,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8236516299988058,
+        "mean_fpr95": 0.6387763957640477,
+        "mean_ap": 0.9706185568500872,
+        "min_hard98": 0.9812206572769953
+      },
+      {
+        "step": 500,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8190435281178624,
+        "mean_fpr95": 0.6217733126500212,
+        "mean_ap": 0.9706431110856005,
+        "min_hard98": 0.9788732394366197
+      },
+      {
+        "step": 600,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8264633849728359,
+        "mean_fpr95": 0.6010218481552274,
+        "mean_ap": 0.9710682812195678,
+        "min_hard98": 0.9788732394366197
+      }
+    ]
+  },
+  "GATV2": {
+    "selected_step": 600,
+    "selection_rule_used": "strict_hard_recall_gate",
+    "selected_candidate": {
+      "step": 600,
+      "strict_eligible": true,
+      "mean_fpr98": 0.8065628874603982,
+      "mean_fpr95": 0.6710281069204687,
+      "mean_ap": 0.968953486933196,
+      "min_hard98": 0.9812206572769953
+    },
+    "candidates": [
+      {
+        "step": 100,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8381252590884962,
+        "mean_fpr95": 0.6657297276342931,
+        "mean_ap": 0.9633085546388164,
+        "min_hard98": 0.9832935560859188
+      },
+      {
+        "step": 200,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8452209231584944,
+        "mean_fpr95": 0.6939867084084416,
+        "mean_ap": 0.9661090759205692,
+        "min_hard98": 0.9809069212410502
+      },
+      {
+        "step": 300,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8444878160410715,
+        "mean_fpr95": 0.6868901064615343,
+        "mean_ap": 0.9688988282080394,
+        "min_hard98": 0.9835680751173709
+      },
+      {
+        "step": 400,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8144335504831005,
+        "mean_fpr95": 0.6758416038445451,
+        "mean_ap": 0.9687904153456737,
+        "min_hard98": 0.9835680751173709
+      },
+      {
+        "step": 500,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8170836780030974,
+        "mean_fpr95": 0.6458301679987645,
+        "mean_ap": 0.96867407077263,
+        "min_hard98": 0.9835680751173709
+      },
+      {
+        "step": 600,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8065628874603982,
+        "mean_fpr95": 0.6710281069204687,
+        "mean_ap": 0.968953486933196,
+        "min_hard98": 0.9812206572769953
+      }
+    ]
+  },
+  "RGCN": {
+    "selected_step": 600,
+    "selection_rule_used": "strict_hard_recall_gate",
+    "selected_candidate": {
+      "step": 600,
+      "strict_eligible": true,
+      "mean_fpr98": 0.7838525107277486,
+      "mean_fpr95": 0.5992673930835956,
+      "mean_ap": 0.9717450537131588,
+      "min_hard98": 0.9765258215962441
+    },
+    "candidates": [
+      {
+        "step": 100,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8214901363485451,
+        "mean_fpr95": 0.6569993441114147,
+        "mean_ap": 0.960853540765006,
+        "min_hard98": 0.9812206572769953
+      },
+      {
+        "step": 200,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8174935302124542,
+        "mean_fpr95": 0.6353522071682557,
+        "mean_ap": 0.964936368263079,
+        "min_hard98": 0.9812206572769953
+      },
+      {
+        "step": 300,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8182256994529676,
+        "mean_fpr95": 0.6260172056645265,
+        "mean_ap": 0.9676683409329678,
+        "min_hard98": 0.9812206572769953
+      },
+      {
+        "step": 400,
+        "strict_eligible": true,
+        "mean_fpr98": 0.7936411320299346,
+        "mean_fpr95": 0.5847518721586238,
+        "mean_ap": 0.9716254404232494,
+        "min_hard98": 0.9812206572769953
+      },
+      {
+        "step": 500,
+        "strict_eligible": true,
+        "mean_fpr98": 0.7987350541498865,
+        "mean_fpr95": 0.6133749375530292,
+        "mean_ap": 0.9713410643501086,
+        "min_hard98": 0.9765258215962441
+      },
+      {
+        "step": 600,
+        "strict_eligible": true,
+        "mean_fpr98": 0.7838525107277486,
+        "mean_fpr95": 0.5992673930835956,
+        "mean_ap": 0.9717450537131588,
+        "min_hard98": 0.9765258215962441
+      }
+    ]
+  },
+  "LAYOUT_CNN": {
+    "selected_step": 200,
+    "selection_rule_used": "strict_hard_recall_gate",
+    "selected_candidate": {
+      "step": 200,
+      "strict_eligible": true,
+      "mean_fpr98": 0.8099111080265381,
+      "mean_fpr95": 0.6743763274866087,
+      "mean_ap": 0.953446604557454,
+      "min_hard98": 0.9713603818615751
+    },
+    "candidates": [
+      {
+        "step": 100,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8660930611489492,
+        "mean_fpr95": 0.741606783226009,
+        "mean_ap": 0.9502603476317996,
+        "min_hard98": 0.9785202863961814
+      },
+      {
+        "step": 200,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8099111080265381,
+        "mean_fpr95": 0.6743763274866087,
+        "mean_ap": 0.953446604557454,
+        "min_hard98": 0.9713603818615751
+      },
+      {
+        "step": 300,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8659733255301975,
+        "mean_fpr95": 0.7599991746683198,
+        "mean_ap": 0.9474875296187429,
+        "min_hard98": 0.9713603818615751
+      },
+      {
+        "step": 400,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8308251378522744,
+        "mean_fpr95": 0.7403887937464869,
+        "mean_ap": 0.9448544249653734,
+        "min_hard98": 0.9713603818615751
+      },
+      {
+        "step": 500,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8497443034919657,
+        "mean_fpr95": 0.7741914406852253,
+        "mean_ap": 0.9431743672634475,
+        "min_hard98": 0.9689737470167065
+      },
+      {
+        "step": 600,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8463201148961739,
+        "mean_fpr95": 0.7659537551653571,
+        "mean_ap": 0.9414272916839334,
+        "min_hard98": 0.9689737470167065
+      }
+    ]
+  },
+  "ABL_12D_PROJ": {
+    "selected_step": 400,
+    "selection_rule_used": "strict_hard_recall_gate",
+    "selected_candidate": {
+      "step": 400,
+      "strict_eligible": true,
+      "mean_fpr98": 0.7840997976061631,
+      "mean_fpr95": 0.5809947372600363,
+      "mean_ap": 0.9726183816942916,
+      "min_hard98": 0.9785202863961814
+    },
+    "candidates": [
+      {
+        "step": 100,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8365324314708974,
+        "mean_fpr95": 0.620590337241779,
+        "mean_ap": 0.9734281178423254,
+        "min_hard98": 0.9835680751173709
+      },
+      {
+        "step": 200,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8233196215729196,
+        "mean_fpr95": 0.5754559488594478,
+        "mean_ap": 0.9739968601831522,
+        "min_hard98": 0.9741784037558685
+      },
+      {
+        "step": 300,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8311902845956217,
+        "mean_fpr95": 0.63775317205602,
+        "mean_ap": 0.9724344136637989,
+        "min_hard98": 0.9741784037558685
+      },
+      {
+        "step": 400,
+        "strict_eligible": true,
+        "mean_fpr98": 0.7840997976061631,
+        "mean_fpr95": 0.5809947372600363,
+        "mean_ap": 0.9726183816942916,
+        "min_hard98": 0.9785202863961814
+      },
+      {
+        "step": 500,
+        "strict_eligible": true,
+        "mean_fpr98": 0.7978403195784306,
+        "mean_fpr95": 0.5507028762183802,
+        "mean_ap": 0.9728115999687872,
+        "min_hard98": 0.9761336515513126
+      },
+      {
+        "step": 600,
+        "strict_eligible": true,
+        "mean_fpr98": 0.78944006872762,
+        "mean_fpr95": 0.5540063913185111,
+        "mean_ap": 0.9707373270410953,
+        "min_hard98": 0.9761336515513126
+      }
+    ]
+  },
+  "ABL_G3_GLOBAL": {
+    "selected_step": 500,
+    "selection_rule_used": "strict_hard_recall_gate",
+    "selected_candidate": {
+      "step": 500,
+      "strict_eligible": true,
+      "mean_fpr98": 0.7522122953161802,
+      "mean_fpr95": 0.5635039581531828,
+      "mean_ap": 0.9673495127474062,
+      "min_hard98": 0.9765258215962441
+    },
+    "candidates": [
+      {
+        "step": 100,
+        "strict_eligible": true,
+        "mean_fpr98": 0.7750424076675815,
+        "mean_fpr95": 0.6410585629099694,
+        "mean_ap": 0.9695029119445162,
+        "min_hard98": 0.9788732394366197
+      },
+      {
+        "step": 200,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8153720526436562,
+        "mean_fpr95": 0.6199400759180095,
+        "mean_ap": 0.9690346120974839,
+        "min_hard98": 0.9737470167064439
+      },
+      {
+        "step": 300,
+        "strict_eligible": true,
+        "mean_fpr98": 0.8167157176290222,
+        "mean_fpr95": 0.650846246335246,
+        "mean_ap": 0.9664368005701277,
+        "min_hard98": 0.9785202863961814
+      },
+      {
+        "step": 400,
+        "strict_eligible": true,
+        "mean_fpr98": 0.7842185953480055,
+        "mean_fpr95": 0.5861743188043694,
+        "mean_ap": 0.9705078026909105,
+        "min_hard98": 0.9785202863961814
+      },
+      {
+        "step": 500,
+        "strict_eligible": true,
+        "mean_fpr98": 0.7522122953161802,
+        "mean_fpr95": 0.5635039581531828,
+        "mean_ap": 0.9673495127474062,
+        "min_hard98": 0.9765258215962441
+      },
+      {
+        "step": 600,
+        "strict_eligible": true,
+        "mean_fpr98": 0.7817729249942321,
+        "mean_fpr95": 0.5837705402858774,
+        "mean_ap": 0.9613700086679238,
+        "min_hard98": 0.9765258215962441
+      }
+    ]
+  }
+}
